@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28T17:16",
+ "aggiornato": "2026-11-28T23:13",
  "fonte": "https://dati.venezia.it/sites/default/files/dataset/opendata/previsione.json",
  "pagina_ufficiale": "https://www.comune.venezia.it/it/content/centro-previsioni-e-segnalazioni-maree",
  "emessa": "2026-11-28T13:30",
@@ -92,7 +92,7 @@
  ],
  "livello": {
   "stazione": "Punta Salute Canal Grande",
-  "t": "2026-11-28T17:05",
-  "cm": 4
+  "t": "2026-11-28T23:05",
+  "cm": 25
  }
 }
