@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-24",
+ "aggiornato": "2026-11-30",
  "fuso": "Europe/Rome",
  "nota": "Dati verificati sulle pagine ufficiali indicate in 'source'. Aggiornare con tools/aggiorna_eventi.md.",
  "eventi": [
@@ -305,31 +305,6 @@
    ]
   },
   {
-   "id": "frizza",
-   "cat": "musica",
-   "title": "Concerto inaugurale · dir. Riccardo Frizza",
-   "venue": "Teatro La Fenice",
-   "area": "San Marco · Campo San Fantin",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "note": {
-    "it": "Sinopoli e Il giudizio universale di Perosi. Orchestra e Coro della Fenice.",
-    "en": "Sinopoli and Perosi's Il giudizio universale. La Fenice Orchestra and Chorus."
-   },
-   "url": "https://www.teatrolafenice.it/event/concertoriccardofrizzasinopoliperosi/",
-   "source": "https://www.teatrolafenice.it/event/concertoriccardofrizzasinopoliperosi/",
-   "free": false,
-   "times": [
-    "2026-11-28T20:00",
-    "2026-11-29T17:00"
-   ],
-   "highlight": true,
-   "ll": [
-    45.43371,
-    12.33386
-   ]
-  },
-  {
    "id": "ail",
    "cat": "musica",
    "title": "Concerto in favore di AIL",
@@ -609,29 +584,6 @@
    ]
   },
   {
-   "id": "lido-natale",
-   "cat": "festa",
-   "title": "Isola del Natale al Lido · mercatini",
-   "venue": "Lido · Piazzale Santa Maria Elisabetta",
-   "area": "Lido",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "note": {
-    "it": "Mercatini tra Santa Maria Elisabetta e Gran Viale; albero acceso il 29 alle 16:30.",
-    "en": "Markets along the Gran Viale; tree lighting on the 29th at 4:30 pm."
-   },
-   "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
-   "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
-   "free": true,
-   "times": [
-    "2026-11-29T16:30"
-   ],
-   "ll": [
-    45.41746,
-    12.36882
-   ]
-  },
-  {
    "id": "santamarta",
    "cat": "festa",
    "title": "Albero di Santa Marta con i Joy Singers",
@@ -775,6 +727,57 @@
     "2026-12-20T10:00"
    ],
    "highlight": true
+  },
+  {
+   "id": "bejart",
+   "cat": "danza",
+   "title": "Béjart Ballet Lausanne",
+   "venue": "Teatro La Fenice",
+   "area": "San Marco · Campo San Fantin",
+   "start": "2027-01-13",
+   "end": "2027-01-17",
+   "note": {
+    "it": "Trilogia nel centenario della nascita di Maurice Béjart: Serait-ce la mort?, L'Uccello di fuoco, Boléro.",
+    "en": "A trilogy for the centenary of Maurice Béjart's birth: Serait-ce la mort?, The Firebird, Boléro."
+   },
+   "url": "https://www.teatrolafenice.it/event/bejart-ballet-lausanne/",
+   "source": "https://www.teatrolafenice.it/event/bejart-ballet-lausanne/",
+   "free": false,
+   "times": [
+    "2027-01-13T19:00",
+    "2027-01-14T19:00",
+    "2027-01-15T19:00",
+    "2027-01-16T15:30",
+    "2027-01-17T15:30"
+   ],
+   "ll": [
+    45.43371,
+    12.33386
+   ]
+  },
+  {
+   "id": "coro-malibran",
+   "cat": "musica",
+   "title": "Rossini · Petite Messe solennelle · Coro della Fenice",
+   "venue": "Teatro Malibran",
+   "area": "Cannaregio · Calle del Teatro",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "note": {
+    "it": "Il Coro del Teatro La Fenice (m° Elena Pierini) con soli, due pianoforti e harmonium.",
+    "en": "La Fenice Chorus (chorus master Elena Pierini) with soloists, two pianos and harmonium."
+   },
+   "url": "https://www.teatrolafenice.it/event/coroalmalibranpetitemessesolennelle/",
+   "source": "https://www.teatrolafenice.it/event/coroalmalibranpetitemessesolennelle/",
+   "free": false,
+   "times": [
+    "2027-01-09T20:00",
+    "2027-01-10T17:00"
+   ],
+   "ll": [
+    45.43897,
+    12.33812
+   ]
   }
  ]
 }
