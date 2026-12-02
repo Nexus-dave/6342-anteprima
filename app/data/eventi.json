@@ -13,7 +13,14 @@
    "end": "2027-01-10",
    "note": {
     "it": "45 dipinti su corteccia e oltre cento studi del pittore keniota-britannico.",
-    "en": "45 paintings on bark cloth and over a hundred studies by the Kenyan-British painter."
+    "en": "45 paintings on bark cloth and over a hundred studies by the Kenyan-British painter.",
+    "de": "45 Gemälde auf Rindenbaststoff und über hundert Studien des kenianisch-britischen Malers.",
+    "fr": "45 peintures sur étoffe d'écorce et plus d'une centaine d'études du peintre kenyan-britannique.",
+    "es": "45 pinturas sobre tela de corteza y más de cien estudios del pintor keniano-británico.",
+    "ru": "45 картин на ткани из коры и более ста этюдов кенийско-британского художника.",
+    "ja": "ケニア系英国人画家による、樹皮布に描いた絵画45点と100点を超える習作。",
+    "zh": "肯尼亚裔英国画家的 45 幅树皮布画作及百余件习作。",
+    "ko": "케냐계 영국 화가의 나무껍질 천 회화 45점과 100점이 넘는 습작."
    },
    "url": "https://www.pinaultcollection.com/palazzograssi/it",
    "source": "https://www.pinaultcollection.com/palazzograssi/it",
@@ -34,7 +41,14 @@
    "end": "2027-01-10",
    "note": {
     "it": "Due grandi installazioni multimediali, tra cui The Peacock's Graveyard.",
-    "en": "Two major multimedia installations, including The Peacock's Graveyard."
+    "en": "Two major multimedia installations, including The Peacock's Graveyard.",
+    "de": "Zwei große Multimedia-Installationen, darunter The Peacock's Graveyard.",
+    "fr": "Deux grandes installations multimédias, dont The Peacock's Graveyard.",
+    "es": "Dos grandes instalaciones multimedia, entre ellas The Peacock's Graveyard.",
+    "ru": "Две крупные мультимедийные инсталляции, среди них The Peacock's Graveyard.",
+    "ja": "大規模なマルチメディア・インスタレーション2点。『The Peacock's Graveyard』を含みます。",
+    "zh": "两件大型多媒体装置,包括《The Peacock's Graveyard》。",
+    "ko": "대형 멀티미디어 설치 작품 두 점, 그중에는 〈The Peacock's Graveyard〉가 있습니다."
    },
    "url": "https://www.pinaultcollection.com/palazzograssi/it",
    "source": "https://www.pinaultcollection.com/palazzograssi/it",
@@ -54,7 +68,14 @@
    "end": "2027-03-29",
    "note": {
     "it": "Oltre cento opere: il vetro di Murano disegnato da Picasso, Braque, Calder, Fontana.",
-    "en": "Over 100 works: Murano glass designed by Picasso, Braque, Calder, Fontana."
+    "en": "Over 100 works: Murano glass designed by Picasso, Braque, Calder, Fontana.",
+    "de": "Über 100 Werke: Murano-Glas nach Entwürfen von Picasso, Braque, Calder, Fontana.",
+    "fr": "Plus de 100 œuvres : verre de Murano dessiné par Picasso, Braque, Calder, Fontana.",
+    "es": "Más de 100 obras: vidrio de Murano diseñado por Picasso, Braque, Calder, Fontana.",
+    "ru": "Более 100 работ: муранское стекло по эскизам Пикассо, Брака, Колдера, Фонтаны.",
+    "ja": "100点以上の作品:ピカソ、ブラック、カルダー、フォンタナがデザインしたムラーノ・ガラス。",
+    "zh": "逾 100 件作品:由毕加索、布拉克、考尔德、封塔纳设计的穆拉诺玻璃。",
+    "ko": "100점 이상의 작품: 피카소, 브라크, 칼더, 폰타나가 디자인한 무라노 유리."
    },
    "url": "https://www.guggenheim-venice.it/en/whats-on/exhibitions/",
    "source": "https://www.guggenheim-venice.it/en/press/press-releases/fucina-degli-angeli-peggy-guggenheim-and-20th-century-artistic-glass/",
@@ -63,7 +84,18 @@
    "ll": [
     45.4308,
     12.33154
-   ]
+   ],
+   "titolo": {
+    "it": "Fucina degli Angeli. Peggy Guggenheim e il vetro artistico del Novecento",
+    "en": "Fucina degli Angeli. Peggy Guggenheim and 20th-century art glass",
+    "de": "Fucina degli Angeli. Peggy Guggenheim und das Kunstglas des 20. Jahrhunderts",
+    "fr": "Fucina degli Angeli. Peggy Guggenheim et le verre d'art du XXe siècle",
+    "es": "Fucina degli Angeli. Peggy Guggenheim y el vidrio artístico del siglo XX",
+    "ru": "Fucina degli Angeli. Пегги Гуггенхайм и художественное стекло XX века",
+    "ja": "フチーナ・デッリ・アンジェリ。ペギー・グッゲンハイムと20世紀の美術ガラス",
+    "zh": "Fucina degli Angeli:佩姬·古根海姆与 20 世纪艺术玻璃",
+    "ko": "푸치나 데글리 안젤리: 페기 구겐하임과 20세기 예술 유리"
+   }
   },
   {
    "id": "bertolo",
@@ -75,7 +107,14 @@
    "end": "2027-02-14",
    "note": {
     "it": "La mostra inaugurale di Palazzetto Marcello, a due passi da noi: dipinti e i ‘Bastoni’ dell'artista.",
-    "en": "The opening show of Palazzetto Marcello, a short walk from us: paintings and the artist's 'Staffs'."
+    "en": "The opening show of Palazzetto Marcello, a short walk from us: paintings and the artist's 'Staffs'.",
+    "de": "Die Eröffnungsausstellung des Palazzetto Marcello, ganz in unserer Nähe: Gemälde und die „Staffs“ des Künstlers.",
+    "fr": "L'exposition inaugurale du Palazzetto Marcello, à deux pas de chez nous : peintures et « Staffs » de l'artiste.",
+    "es": "La muestra inaugural del Palazzetto Marcello, a un paso de nosotros: pinturas y los «Staffs» del artista.",
+    "ru": "Первая выставка в Палаццетто Марчелло, совсем рядом с нами: картины и «Посохи» (Staffs) художника.",
+    "ja": "私たちのすぐ近く、パラッツェット・マルチェッロのオープニング展:絵画と作家の「スタッフ(杖)」シリーズ。",
+    "zh": "Palazzetto Marcello 的开幕展,离我们只有几步:绘画与艺术家的“权杖”(Staffs)系列。",
+    "ko": "저희 가게에서 가까운 팔라체토 마르첼로의 개관전: 회화와 작가의 '스태프(Staffs)' 연작."
    },
    "url": "https://www.palazzettomarcello.com/mostre/linizio-ci-assale/",
    "source": "https://www.palazzettomarcello.com/mostre/linizio-ci-assale/",
@@ -96,7 +135,14 @@
    "end": "2027-01-11",
    "note": {
     "it": "29 disegni di maestri veneti, da Palma il Giovane a Canaletto e Tiepolo.",
-    "en": "29 drawings by Venetian masters, from Palma il Giovane to Canaletto and Tiepolo."
+    "en": "29 drawings by Venetian masters, from Palma il Giovane to Canaletto and Tiepolo.",
+    "de": "29 Zeichnungen venezianischer Meister, von Palma il Giovane bis Canaletto und Tiepolo.",
+    "fr": "29 dessins de maîtres vénitiens, de Palma le Jeune à Canaletto et Tiepolo.",
+    "es": "29 dibujos de maestros venecianos, de Palma el Joven a Canaletto y Tiepolo.",
+    "ru": "29 рисунков венецианских мастеров — от Пальмы Младшего до Каналетто и Тьеполо.",
+    "ja": "パルマ・イル・ジョーヴァネからカナレット、ティエポロまで、ヴェネツィアの巨匠たちによる素描29点。",
+    "zh": "29 幅威尼斯大师的素描,从小帕尔马到卡纳莱托和提埃波罗。",
+    "ko": "팔마 일 조바네부터 카날레토, 티에폴로까지 베네치아 거장들의 소묘 29점."
    },
    "url": "https://www.visitmuve.it/it/mostre/",
    "source": "https://www.visitmuve.it/wp-content/uploads/2026/08/Autunno-2026.html",
@@ -104,7 +150,18 @@
    "ll": [
     45.43325,
     12.32712
-   ]
+   ],
+   "titolo": {
+    "it": "Nel segno di Venezia. La donazione Alessandro Favaretto Rubelli",
+    "en": "In the Sign of Venice. The Alessandro Favaretto Rubelli Donation",
+    "de": "Im Zeichen Venedigs. Die Schenkung Alessandro Favaretto Rubelli",
+    "fr": "Sous le signe de Venise. La donation Alessandro Favaretto Rubelli",
+    "es": "Bajo el signo de Venecia. La donación Alessandro Favaretto Rubelli",
+    "ru": "Под знаком Венеции. Дар Алессандро Фаваретто Рубелли",
+    "ja": "ヴェネツィアの名のもとに。アレッサンドロ・ファヴァレット・ルベッリの寄贈コレクション",
+    "zh": "威尼斯之名:亚历山德罗·法瓦雷托·鲁贝利捐赠展",
+    "ko": "베네치아의 이름으로. 알레산드로 파바레토 루벨리 기증전"
+   }
   },
   {
    "id": "vicentino",
@@ -116,7 +173,14 @@
    "end": "2027-03-23",
    "note": {
     "it": "Il fastoso corteo della dogaressa dipinto da Andrea Vicentino, nella Quadreria.",
-    "en": "Andrea Vicentino's painting of the dogaressa's splendid procession, in the Quadreria."
+    "en": "Andrea Vicentino's painting of the dogaressa's splendid procession, in the Quadreria.",
+    "de": "Andrea Vicentinos Gemälde vom prachtvollen Einzug der Dogaressa, in der Quadreria.",
+    "fr": "Le tableau d'Andrea Vicentino sur le somptueux cortège de la dogaresse, dans la Quadreria.",
+    "es": "La pintura de Andrea Vicentino sobre el espléndido cortejo de la dogaresa, en la Quadreria.",
+    "ru": "Картина Андреа Вичентино о пышном шествии догарессы — в Квадрерии.",
+    "ja": "アンドレア・ヴィチェンティーノが描いた、ドガレッサの華麗な行列の絵。クアドレリアにて展示。",
+    "zh": "安德烈亚·维琴蒂诺描绘总督夫人盛大游行的画作,展于 Quadreria 展厅。",
+    "ko": "안드레아 비첸티노가 그린 도제 부인의 화려한 행렬 그림. 콰드레리아에서 전시합니다."
    },
    "url": "https://palazzoducale.visitmuve.it/evento/ospiti-palazzo-vicentino/",
    "source": "https://palazzoducale.visitmuve.it/evento/ospiti-palazzo-vicentino/",
@@ -124,7 +188,18 @@
    "ll": [
     45.43421,
     12.34059
-   ]
+   ],
+   "titolo": {
+    "it": "Ospiti a Palazzo – L'ingresso solenne della dogaressa Morosina Morosini Grimani",
+    "en": "Guests at the Palace – The Solemn Entry of the Dogaressa Morosina Morosini Grimani",
+    "de": "Gäste im Palast – Der feierliche Einzug der Dogaressa Morosina Morosini Grimani",
+    "fr": "Invités au Palais – L'entrée solennelle de la dogaresse Morosina Morosini Grimani",
+    "es": "Huéspedes en el Palacio – La solemne entrada de la dogaresa Morosina Morosini Grimani",
+    "ru": "Гости во дворце — торжественный въезд догарессы Морозины Морозини Гримани",
+    "ja": "宮殿の客人たち ― ドガレッサ、モロジーナ・モロジーニ・グリマーニの荘厳な入城",
+    "zh": "宫中宾客——总督夫人莫罗西纳·莫罗西尼·格里马尼的隆重入城",
+    "ko": "궁전의 손님들 – 도제 부인 모로시나 모로시니 그리마니의 장엄한 입성"
+   }
   },
   {
    "id": "senatore",
@@ -136,7 +211,14 @@
    "end": "2027-03-22",
    "note": {
     "it": "Luminaria alta quattro metri e arazzi ricamati. Ingresso libero, chiuso il martedì.",
-    "en": "A four-metre luminaria and embroidered tapestries. Free entry, closed Tuesdays."
+    "en": "A four-metre luminaria and embroidered tapestries. Free entry, closed Tuesdays.",
+    "de": "Eine vier Meter hohe Luminaria und bestickte Wandteppiche. Eintritt frei, dienstags geschlossen.",
+    "fr": "Une luminaria de quatre mètres et des tapisseries brodées. Entrée libre, fermé le mardi.",
+    "es": "Una luminaria de cuatro metros y tapices bordados. Entrada gratuita, cerrado los martes.",
+    "ru": "Четырёхметровая luminaria и вышитые гобелены. Вход свободный, по вторникам закрыто.",
+    "ja": "高さ4メートルのルミナリアと刺繍のタペストリー。入場無料、火曜休み。",
+    "zh": "一座四米高的灯饰(luminaria)和刺绣挂毯。免费入场,周二闭馆。",
+    "ko": "높이 4미터의 루미나리아와 자수 태피스트리. 입장 무료, 화요일 휴관."
    },
    "url": "https://www.thehumansafetynet.org/it/marinella-senatore",
    "source": "https://www.thehumansafetynet.org/it/marinella-senatore",
@@ -151,12 +233,29 @@
    "cat": "mostra",
    "title": "Photo / Dance; Reflections · What the Garden Whispers",
    "venue": "Le Stanze della Fotografia",
-   "area": "Isola di San Giorgio Maggiore",
+   "area": {
+    "it": "Isola di San Giorgio Maggiore",
+    "en": "Island of San Giorgio Maggiore",
+    "de": "Insel San Giorgio Maggiore",
+    "fr": "Île de San Giorgio Maggiore",
+    "es": "Isla de San Giorgio Maggiore",
+    "ru": "Остров Сан-Джорджо-Маджоре",
+    "ja": "サン・ジョルジョ・マッジョーレ島",
+    "zh": "圣乔治马焦雷岛",
+    "ko": "산 조르조 마조레 섬"
+   },
    "start": "2026-11-10",
    "end": "2027-01-27",
    "note": {
     "it": "Kawauchi, Bee, Hanania sulla danza e Juliette Agnel sull'Orto del Redentore. Chiuso il mercoledì.",
-    "en": "Kawauchi, Bee, Hanania on dance and Juliette Agnel on the Redentore garden. Closed Wednesdays."
+    "en": "Kawauchi, Bee, Hanania on dance and Juliette Agnel on the Redentore garden. Closed Wednesdays.",
+    "de": "Kawauchi, Bee und Hanania zum Tanz sowie Juliette Agnel zum Garten des Redentore. Mittwochs geschlossen.",
+    "fr": "Kawauchi, Bee, Hanania sur la danse et Juliette Agnel sur le jardin du Redentore. Fermé le mercredi.",
+    "es": "Kawauchi, Bee y Hanania sobre la danza, y Juliette Agnel sobre el jardín del Redentore. Cerrado los miércoles.",
+    "ru": "Каваути, Би, Ханания — о танце, и Жюльетт Аньель — о саде Реденторе. По средам закрыто.",
+    "ja": "川内、ビー、ハナニアによるダンスと、ジュリエット・アニエルによるレデントーレ教会の庭。水曜休み。",
+    "zh": "Kawauchi、Bee、Hanania 的舞蹈作品,以及 Juliette Agnel 以救主堂花园为题的作品。周三闭馆。",
+    "ko": "카와우치, 비, 하나니아의 무용 작품과 쥘리에트 아녤의 레덴토레 정원 작품. 수요일 휴관."
    },
    "url": "https://www.cini.it/eventi/photo-dance-reflections-by-rinko-kawauchi-olivia-bee-e-estelle-hanania-e-what-the-garden-whispers-juliette-agnel/",
    "source": "https://www.cini.it/eventi/photo-dance-reflections-by-rinko-kawauchi-olivia-bee-e-estelle-hanania-e-what-the-garden-whispers-juliette-agnel/",
@@ -176,7 +275,14 @@
    "end": "2027-03-29",
    "note": {
     "it": "Circa cento fotografie: due sguardi opposti sugli stessi volti.",
-    "en": "About one hundred photographs: two opposite gazes on the same faces."
+    "en": "About one hundred photographs: two opposite gazes on the same faces.",
+    "de": "Rund hundert Fotografien: zwei gegensätzliche Blicke auf dieselben Gesichter.",
+    "fr": "Une centaine de photographies : deux regards opposés sur les mêmes visages.",
+    "es": "Un centenar de fotografías: dos miradas opuestas sobre los mismos rostros.",
+    "ru": "Около ста фотографий: два противоположных взгляда на одни и те же лица.",
+    "ja": "約100点の写真:同じ顔に向けられた、対照的な二つのまなざし。",
+    "zh": "约一百幅摄影作品:对同一些面孔的两种截然相反的凝视。",
+    "ko": "약 100점의 사진: 같은 얼굴을 바라보는 두 개의 상반된 시선."
    },
    "url": "https://civita.art/mostre/alice-springs-helmut-newtona-dual-gaze/",
    "source": "https://civita.art/mostre/alice-springs-helmut-newtona-dual-gaze/",
@@ -197,7 +303,14 @@
    "end": "2027-02-07",
    "note": {
     "it": "Il percorso del pittore trevigiano, a cura di Sileno Salvagnini.",
-    "en": "The career of the Treviso-born painter, curated by Sileno Salvagnini."
+    "en": "The career of the Treviso-born painter, curated by Sileno Salvagnini.",
+    "de": "Das Schaffen des aus Treviso stammenden Malers, kuratiert von Sileno Salvagnini.",
+    "fr": "La carrière du peintre né à Trévise, sous le commissariat de Sileno Salvagnini.",
+    "es": "La trayectoria del pintor nacido en Treviso, con comisariado de Sileno Salvagnini.",
+    "ru": "Творческий путь уроженца Тревизо, куратор — Силено Сальваньини.",
+    "ja": "トレヴィーゾ出身の画家の歩みを、シレーノ・サルヴァニーニの企画で紹介します。",
+    "zh": "这位出生于特雷维索的画家的艺术历程,由 Sileno Salvagnini 策展。",
+    "ko": "트레비소 출신 화가의 예술 여정을 실레노 살바니니가 기획했습니다."
    },
    "url": "https://www.visitmuve.it/it/mostre/",
    "source": "https://www.visitmuve.it/wp-content/uploads/2026/08/Autunno-2026.html",
@@ -205,7 +318,18 @@
    "ll": [
     45.44097,
     12.33154
-   ]
+   ],
+   "titolo": {
+    "it": "Omaggio a Silvio Gagno",
+    "en": "Homage to Silvio Gagno",
+    "de": "Hommage an Silvio Gagno",
+    "fr": "Hommage à Silvio Gagno",
+    "es": "Homenaje a Silvio Gagno",
+    "ru": "Памяти Сильвио Ганьо",
+    "ja": "シルヴィオ・ガーニョへのオマージュ",
+    "zh": "向西尔维奥·加尼奥致敬",
+    "ko": "실비오 가뇨 헌정전"
+   }
   },
   {
    "id": "babel",
@@ -217,7 +341,14 @@
    "end": "2027-03-31",
    "note": {
     "it": "Opere incise su foglia d'oro applicata al vetro. Fino a marzo 2027.",
-    "en": "Works engraved on gold leaf applied to glass. Until March 2027."
+    "en": "Works engraved on gold leaf applied to glass. Until March 2027.",
+    "de": "Werke, graviert in Blattgold auf Glas. Bis März 2027.",
+    "fr": "Œuvres gravées sur feuille d'or appliquée sur verre. Jusqu'en mars 2027.",
+    "es": "Obras grabadas sobre pan de oro aplicado al vidrio. Hasta marzo de 2027.",
+    "ru": "Работы, выгравированные на сусальном золоте, нанесённом на стекло. До марта 2027 года.",
+    "ja": "ガラスに貼った金箔に彫り込んだ作品。2027年3月まで。",
+    "zh": "在贴于玻璃的金箔上雕刻而成的作品。展期至 2027 年 3 月。",
+    "ko": "유리에 입힌 금박에 새긴 작품들. 2027년 3월까지."
    },
    "url": "https://www.visitmuve.it/it/mostre/",
    "source": "https://www.visitmuve.it/wp-content/uploads/2026/08/Autunno-2026.html",
@@ -238,7 +369,14 @@
    "end": "2027-01-08",
    "note": {
     "it": "Il merletto d'autore degli anni Venti e Trenta, con prestiti dal Giappone.",
-    "en": "Designer lace of the 1920s and 30s, with loans from Japan."
+    "en": "Designer lace of the 1920s and 30s, with loans from Japan.",
+    "de": "Designerspitze der 1920er- und 30er-Jahre, mit Leihgaben aus Japan.",
+    "fr": "Dentelles de créateurs des années 1920 et 1930, avec des prêts du Japon.",
+    "es": "Encajes de diseñador de los años veinte y treinta, con préstamos de Japón.",
+    "ru": "Дизайнерские кружева 1920–1930-х годов, с экспонатами из Японии.",
+    "ja": "1920〜30年代のデザイナーズ・レース。日本からの借用作品も含みます。",
+    "zh": "1920 至 30 年代的设计师蕾丝,并有来自日本的借展品。",
+    "ko": "1920~30년대의 디자이너 레이스. 일본에서 대여한 작품도 포함됩니다."
    },
    "url": "https://www.visitmuve.it/it/mostre/",
    "source": "https://www.visitmuve.it/wp-content/uploads/2026/08/Autunno-2026.html",
@@ -246,7 +384,18 @@
    "ll": [
     45.48473,
     12.41872
-   ]
+   ],
+   "titolo": {
+    "it": "Merletto d'Autore. Biennale del Merletto 2026",
+    "en": "Designer Lace. Lace Biennale 2026",
+    "de": "Spitze mit Autorenzeichen. Spitzen-Biennale 2026",
+    "fr": "Dentelle d'auteur. Biennale de la dentelle 2026",
+    "es": "Encaje de autor. Bienal del Encaje 2026",
+    "ru": "Авторское кружево. Биеннале кружева 2026",
+    "ja": "作家のレース。レース・ビエンナーレ2026",
+    "zh": "设计师蕾丝:2026 蕾丝双年展",
+    "ko": "작가의 레이스. 레이스 비엔날레 2026"
+   }
   },
   {
    "id": "klimt",
@@ -258,11 +407,29 @@
    "end": "2027-02-14",
    "note": {
     "it": "Dalla Secessione viennese a Manzoni, Gina Pane, Ana Mendieta.",
-    "en": "From the Vienna Secession to Manzoni, Gina Pane, Ana Mendieta."
+    "en": "From the Vienna Secession to Manzoni, Gina Pane, Ana Mendieta.",
+    "de": "Von der Wiener Secession bis zu Manzoni, Gina Pane, Ana Mendieta.",
+    "fr": "De la Sécession viennoise à Manzoni, Gina Pane, Ana Mendieta.",
+    "es": "De la Secesión vienesa a Manzoni, Gina Pane y Ana Mendieta.",
+    "ru": "От Венского сецессиона до Мандзони, Джины Пейн и Аны Мендьеты.",
+    "ja": "ウィーン分離派からマンゾーニ、ジーナ・パーネ、アナ・メンディエタまで。",
+    "zh": "从维也纳分离派到曼佐尼、吉娜·帕内、安娜·门迭塔。",
+    "ko": "빈 분리파에서 만초니, 지나 파네, 아나 멘디에타까지."
    },
    "url": "https://www.visitmuve.it/evento/agenda-contemporanea/",
    "source": "https://www.visitmuve.it/wp-content/uploads/2026/08/Autunno-2026.html",
-   "free": false
+   "free": false,
+   "titolo": {
+    "it": "Klimt, Schiele, Kokoschka e il corpo nell'arte contemporanea",
+    "en": "Klimt, Schiele, Kokoschka and the body in contemporary art",
+    "de": "Klimt, Schiele, Kokoschka und der Körper in der zeitgenössischen Kunst",
+    "fr": "Klimt, Schiele, Kokoschka et le corps dans l'art contemporain",
+    "es": "Klimt, Schiele, Kokoschka y el cuerpo en el arte contemporáneo",
+    "ru": "Климт, Шиле, Кокошка и тело в современном искусстве",
+    "ja": "クリムト、シーレ、ココシュカと現代美術における身体",
+    "zh": "克里姆特、席勒、科柯施卡与当代艺术中的身体",
+    "ko": "클림트, 실레, 코코슈카와 현대미술 속의 신체"
+   }
   },
   {
    "id": "dacosa",
@@ -274,7 +441,14 @@
    "end": "2027-05-09",
    "note": {
     "it": "28 artisti under 30 della Bevilacqua La Masa.",
-    "en": "28 under-30 artists from the Bevilacqua La Masa studios."
+    "en": "28 under-30 artists from the Bevilacqua La Masa studios.",
+    "de": "28 Künstlerinnen und Künstler unter 30 aus den Ateliers der Bevilacqua La Masa.",
+    "fr": "28 artistes de moins de 30 ans issus des ateliers Bevilacqua La Masa.",
+    "es": "28 artistas menores de 30 años de los estudios de la Bevilacqua La Masa.",
+    "ru": "28 художников до 30 лет из мастерских Bevilacqua La Masa.",
+    "ja": "ベヴィラックア・ラ・マーザのアトリエから、30歳未満のアーティスト28名。",
+    "zh": "来自 Bevilacqua La Masa 工作室的 28 位 30 岁以下艺术家。",
+    "ko": "베빌라콰 라 마사 스튜디오 출신 30세 미만 작가 28명."
    },
    "url": "https://www.visitmuve.it/it/mostre/",
    "source": "https://www.visitmuve.it/wp-content/uploads/2026/08/Autunno-2026.html",
@@ -282,7 +456,18 @@
    "ll": [
     45.47518,
     12.26163
-   ]
+   ],
+   "titolo": {
+    "it": "Da cosa nasce cosa. Atelier 2025-2026",
+    "en": "One Thing Leads to Another. Atelier 2025–2026",
+    "de": "Aus einem wird das andere. Atelier 2025–2026",
+    "fr": "Une chose en amène une autre. Atelier 2025–2026",
+    "es": "Una cosa lleva a otra. Atelier 2025–2026",
+    "ru": "Одно рождает другое. Мастерская 2025–2026",
+    "ja": "ひとつのことから次へ。アトリエ 2025–2026",
+    "zh": "事事相生。工作室 2025–2026",
+    "ko": "하나가 또 다른 하나를 낳는다. 아틀리에 2025–2026"
+   }
   },
   {
    "id": "players",
@@ -294,7 +479,14 @@
    "end": "2027-02-14",
    "note": {
     "it": "Mostra che si gioca: cabinati arcade, console e postazioni interattive.",
-    "en": "An exhibition you play: arcade cabinets, consoles, interactive stations."
+    "en": "An exhibition you play: arcade cabinets, consoles, interactive stations.",
+    "de": "Eine Ausstellung zum Mitspielen: Spielautomaten, Konsolen, interaktive Stationen.",
+    "fr": "Une exposition où l'on joue : bornes d'arcade, consoles, stations interactives.",
+    "es": "Una exposición para jugar: máquinas recreativas, consolas, estaciones interactivas.",
+    "ru": "Выставка, в которую можно играть: игровые автоматы, консоли, интерактивные станции.",
+    "ja": "遊んで体験する展覧会:アーケード筐体、ゲーム機、インタラクティブな展示。",
+    "zh": "一场可以“玩”的展览:街机、游戏主机和互动展台。",
+    "ko": "직접 즐기는 전시: 아케이드 게임기, 콘솔, 체험형 스테이션."
    },
    "url": "https://www.m9museum.it/mostre/players/",
    "source": "https://www.m9museum.it/mostre/players/",
@@ -302,7 +494,18 @@
    "ll": [
     45.49167,
     12.2406
-   ]
+   ],
+   "titolo": {
+    "it": "PLAYERS. Giochi, Videogiochi, Cultura e Società",
+    "en": "PLAYERS. Games, Video Games, Culture and Society",
+    "de": "PLAYERS. Spiele, Videospiele, Kultur und Gesellschaft",
+    "fr": "PLAYERS. Jeux, jeux vidéo, culture et société",
+    "es": "PLAYERS. Juegos, videojuegos, cultura y sociedad",
+    "ru": "PLAYERS. Игры, видеоигры, культура и общество",
+    "ja": "PLAYERS. ゲーム、ビデオゲーム、文化と社会",
+    "zh": "PLAYERS:游戏、电子游戏、文化与社会",
+    "ko": "PLAYERS. 게임, 비디오게임, 문화와 사회"
+   }
   },
   {
    "id": "ail",
@@ -314,7 +517,14 @@
    "end": "2026-12-01",
    "note": {
     "it": "Sale Apollinee.",
-    "en": "Sale Apollinee."
+    "en": "Sale Apollinee.",
+    "de": "Sale Apollinee.",
+    "fr": "Sale Apollinee.",
+    "es": "Sale Apollinee.",
+    "ru": "Sale Apollinee (Аполлиновы залы).",
+    "ja": "サーレ・アポッリネ(アポロの間)。",
+    "zh": "阿波罗厅(Sale Apollinee)。",
+    "ko": "살레 아폴리네(아폴로 홀)."
    },
    "url": "https://feniceonline.tm.vivaticket.com/biglietteria/listaEventiPub.do",
    "source": "https://feniceonline.tm.vivaticket.com/biglietteria/listaEventiPub.do",
@@ -325,7 +535,18 @@
    "ll": [
     45.43371,
     12.33386
-   ]
+   ],
+   "titolo": {
+    "it": "Concerto in favore di AIL",
+    "en": "Benefit concert for AIL",
+    "de": "Benefizkonzert zugunsten von AIL",
+    "fr": "Concert au profit de l'AIL",
+    "es": "Concierto a beneficio de AIL",
+    "ru": "Благотворительный концерт в пользу AIL",
+    "ja": "AIL支援のチャリティ・コンサート",
+    "zh": "AIL 慈善音乐会",
+    "ko": "AIL을 위한 자선 콘서트"
+   }
   },
   {
    "id": "tasca",
@@ -337,7 +558,14 @@
    "end": "2026-12-02",
    "note": {
     "it": "Jazz nelle Sale Apollinee.",
-    "en": "Jazz in the Sale Apollinee."
+    "en": "Jazz in the Sale Apollinee.",
+    "de": "Jazz in den Sale Apollinee.",
+    "fr": "Du jazz dans les Sale Apollinee.",
+    "es": "Jazz en las Sale Apollinee.",
+    "ru": "Джаз в Sale Apollinee (Аполлиновы залы).",
+    "ja": "サーレ・アポッリネ(アポロの間)でのジャズ。",
+    "zh": "阿波罗厅里的爵士乐。",
+    "ko": "살레 아폴리네(아폴로 홀)에서 열리는 재즈."
    },
    "url": "https://feniceonline.tm.vivaticket.com/biglietteria/listaEventiPub.do",
    "source": "https://feniceonline.tm.vivaticket.com/biglietteria/listaEventiPub.do",
@@ -360,7 +588,14 @@
    "end": "2026-12-03",
    "note": {
     "it": "Sale Apollinee.",
-    "en": "Sale Apollinee."
+    "en": "Sale Apollinee.",
+    "de": "Sale Apollinee.",
+    "fr": "Sale Apollinee.",
+    "es": "Sale Apollinee.",
+    "ru": "Sale Apollinee (Аполлиновы залы).",
+    "ja": "サーレ・アポッリネ(アポロの間)。",
+    "zh": "阿波罗厅(Sale Apollinee)。",
+    "ko": "살레 아폴리네(아폴로 홀)."
    },
    "url": "https://feniceonline.tm.vivaticket.com/biglietteria/listaEventiPub.do",
    "source": "https://feniceonline.tm.vivaticket.com/biglietteria/listaEventiPub.do",
@@ -371,7 +606,18 @@
    "ll": [
     45.43371,
     12.33386
-   ]
+   ],
+   "titolo": {
+    "it": "György Kurtág compie 100 anni!",
+    "en": "György Kurtág turns 100!",
+    "de": "György Kurtág wird 100!",
+    "fr": "György Kurtág fête ses 100 ans !",
+    "es": "¡György Kurtág cumple 100 años!",
+    "ru": "Дьёрдю Куртагу — 100 лет!",
+    "ja": "ジェルジ・クルターグ、100歳に!",
+    "zh": "捷尔吉·库尔塔格迎来百岁!",
+    "ko": "죄르지 쿠르타그, 100세를 맞다!"
+   }
   },
   {
    "id": "ioffe",
@@ -383,7 +629,14 @@
    "end": "2026-12-06",
    "note": {
     "it": "Čajkovskij (Capriccio italiano, Mozartiana) e Rachmaninov, Sinfonia n. 3.",
-    "en": "Tchaikovsky (Capriccio italien, Mozartiana) and Rachmaninoff's Symphony No. 3."
+    "en": "Tchaikovsky (Capriccio italien, Mozartiana) and Rachmaninoff's Symphony No. 3.",
+    "de": "Tschaikowsky (Capriccio italien, Mozartiana) und Rachmaninows Sinfonie Nr. 3.",
+    "fr": "Tchaïkovski (Capriccio italien, Mozartiana) et la Symphonie no 3 de Rachmaninov.",
+    "es": "Chaikovski (Capriccio italien, Mozartiana) y la Sinfonía n.º 3 de Rajmáninov.",
+    "ru": "Чайковский («Итальянское каприччио», «Моцартиана») и Третья симфония Рахманинова.",
+    "ja": "チャイコフスキー(『イタリア奇想曲』『モーツァルティアーナ』)とラフマニノフの交響曲第3番。",
+    "zh": "柴可夫斯基(《意大利随想曲》《莫扎特组曲》)与拉赫玛尼诺夫第三交响曲。",
+    "ko": "차이콥스키(〈이탈리아 기상곡〉, 〈모차르티아나〉)와 라흐마니노프 교향곡 3번."
    },
    "url": "https://www.teatrolafenice.it/event/alevtinaiofferachmaninovtchaikovsky/",
    "source": "https://www.teatrolafenice.it/event/alevtinaiofferachmaninovtchaikovsky/",
@@ -396,7 +649,18 @@
    "ll": [
     45.43371,
     12.33386
-   ]
+   ],
+   "titolo": {
+    "it": "Concerto · dir. Alevtina Ioffe",
+    "en": "Concert · cond. Alevtina Ioffe",
+    "de": "Konzert · Leitung: Alevtina Ioffe",
+    "fr": "Concert · dir. Alevtina Ioffe",
+    "es": "Concierto · dir. Alevtina Ioffe",
+    "ru": "Концерт · дирижёр Алевтина Иоффе",
+    "ja": "コンサート · 指揮:アレフチーナ・イオッフェ",
+    "zh": "音乐会 · 指挥:阿列芙蒂娜·约菲",
+    "ko": "콘서트 · 지휘 알레프티나 이오페"
+   }
   },
   {
    "id": "etoiles",
@@ -408,7 +672,14 @@
    "end": "2026-12-13",
    "note": {
     "it": "Étoiles del Royal Ballet e non solo, con l'Orchestra della Fenice.",
-    "en": "Stars of the Royal Ballet and more, with La Fenice Orchestra."
+    "en": "Stars of the Royal Ballet and more, with La Fenice Orchestra.",
+    "de": "Stars des Royal Ballet und weitere Gäste, mit dem Orchester des La Fenice.",
+    "fr": "Des étoiles du Royal Ballet et d'autres artistes, avec l'Orchestre de La Fenice.",
+    "es": "Estrellas del Royal Ballet y más, con la Orquesta del Teatro La Fenice.",
+    "ru": "Звёзды Королевского балета и не только, с оркестром театра «Ла Фениче».",
+    "ja": "ロイヤル・バレエのスターたちほか、フェニーチェ劇場管弦楽団と共演。",
+    "zh": "皇家芭蕾舞团的明星等演出者,携凤凰歌剧院管弦乐团同台。",
+    "ko": "로열 발레단의 스타들과 그 밖의 출연진, 라 페니체 오케스트라와 함께."
    },
    "url": "https://www.teatrolafenice.it/nuova-stagione-2026-2027/",
    "source": "https://www.teatrolafenice.it/wp-content/uploads/2026/11/pds-generale-fenice-26-27_web.pdf",
@@ -420,7 +691,18 @@
    "ll": [
     45.43371,
     12.33386
-   ]
+   ],
+   "titolo": {
+    "it": "Les Étoiles – gala internazionale di danza",
+    "en": "Les Étoiles – international dance gala",
+    "de": "Les Étoiles – internationale Tanzgala",
+    "fr": "Les Étoiles – gala international de danse",
+    "es": "Les Étoiles – gala internacional de danza",
+    "ru": "Les Étoiles — международный гала-концерт балета",
+    "ja": "レ・エトワール ― 国際ダンス・ガラ",
+    "zh": "Les Étoiles——国际舞蹈盛典",
+    "ko": "레 에투알 – 국제 무용 갈라"
+   }
   },
   {
    "id": "natale-marciana",
@@ -432,7 +714,14 @@
    "end": "2026-12-16",
    "note": {
     "it": "Omaggio a Giovanni Legrenzi, dir. Marco Gemmani (il 15 solo su invito).",
-    "en": "Tribute to Giovanni Legrenzi, cond. Marco Gemmani (15 Dec by invitation only)."
+    "en": "Tribute to Giovanni Legrenzi, cond. Marco Gemmani (15 Dec by invitation only).",
+    "de": "Hommage an Giovanni Legrenzi, Leitung: Marco Gemmani (15. Dez. nur auf Einladung).",
+    "fr": "Hommage à Giovanni Legrenzi, direction Marco Gemmani (15 déc. sur invitation uniquement).",
+    "es": "Homenaje a Giovanni Legrenzi, dirige Marco Gemmani (15 dic. solo con invitación).",
+    "ru": "Дань памяти Джованни Легренци, дирижёр Марко Джеммани (15 дек. — только по приглашениям).",
+    "ja": "ジョヴァンニ・レグレンツィへのオマージュ。指揮:マルコ・ジェンマーニ(12月15日は招待者のみ)。",
+    "zh": "向乔瓦尼·莱格伦齐致敬,指挥:Marco Gemmani(12 月 15 日仅限受邀者)。",
+    "ko": "조반니 레그렌치에게 바치는 헌정 공연, 지휘 마르코 젬마니(12월 15일은 초대객 전용)."
    },
    "url": "https://www.teatrolafenice.it/nuova-stagione-2026-2027/",
    "source": "https://www.teatrolafenice.it/wp-content/uploads/2026/11/pds-generale-fenice-26-27_web.pdf",
@@ -443,7 +732,18 @@
    "ll": [
     45.43455,
     12.33982
-   ]
+   ],
+   "titolo": {
+    "it": "Concerto di Natale · Cappella Marciana",
+    "en": "Christmas concert · Cappella Marciana",
+    "de": "Weihnachtskonzert · Cappella Marciana",
+    "fr": "Concert de Noël · Cappella Marciana",
+    "es": "Concierto de Navidad · Cappella Marciana",
+    "ru": "Рождественский концерт · Cappella Marciana",
+    "ja": "クリスマス・コンサート · カッペッラ・マルチャーナ",
+    "zh": "圣诞音乐会 · Cappella Marciana",
+    "ko": "크리스마스 콘서트 · 카펠라 마르차나"
+   }
   },
   {
    "id": "kochanovsky",
@@ -455,7 +755,14 @@
    "end": "2026-12-18",
    "note": {
     "it": "Glinka, Rimskij-Korsakov (La notte prima di Natale), Čajkovskij ‘Sogni d'inverno’.",
-    "en": "Glinka, Rimsky-Korsakov (Christmas Eve), Tchaikovsky 'Winter Daydreams'."
+    "en": "Glinka, Rimsky-Korsakov (Christmas Eve), Tchaikovsky 'Winter Daydreams'.",
+    "de": "Glinka, Rimski-Korsakow (Heiligabend), Tschaikowsky „Winterträume“.",
+    "fr": "Glinka, Rimski-Korsakov (veille de Noël), Tchaïkovski « Rêves d'hiver ».",
+    "es": "Glinka, Rimski-Kórsakov (Nochebuena), Chaikovski «Sueños de invierno».",
+    "ru": "Глинка, Римский-Корсаков (в канун Рождества), Чайковский — «Зимние грёзы».",
+    "ja": "グリンカ、リムスキー=コルサコフ(クリスマス・イヴ)、チャイコフスキー『冬の日の幻想』。",
+    "zh": "格林卡、里姆斯基-科萨科夫(平安夜)、柴可夫斯基《冬日梦幻》。",
+    "ko": "글린카, 림스키코르사코프(크리스마스 이브), 차이콥스키 〈겨울날의 몽상〉."
    },
    "url": "https://www.teatrolafenice.it/event/stanislavkochanovskyglinkakorsakovtchaikovsky/",
    "source": "https://www.teatrolafenice.it/event/stanislavkochanovskyglinkakorsakovtchaikovsky/",
@@ -467,7 +774,18 @@
    "ll": [
     45.43371,
     12.33386
-   ]
+   ],
+   "titolo": {
+    "it": "Concerto · dir. Stanislav Kochanovsky",
+    "en": "Concert · cond. Stanislav Kochanovsky",
+    "de": "Konzert · Leitung: Stanislav Kochanovsky",
+    "fr": "Concert · dir. Stanislav Kochanovsky",
+    "es": "Concierto · dir. Stanislav Kochanovsky",
+    "ru": "Концерт · дирижёр Станислав Кочановский",
+    "ja": "コンサート · 指揮:スタニスラフ・コチャノフスキー",
+    "zh": "音乐会 · 指挥:斯坦尼斯拉夫·科恰诺夫斯基",
+    "ko": "콘서트 · 지휘 스타니슬라프 코찬놉스키"
+   }
   },
   {
    "id": "bigvocal-goldoni",
@@ -479,7 +797,14 @@
    "end": "2026-12-20",
    "note": {
     "it": "Concerto-spettacolo con 200 coristi.",
-    "en": "Concert-show with 200 singers."
+    "en": "Concert-show with 200 singers.",
+    "de": "Konzertshow mit 200 Sängerinnen und Sängern.",
+    "fr": "Concert-spectacle avec 200 chanteurs.",
+    "es": "Concierto-espectáculo con 200 cantantes.",
+    "ru": "Концерт-шоу с участием 200 певцов.",
+    "ja": "200人の歌い手によるコンサート・ショー。",
+    "zh": "200 位歌手共同呈现的音乐会演出。",
+    "ko": "200명의 가수가 함께하는 콘서트 쇼."
    },
    "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
    "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
@@ -492,7 +817,18 @@
    "ll": [
     45.43635,
     12.33522
-   ]
+   ],
+   "titolo": {
+    "it": "Big Vocal Orchestra · Stand up. La luce del Natale",
+    "en": "Big Vocal Orchestra · Stand up. The Light of Christmas",
+    "de": "Big Vocal Orchestra · Stand up. Das Licht der Weihnacht",
+    "fr": "Big Vocal Orchestra · Stand up. La lumière de Noël",
+    "es": "Big Vocal Orchestra · Stand up. La luz de la Navidad",
+    "ru": "Big Vocal Orchestra · Stand up. Свет Рождества",
+    "ja": "ビッグ・ヴォーカル・オーケストラ · Stand up. クリスマスの光",
+    "zh": "Big Vocal Orchestra · Stand up:圣诞之光",
+    "ko": "빅 보컬 오케스트라 · Stand up. 크리스마스의 빛"
+   }
   },
   {
    "id": "bigvocal-piazzetta",
@@ -504,7 +840,14 @@
    "end": "2026-12-29",
    "note": {
     "it": "200 voci tra Piazzetta San Marco e la Loggia Foscara di Palazzo Ducale.",
-    "en": "200 voices between Piazzetta San Marco and the Doge's Palace Loggia Foscara."
+    "en": "200 voices between Piazzetta San Marco and the Doge's Palace Loggia Foscara.",
+    "de": "200 Stimmen zwischen der Piazzetta San Marco und der Loggia Foscara des Dogenpalasts.",
+    "fr": "200 voix entre la Piazzetta San Marco et la Loggia Foscara du Palais des Doges.",
+    "es": "200 voces entre la Piazzetta San Marco y la Loggia Foscara del Palacio Ducal.",
+    "ru": "200 голосов между Пьяццеттой Сан-Марко и Лоджией Фоскара Дворца дожей.",
+    "ja": "サン・マルコ小広場とドゥカーレ宮殿フォスカラ回廊の間に響く200人の歌声。",
+    "zh": "200 位歌者的歌声在圣马可小广场与总督宫福斯卡拉回廊之间回荡。",
+    "ko": "산 마르코 소광장과 두칼레 궁전 포스카라 로지아 사이에 울려 퍼지는 200명의 목소리."
    },
    "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
    "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
@@ -515,7 +858,18 @@
    "ll": [
     45.43375,
     12.3396
-   ]
+   ],
+   "titolo": {
+    "it": "Big Vocal Orchestra in Piazzetta",
+    "en": "Big Vocal Orchestra in the Piazzetta",
+    "de": "Big Vocal Orchestra auf der Piazzetta",
+    "fr": "Big Vocal Orchestra sur la Piazzetta",
+    "es": "Big Vocal Orchestra en la Piazzetta",
+    "ru": "Big Vocal Orchestra на Пьяццетте",
+    "ja": "ビッグ・ヴォーカル・オーケストラ、小広場に登場",
+    "zh": "Big Vocal Orchestra 在小广场演出",
+    "ko": "빅 보컬 오케스트라, 피아체타에서"
+   }
   },
   {
    "id": "capodanno",
@@ -527,7 +881,14 @@
    "end": "2027-01-01",
    "note": {
     "it": "Con Asmik Grigorian e Martin Muehle. Online risultava esaurito al 24/11.",
-    "en": "With Asmik Grigorian and Martin Muehle. Shown as sold out online on 24 Nov."
+    "en": "With Asmik Grigorian and Martin Muehle. Shown as sold out online on 24 Nov.",
+    "de": "Mit Asmik Grigorian und Martin Muehle. Am 24. Nov. online als ausverkauft angezeigt.",
+    "fr": "Avec Asmik Grigorian et Martin Muehle. Affiché complet en ligne le 24 nov.",
+    "es": "Con Asmik Grigorian y Martin Muehle. Aparecía como agotado en línea el 24 de nov.",
+    "ru": "С Асмик Григорян и Мартином Мюле. По состоянию на 24 ноября онлайн билеты были распроданы.",
+    "ja": "アスミク・グリゴリアンとマーティン・ミュレが出演。11月24日時点でオンラインでは完売表示。",
+    "zh": "由阿斯米克·格里戈良与 Martin Muehle 主演。11 月 24 日线上显示已售罄。",
+    "ko": "아스믹 그리고리안과 마르틴 뮐레 출연. 11월 24일 기준 온라인 매진으로 표시됨."
    },
    "url": "https://www.teatrolafenice.it/nuova-stagione-2026-2027/",
    "source": "https://www.teatrolafenice.it/wp-content/uploads/2026/11/pds-generale-fenice-26-27_web.pdf",
@@ -541,19 +902,47 @@
    "ll": [
     45.43371,
     12.33386
-   ]
+   ],
+   "titolo": {
+    "it": "Concerto di Capodanno · dir. Gianandrea Noseda",
+    "en": "New Year's Concert · cond. Gianandrea Noseda",
+    "de": "Neujahrskonzert · Leitung: Gianandrea Noseda",
+    "fr": "Concert du Nouvel An · dir. Gianandrea Noseda",
+    "es": "Concierto de Año Nuevo · dir. Gianandrea Noseda",
+    "ru": "Новогодний концерт · дирижёр Джанандреа Нозеда",
+    "ja": "ニューイヤー・コンサート · 指揮:ジャナンドレア・ノセダ",
+    "zh": "新年音乐会 · 指挥:詹安德烈亚·诺塞达",
+    "ko": "신년 음악회 · 지휘 잔안드레아 노세다"
+   }
   },
   {
    "id": "luminarie",
    "cat": "festa",
    "title": "Luci di Natale tra San Marco e Rialto",
-   "venue": "Area Marciana e Rialto",
+   "venue": {
+    "it": "Area Marciana e Rialto",
+    "en": "St Mark's and Rialto area",
+    "de": "Markusplatz- und Rialto-Gebiet",
+    "fr": "Quartier Saint-Marc et Rialto",
+    "es": "Zona de San Marcos y Rialto",
+    "ru": "Район Сан-Марко и Риальто",
+    "ja": "サン・マルコ地区とリアルト地区",
+    "zh": "圣马可与里亚尔托区域",
+    "ko": "산 마르코·리알토 지역"
+   },
    "area": "San Marco · Rialto",
    "start": "2026-11-20",
    "end": "2027-01-07",
    "note": {
     "it": "Luminarie e albero in Piazzetta San Marco.",
-    "en": "Christmas lights and the tree in Piazzetta San Marco."
+    "en": "Christmas lights and the tree in Piazzetta San Marco.",
+    "de": "Weihnachtsbeleuchtung und Christbaum auf der Piazzetta San Marco.",
+    "fr": "Illuminations de Noël et sapin sur la Piazzetta San Marco.",
+    "es": "Luces de Navidad y árbol en la Piazzetta San Marco.",
+    "ru": "Рождественская иллюминация и ёлка на Пьяццетте Сан-Марко.",
+    "ja": "サン・マルコ小広場のクリスマス・イルミネーションとツリー。",
+    "zh": "圣马可小广场的圣诞彩灯与圣诞树。",
+    "ko": "산 마르코 소광장의 크리스마스 조명과 트리."
    },
    "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
    "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
@@ -561,7 +950,18 @@
    "ll": [
     45.43375,
     12.3396
-   ]
+   ],
+   "titolo": {
+    "it": "Luci di Natale tra San Marco e Rialto",
+    "en": "Christmas lights between San Marco and Rialto",
+    "de": "Weihnachtsbeleuchtung zwischen San Marco und Rialto",
+    "fr": "Illuminations de Noël entre San Marco et le Rialto",
+    "es": "Luces de Navidad entre San Marco y Rialto",
+    "ru": "Рождественская иллюминация между Сан-Марко и Риальто",
+    "ja": "サン・マルコとリアルトを結ぶクリスマス・イルミネーション",
+    "zh": "圣马可与里亚尔托之间的圣诞彩灯",
+    "ko": "산 마르코와 리알토 사이의 크리스마스 조명"
+   }
   },
   {
    "id": "pattinaggio",
@@ -573,7 +973,14 @@
    "end": "2027-02-09",
    "note": {
     "it": "Nel grande campo di San Polo, fino a Carnevale.",
-    "en": "In the large Campo San Polo, until Carnival."
+    "en": "In the large Campo San Polo, until Carnival.",
+    "de": "Auf dem großen Campo San Polo, bis zum Karneval.",
+    "fr": "Dans le grand Campo San Polo, jusqu'au Carnaval.",
+    "es": "En el gran Campo San Polo, hasta Carnaval.",
+    "ru": "На большой площади Кампо-Сан-Поло, до самого Карнавала.",
+    "ja": "広々としたサン・ポーロ広場で、カーニバルまで。",
+    "zh": "在开阔的圣波罗广场,持续到狂欢节。",
+    "ko": "넓은 산 폴로 광장에서 카니발까지 이어집니다."
    },
    "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
    "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
@@ -581,7 +988,18 @@
    "ll": [
     45.43757,
     12.32992
-   ]
+   ],
+   "titolo": {
+    "it": "Pista di pattinaggio sul ghiaccio",
+    "en": "Ice-skating rink",
+    "de": "Eislaufbahn",
+    "fr": "Patinoire",
+    "es": "Pista de patinaje sobre hielo",
+    "ru": "Ледовый каток",
+    "ja": "アイススケートリンク",
+    "zh": "溜冰场",
+    "ko": "아이스 스케이트장"
+   }
   },
   {
    "id": "santamarta",
@@ -593,7 +1011,14 @@
    "end": "2026-12-03",
    "note": {
     "it": "Accensione dell'albero dalle 17.",
-    "en": "Tree lighting from 5 pm."
+    "en": "Tree lighting from 5 pm.",
+    "de": "Weihnachtsbaum-Beleuchtung ab 17 Uhr.",
+    "fr": "Illumination du sapin à partir de 17h.",
+    "es": "Encendido del árbol desde las 17:00.",
+    "ru": "Зажжение ёлки с 17:00.",
+    "ja": "ツリーの点灯は17時から。",
+    "zh": "圣诞树 17:00 起点亮。",
+    "ko": "트리 점등은 오후 5시부터."
    },
    "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
    "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
@@ -604,7 +1029,18 @@
    "ll": [
     45.43353,
     12.31125
-   ]
+   ],
+   "titolo": {
+    "it": "Albero di Santa Marta con i Joy Singers",
+    "en": "Santa Marta Tree with the Joy Singers",
+    "de": "Weihnachtsbaum von Santa Marta mit den Joy Singers",
+    "fr": "Sapin de Santa Marta avec les Joy Singers",
+    "es": "Árbol de Santa Marta con los Joy Singers",
+    "ru": "Ёлка Санта-Марты с хором Joy Singers",
+    "ja": "サンタ・マルタのツリーとジョイ・シンガーズ",
+    "zh": "圣玛尔塔圣诞树与 Joy Singers 合唱团",
+    "ko": "산타 마르타의 트리와 조이 싱어즈"
+   }
   },
   {
    "id": "antiquariato",
@@ -616,7 +1052,14 @@
    "end": "2026-12-06",
    "note": {
     "it": "Lo storico mercatino, dal 1970.",
-    "en": "The historic antiques market, since 1970."
+    "en": "The historic antiques market, since 1970.",
+    "de": "Der historische Antiquitätenmarkt, seit 1970.",
+    "fr": "Le marché historique d'antiquités, depuis 1970.",
+    "es": "El histórico mercado de antigüedades, desde 1970.",
+    "ru": "Исторический рынок антиквариата — с 1970 года.",
+    "ja": "1970年から続く、歴史あるアンティーク市。",
+    "zh": "自 1970 年延续至今的古董市集。",
+    "ko": "1970년부터 이어져 온 유서 깊은 골동품 시장."
    },
    "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
    "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
@@ -624,7 +1067,18 @@
    "ll": [
     45.43281,
     12.33168
-   ]
+   ],
+   "titolo": {
+    "it": "Mercatino dell'antiquariato di Campo San Maurizio",
+    "en": "Antiques market of Campo San Maurizio",
+    "de": "Antiquitätenmarkt am Campo San Maurizio",
+    "fr": "Marché d'antiquités du Campo San Maurizio",
+    "es": "Mercadillo de antigüedades del Campo San Maurizio",
+    "ru": "Рынок антиквариата на Кампо-Сан-Маурицио",
+    "ja": "サン・マウリツィオ広場のアンティーク市",
+    "zh": "圣毛里齐奥广场古董市集",
+    "ko": "캄포 산 마우리치오 골동품 시장"
+   }
   },
   {
    "id": "burano-natale",
@@ -636,7 +1090,14 @@
    "end": "2026-12-05",
    "note": {
     "it": "Coro di bambini e associazioni dell'isola, dalle 17.",
-    "en": "Children's choir and island associations, from 5 pm."
+    "en": "Children's choir and island associations, from 5 pm.",
+    "de": "Kinderchor und Vereine der Insel, ab 17 Uhr.",
+    "fr": "Chorale d'enfants et associations de l'île, à partir de 17h.",
+    "es": "Coro infantil y asociaciones de la isla, desde las 17:00.",
+    "ru": "Детский хор и объединения острова, с 17:00.",
+    "ja": "子どもの合唱団と島の団体が登場。17時から。",
+    "zh": "儿童合唱团与岛上社团表演,17:00 起。",
+    "ko": "어린이 합창단과 섬 단체들이 참여합니다. 오후 5시부터."
    },
    "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
    "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
@@ -647,7 +1108,18 @@
    "ll": [
     45.48453,
     12.4187
-   ]
+   ],
+   "titolo": {
+    "it": "Accendiamo il Natale a Burano",
+    "en": "Let's Light Up Christmas in Burano",
+    "de": "Weihnachten in Burano wird entzündet",
+    "fr": "Allumons Noël à Burano",
+    "es": "Encendamos la Navidad en Burano",
+    "ru": "Зажжём Рождество на Бурано",
+    "ja": "ブラーノのクリスマス点灯式",
+    "zh": "点亮布拉诺的圣诞",
+    "ko": "부라노의 크리스마스 점등"
+   }
   },
   {
    "id": "lido-cinema",
@@ -659,7 +1131,14 @@
    "end": "2026-12-13",
    "note": {
     "it": "Concerti, laboratori, Casa di Babbo Natale.",
-    "en": "Concerts, workshops, Santa's House."
+    "en": "Concerts, workshops, Santa's House.",
+    "de": "Konzerte, Workshops, Haus des Weihnachtsmanns.",
+    "fr": "Concerts, ateliers, Maison du Père Noël.",
+    "es": "Conciertos, talleres, Casa de Papá Noel.",
+    "ru": "Концерты, мастер-классы, Дом Деда Мороза.",
+    "ja": "コンサート、ワークショップ、サンタクロースの家。",
+    "zh": "音乐会、工作坊和圣诞老人小屋。",
+    "ko": "콘서트, 워크숍, 산타의 집."
    },
    "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
    "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
@@ -667,7 +1146,18 @@
    "ll": [
     45.40588,
     12.36708
-   ]
+   ],
+   "titolo": {
+    "it": "Isola del Natale al Palazzo del Cinema",
+    "en": "Christmas Island at the Palazzo del Cinema",
+    "de": "Weihnachtsinsel am Palazzo del Cinema",
+    "fr": "L'île de Noël au Palazzo del Cinema",
+    "es": "Isla de Navidad en el Palazzo del Cinema",
+    "ru": "Рождественский остров у Дворца кино (Palazzo del Cinema)",
+    "ja": "パラッツォ・デル・チネマのクリスマス・アイランド",
+    "zh": "电影宫(Palazzo del Cinema)圣诞岛",
+    "ko": "팔라초 델 치네마의 크리스마스 아일랜드"
+   }
   },
   {
    "id": "sansimeon",
@@ -679,7 +1169,14 @@
    "end": "2026-12-13",
    "note": {
     "it": "Laboratori per bambini, artigianato e due concerti serali.",
-    "en": "Kids' workshops, crafts and two evening concerts."
+    "en": "Kids' workshops, crafts and two evening concerts.",
+    "de": "Workshops für Kinder, Kunsthandwerk und zwei Abendkonzerte.",
+    "fr": "Ateliers pour enfants, artisanat et deux concerts en soirée.",
+    "es": "Talleres infantiles, artesanía y dos conciertos nocturnos.",
+    "ru": "Детские мастер-классы, ремёсла и два вечерних концерта.",
+    "ja": "子ども向けワークショップ、クラフト、夜のコンサート2回。",
+    "zh": "儿童工作坊、手工艺以及两场夜间音乐会。",
+    "ko": "어린이 워크숍, 수공예, 저녁 콘서트 두 차례."
    },
    "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
    "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
@@ -687,7 +1184,18 @@
    "ll": [
     45.44109,
     12.32411
-   ]
+   ],
+   "titolo": {
+    "it": "Festa di Natale in Campo San Simeon Grande",
+    "en": "Christmas Party in Campo San Simeon Grande",
+    "de": "Weihnachtsfest auf dem Campo San Simeon Grande",
+    "fr": "Fête de Noël au Campo San Simeon Grande",
+    "es": "Fiesta de Navidad en el Campo San Simeon Grande",
+    "ru": "Рождественский праздник на Кампо-Сан-Симеон-Гранде",
+    "ja": "サン・シメオン・グランデ広場のクリスマス・パーティー",
+    "zh": "圣西梅翁大广场圣诞庆典",
+    "ko": "캄포 산 시메온 그란데의 크리스마스 파티"
+   }
   },
   {
    "id": "corsa-babbi",
@@ -699,26 +1207,61 @@
    "end": "2026-12-13",
    "note": {
     "it": "Partenza alle 9 da Campo San Giacomo dell'Orio.",
-    "en": "Starts 9 am from Campo San Giacomo dell'Orio."
+    "en": "Starts 9 am from Campo San Giacomo dell'Orio.",
+    "de": "Start um 9 Uhr am Campo San Giacomo dell'Orio.",
+    "fr": "Départ à 9h du Campo San Giacomo dell'Orio.",
+    "es": "Salida a las 9:00 desde el Campo San Giacomo dell'Orio.",
+    "ru": "Старт в 9:00 от Кампо-Сан-Джакомо-дель-Орио.",
+    "ja": "朝9時、サン・ジャコモ・デッロリオ広場から出発します。",
+    "zh": "上午 9 点从 San Giacomo dell'Orio 广场出发。",
+    "ko": "오전 9시 캄포 산 자코모 델로리오에서 출발합니다."
    },
    "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
    "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
    "free": false,
    "times": [
     "2026-12-13T09:00"
-   ]
+   ],
+   "titolo": {
+    "it": "Corsa dei Babbi Natale (5 km)",
+    "en": "Santa Claus Run (5 km)",
+    "de": "Weihnachtsmann-Lauf (5 km)",
+    "fr": "Course des Pères Noël (5 km)",
+    "es": "Carrera de los Papás Noel (5 km)",
+    "ru": "Забег Дедов Морозов (5 км)",
+    "ja": "サンタクロース・ラン(5km)",
+    "zh": "圣诞老人跑(5 公里)",
+    "ko": "산타클로스 달리기(5km)"
+   }
   },
   {
    "id": "corteo-babbi",
    "cat": "festa",
    "title": "Corteo acqueo dei Babbi Natale",
    "venue": "Canal Grande",
-   "area": "Centro storico",
+   "area": {
+    "it": "Centro storico",
+    "en": "Historic centre",
+    "de": "Historisches Zentrum",
+    "fr": "Centre historique",
+    "es": "Centro histórico",
+    "ru": "Исторический центр",
+    "ja": "歴史地区",
+    "zh": "历史中心",
+    "ko": "역사 지구"
+   },
    "start": "2026-12-20",
    "end": "2026-12-20",
    "note": {
     "it": "Decine di Babbi Natale a remi lungo il Canal Grande, dalle 10.",
-    "en": "Dozens of rowing Santas along the Grand Canal, from 10 am."
+    "en": "Dozens of rowing Santas along the Grand Canal, from 10 am.",
+    "de": "Dutzende rudernde Weihnachtsmänner auf dem Canal Grande, ab 10 Uhr.",
+    "fr": "Des dizaines de Pères Noël à la rame sur le Grand Canal, dès 10h.",
+    "es": "Decenas de Papás Noel remando por el Gran Canal, desde las 10:00.",
+    "ru": "Десятки гребущих Дедов Морозов по Гранд-каналу, с 10:00.",
+    "ja": "大運河を漕ぎ進む数十人のサンタクロース。10時から。",
+    "zh": "数十位划船的圣诞老人沿大运河划行,10:00 起。",
+    "ko": "대운하를 따라 노를 젓는 수십 명의 산타, 오전 10시부터."
    },
    "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
    "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
@@ -726,7 +1269,18 @@
    "times": [
     "2026-12-20T10:00"
    ],
-   "highlight": true
+   "highlight": true,
+   "titolo": {
+    "it": "Corteo acqueo dei Babbi Natale",
+    "en": "Santa Claus Water Parade",
+    "de": "Wasserparade der Weihnachtsmänner",
+    "fr": "Cortège nautique des Pères Noël",
+    "es": "Desfile acuático de los Papás Noel",
+    "ru": "Водное шествие Дедов Морозов",
+    "ja": "サンタクロースの水上パレード",
+    "zh": "圣诞老人水上巡游",
+    "ko": "산타클로스 수상 퍼레이드"
+   }
   },
   {
    "id": "bejart",
@@ -738,7 +1292,14 @@
    "end": "2027-01-17",
    "note": {
     "it": "Trilogia nel centenario della nascita di Maurice Béjart: Serait-ce la mort?, L'Uccello di fuoco, Boléro.",
-    "en": "A trilogy for the centenary of Maurice Béjart's birth: Serait-ce la mort?, The Firebird, Boléro."
+    "en": "A trilogy for the centenary of Maurice Béjart's birth: Serait-ce la mort?, The Firebird, Boléro.",
+    "de": "Eine Trilogie zum 100. Geburtstag von Maurice Béjart: Serait-ce la mort?, Der Feuervogel, Boléro.",
+    "fr": "Une trilogie pour le centenaire de la naissance de Maurice Béjart : Serait-ce la mort ?, L'Oiseau de feu, Boléro.",
+    "es": "Una trilogía por el centenario del nacimiento de Maurice Béjart: Serait-ce la mort?, El pájaro de fuego, Boléro.",
+    "ru": "Трилогия к столетию со дня рождения Мориса Бежара: «Serait-ce la mort?», «Жар-птица», «Болеро».",
+    "ja": "モーリス・ベジャール生誕100年を祝う3部作:『Serait-ce la mort?』『火の鳥』『ボレロ』。",
+    "zh": "纪念莫里斯·贝雅尔诞辰一百周年的三部曲:《Serait-ce la mort?》《火鸟》《波莱罗》。",
+    "ko": "모리스 베자르 탄생 100주년 기념 3부작: 《Serait-ce la mort?》, 《불새》, 《볼레로》."
    },
    "url": "https://www.teatrolafenice.it/event/bejart-ballet-lausanne/",
    "source": "https://www.teatrolafenice.it/event/bejart-ballet-lausanne/",
@@ -765,7 +1326,14 @@
    "end": "2027-01-10",
    "note": {
     "it": "Il Coro del Teatro La Fenice (m° Elena Pierini) con soli, due pianoforti e harmonium.",
-    "en": "La Fenice Chorus (chorus master Elena Pierini) with soloists, two pianos and harmonium."
+    "en": "La Fenice Chorus (chorus master Elena Pierini) with soloists, two pianos and harmonium.",
+    "de": "Der Chor des Teatro La Fenice (Chorleitung: Elena Pierini) mit Solisten, zwei Klavieren und Harmonium.",
+    "fr": "Le Chœur du Teatro La Fenice (chef de chœur : Elena Pierini) avec solistes, deux pianos et harmonium.",
+    "es": "El Coro del Teatro La Fenice (maestra de coro: Elena Pierini) con solistas, dos pianos y armonio.",
+    "ru": "Хор театра «Ла Фениче» (хормейстер Елена Пьерини) с солистами, двумя фортепиано и фисгармонией.",
+    "ja": "ラ・フェニーチェ劇場合唱団(合唱指揮:エレナ・ピエリーニ)。ソリスト、ピアノ2台、ハーモニウムとともに。",
+    "zh": "费尼切剧院合唱团(合唱指挥:埃琳娜·皮埃里尼),与独唱者、两架钢琴和簧风琴同台。",
+    "ko": "라 페니체 극장 합창단(합창 지휘: 엘레나 피에리니), 솔리스트, 피아노 2대, 하르모니움과 함께."
    },
    "url": "https://www.teatrolafenice.it/event/coroalmalibranpetitemessesolennelle/",
    "source": "https://www.teatrolafenice.it/event/coroalmalibranpetitemessesolennelle/",

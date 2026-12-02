@@ -262,42 +262,84 @@
    "voci": [
     {
      "nome": {
-      "it": "Danieli"
+      "it": "Danieli",
+      "de": "Danieli",
+      "fr": "Danieli",
+      "es": "Danieli",
+      "ru": "Danieli",
+      "ja": "Danieli",
+      "zh": "Danieli",
+      "ko": "Danieli"
      },
      "tel": "041 5222254",
      "fonte": "https://www.comune.venezia.it/it/content/servizio-gondola"
     },
     {
      "nome": {
-      "it": "Molo"
+      "it": "Molo",
+      "de": "Molo",
+      "fr": "Molo",
+      "es": "Molo",
+      "ru": "Molo",
+      "ja": "Molo",
+      "zh": "Molo",
+      "ko": "Molo"
      },
      "tel": "041 5200685",
      "fonte": "https://www.comune.venezia.it/it/content/servizio-gondola"
     },
     {
      "nome": {
-      "it": "Dogana"
+      "it": "Dogana",
+      "de": "Dogana",
+      "fr": "Dogana",
+      "es": "Dogana",
+      "ru": "Dogana",
+      "ja": "Dogana",
+      "zh": "Dogana",
+      "ko": "Dogana"
      },
      "tel": "041 5206120",
      "fonte": "https://www.comune.venezia.it/it/content/servizio-gondola"
     },
     {
      "nome": {
-      "it": "Trinità"
+      "it": "Trinità",
+      "de": "Trinità",
+      "fr": "Trinità",
+      "es": "Trinità",
+      "ru": "Trinità",
+      "ja": "Trinità",
+      "zh": "Trinità",
+      "ko": "Trinità"
      },
      "tel": "041 5231837",
      "fonte": "https://www.comune.venezia.it/it/content/servizio-gondola"
     },
     {
      "nome": {
-      "it": "Santa Maria del Giglio"
+      "it": "Santa Maria del Giglio",
+      "de": "Santa Maria del Giglio",
+      "fr": "Santa Maria del Giglio",
+      "es": "Santa Maria del Giglio",
+      "ru": "Santa Maria del Giglio",
+      "ja": "Santa Maria del Giglio",
+      "zh": "Santa Maria del Giglio",
+      "ko": "Santa Maria del Giglio"
      },
      "tel": "041 5222073",
      "fonte": "https://www.comune.venezia.it/it/content/servizio-gondola"
     },
     {
      "nome": {
-      "it": "San Tomà"
+      "it": "San Tomà",
+      "de": "San Tomà",
+      "fr": "San Tomà",
+      "es": "San Tomà",
+      "ru": "San Tomà",
+      "ja": "San Tomà",
+      "zh": "San Tomà",
+      "ko": "San Tomà"
      },
      "tel": "041 5205275",
      "tel2": "340 8677568",
@@ -305,28 +347,56 @@
     },
     {
      "nome": {
-      "it": "San Beneto · Bacino Orseolo"
+      "it": "San Beneto · Bacino Orseolo",
+      "de": "San Beneto · Bacino Orseolo",
+      "fr": "San Beneto · Bacino Orseolo",
+      "es": "San Beneto · Bacino Orseolo",
+      "ru": "San Beneto · Bacino Orseolo",
+      "ja": "San Beneto · Bacino Orseolo",
+      "zh": "San Beneto · Bacino Orseolo",
+      "ko": "San Beneto · Bacino Orseolo"
      },
      "tel": "347 5425236",
      "fonte": "https://www.comune.venezia.it/it/content/servizio-gondola"
     },
     {
      "nome": {
-      "it": "Carbon"
+      "it": "Carbon",
+      "de": "Carbon",
+      "fr": "Carbon",
+      "es": "Carbon",
+      "ru": "Carbon",
+      "ja": "Carbon",
+      "zh": "Carbon",
+      "ko": "Carbon"
      },
      "tel": "041 5299028",
      "fonte": "https://www.comune.venezia.it/it/content/servizio-gondola"
     },
     {
      "nome": {
-      "it": "Santa Sofia"
+      "it": "Santa Sofia",
+      "de": "Santa Sofia",
+      "fr": "Santa Sofia",
+      "es": "Santa Sofia",
+      "ru": "Santa Sofia",
+      "ja": "Santa Sofia",
+      "zh": "Santa Sofia",
+      "ko": "Santa Sofia"
      },
      "tel": "041 4765349",
      "fonte": "https://www.comune.venezia.it/it/content/servizio-gondola"
     },
     {
      "nome": {
-      "it": "San Marcuola"
+      "it": "San Marcuola",
+      "de": "San Marcuola",
+      "fr": "San Marcuola",
+      "es": "San Marcuola",
+      "ru": "San Marcuola",
+      "ja": "San Marcuola",
+      "zh": "San Marcuola",
+      "ko": "San Marcuola"
      },
      "tel": "338 2599604",
      "fonte": "https://www.comune.venezia.it/it/content/servizio-gondola"

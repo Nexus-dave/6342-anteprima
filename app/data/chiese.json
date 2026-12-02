@@ -1,0 +1,384 @@
+{
+ "aggiornato": "2026-12-02",
+ "fonti_generali": [
+  "https://chorusvenezia.org/informazioni-di-visita/",
+  "https://www.basilicadeifrari.it/orari-delle-visite/",
+  "https://www.basilicadeifrari.it/biglietto-di-ingresso/",
+  "https://santigiovanniepaolo.it/informazioni-generali/",
+  "https://basilicasalutevenezia.it/orari-e-visite-turistiche/",
+  "https://www.basilicasanmarco.it/wp-content/uploads/2026/04/11-Tariffario-Biglietti.pdf",
+  "https://tickets.basilicasanmarco.it/it/",
+  "https://www.basilicasanmarco.it/calendario-liturgico/servizi-liturgici/"
+ ],
+ "chorus": {
+  "url": "https://chorusvenezia.org/informazioni-di-visita/",
+  "shop": "https://chorusvenezia.org/"
+ },
+ "voci": [
+  {
+   "id": "zanipolo",
+   "vicino": true,
+   "nome": "Santi Giovanni e Paolo (Zanipolo)",
+   "dove": {
+    "it": "Campo SS. Giovanni e Paolo, a due passi dal 6342.",
+    "en": "Campo SS. Giovanni e Paolo, a short walk from 6342.",
+    "de": "Campo SS. Giovanni e Paolo, nur wenige Schritte vom 6342.",
+    "fr": "Campo SS. Giovanni e Paolo, à deux pas du 6342.",
+    "es": "Campo SS. Giovanni e Paolo, a un paso del 6342.",
+    "ru": "Campo SS. Giovanni e Paolo, в паре шагов от 6342.",
+    "ja": "カンポ・SS.ジョヴァンニ・エ・パオロ。6342から歩いてすぐです。",
+    "zh": "SS. Giovanni e Paolo 广场,离 6342 仅几步之遥。",
+    "ko": "캄포 SS. 조반니 에 파올로, 6342에서 몇 걸음 거리입니다."
+   },
+   "orari": {
+    "it": "Visite: lun–sab 9:00–17:45; festivi 12:00–17:45. Il 1° gennaio, Natale e Pasqua chiude dalle 12:30 alle 17:30. Niente visite durante le celebrazioni.",
+    "en": "Visits: Mon–Sat 9:00–17:45; holidays 12:00–17:45. On 1 January, Christmas and Easter it closes from 12:30 to 17:30. No visits during services.",
+    "de": "Besichtigung: Mo–Sa 9:00–17:45; an Feiertagen 12:00–17:45. Am 1. Januar, an Weihnachten und Ostern von 12:30 bis 17:30 geschlossen. Während der Gottesdienste keine Besichtigung.",
+    "fr": "Visites : lun–sam 9h00–17h45 ; jours fériés 12h00–17h45. Le 1er janvier, à Noël et à Pâques, fermé de 12h30 à 17h30. Pas de visite pendant les offices.",
+    "es": "Visitas: lun–sáb 9:00–17:45; festivos 12:00–17:45. El 1 de enero, Navidad y Pascua cierra de 12:30 a 17:30. No se visita durante las celebraciones.",
+    "ru": "Посещение: пн–сб 9:00–17:45; в праздничные дни 12:00–17:45. 1 января, на Рождество и Пасху закрыто с 12:30 до 17:30. Во время богослужений осмотр невозможен.",
+    "ja": "見学:月〜土 9:00〜17:45、祝日 12:00〜17:45。1月1日、クリスマス、イースターは12:30〜17:30休館。ミサの間は見学できません。",
+    "zh": "参观时间:周一至周六 9:00–17:45;节假日 12:00–17:45。1 月 1 日、圣诞节和复活节 12:30–17:30 关闭。礼拜期间不接待参观。",
+    "ko": "관람: 월–토 9:00–17:45, 공휴일 12:00–17:45. 1월 1일, 성탄절, 부활절에는 12:30–17:30에 문을 닫습니다. 미사 중에는 관람할 수 없습니다."
+   },
+   "biglietti": {
+    "it": "Offerta per il restauro: intero 3,50 €; ridotto 1,50 € (studenti 13–25 anni). Gratuità: preghiera, residenti del Comune, under 13, disabilità e accompagnatore, guide e docenti in servizio, religiosi.",
+    "en": "Contribution for upkeep: full €3.50; reduced €1.50 (students 13–25). Free: prayer, City residents, under 13, visitors with disabilities and companion, licensed guides and teachers on duty, clergy.",
+    "de": "Beitrag zur Erhaltung: Vollpreis 3,50 €; ermäßigt 1,50 € (Studierende 13–25 Jahre). Frei: Gebet, Einwohner der Stadt Venedig, unter 13 Jahren, Menschen mit Behinderung und Begleitperson, Fremdenführer und Lehrkräfte im Dienst, Geistliche.",
+    "fr": "Contribution pour l'entretien : plein tarif 3,50 € ; réduit 1,50 € (étudiants 13–25 ans). Gratuit : prière, résidents de la commune, moins de 13 ans, personnes handicapées et accompagnateur, guides et enseignants en service, ecclésiastiques.",
+    "es": "Aportación para la conservación: general 3,50 €; reducida 1,50 € (estudiantes de 13 a 25 años). Gratis: oración, residentes del municipio, menores de 13 años, personas con discapacidad y acompañante, guías y docentes en servicio, clero.",
+    "ru": "Взнос на содержание храма: полный 3,50 €; льготный 1,50 € (студенты 13–25 лет). Бесплатно: для молитвы, жителям коммуны, детям до 13 лет, людям с инвалидностью и сопровождающему, гидам и преподавателям при исполнении, духовенству.",
+    "ja": "維持協力金:一般 €3.50、割引 €1.50(13〜25歳の学生)。無料:祈りのための入堂、ヴェネツィア市民、13歳未満、障害のある方と付添い者、業務中のガイドと教員、聖職者。",
+    "zh": "维护捐款:全价 3.50 欧元;优惠价 1.50 欧元(13–25 岁学生)。免费:祈祷者、威尼斯市居民、13 岁以下、残障人士及其陪同者、执业导游和在职教师、神职人员。",
+    "ko": "유지 기부금: 일반 €3.50, 할인 €1.50(13–25세 학생). 무료: 기도 목적, 베네치아 시 거주자, 13세 미만, 장애인과 동반자, 근무 중인 가이드와 교사, 성직자."
+   },
+   "url": "https://santigiovanniepaolo.it/informazioni-generali/",
+   "buy": "https://santigiovanniepaolo.it/product/buy-ticket/"
+  },
+  {
+   "id": "formosa",
+   "vicino": true,
+   "chorus": true,
+   "nome": "Santa Maria Formosa",
+   "dove": {
+    "it": "Castello, a breve cammino dal 6342.",
+    "en": "Castello, a short walk from 6342.",
+    "de": "Castello, nur wenige Schritte vom 6342.",
+    "fr": "Castello, à deux pas du 6342.",
+    "es": "Castello, a un paso del 6342.",
+    "ru": "Кастелло, в паре шагов от 6342.",
+    "ja": "カステッロ地区。6342から歩いてすぐです。",
+    "zh": "城堡区(Castello),离 6342 仅几步之遥。",
+    "ko": "카스텔로 지구, 6342에서 몇 걸음 거리입니다."
+   },
+   "orari": {
+    "it": "Orario Chorus tipico: lun–sab 10:30–17:00 (verifica la scheda della chiesa).",
+    "en": "Typical Chorus hours: Mon–Sat 10:30–17:00 (check the church page).",
+    "de": "Übliche Chorus-Öffnungszeiten: Mo–Sa 10:30–17:00 (siehe Seite der Kirche).",
+    "fr": "Horaires Chorus habituels : lun–sam 10h30–17h00 (voir la page de l'église).",
+    "es": "Horario habitual de Chorus: lun–sáb 10:30–17:00 (consulta la página de la iglesia).",
+    "ru": "Обычные часы Chorus: пн–сб 10:30–17:00 (уточняйте на странице церкви).",
+    "ja": "コルス(Chorus)の通常の開館時間:月〜土 10:30〜17:00(教会のページでご確認ください)。",
+    "zh": "Chorus 通常开放时间:周一至周六 10:30–17:00(请查看该教堂的页面)。",
+    "ko": "코루스(Chorus) 통상 운영 시간: 월–토 10:30–17:00 (교회 페이지에서 확인하세요)."
+   },
+   "biglietti": {
+    "it": "Accesso alla chiesa libero; eventuale contributo per spazi interni 3,50 € / studenti 2,50 €.",
+    "en": "Church entry is free; inner spaces may ask €3.50 / students €2.50.",
+    "de": "Der Eintritt in die Kirche ist frei; für einzelne Innenräume können 3,50 € / Studierende 2,50 € verlangt werden.",
+    "fr": "L'entrée de l'église est gratuite ; certains espaces intérieurs peuvent demander 3,50 € / étudiants 2,50 €.",
+    "es": "La entrada a la iglesia es gratuita; algunos espacios interiores pueden pedir 3,50 € / estudiantes 2,50 €.",
+    "ru": "Вход в церковь бесплатный; за отдельные внутренние помещения могут взять 3,50 € / студентам 2,50 €.",
+    "ja": "教会への入場は無料です。一部の内部スペースは €3.50(学生 €2.50)かかる場合があります。",
+    "zh": "教堂免费入内;部分内部空间可能收费 3.50 欧元(学生 2.50 欧元)。",
+    "ko": "교회 입장은 무료이며, 일부 내부 공간은 €3.50(학생 €2.50)을 받을 수 있습니다."
+   },
+   "url": "https://chorusvenezia.org/chiese/",
+   "buy": "https://chorusvenezia.org/"
+  },
+  {
+   "id": "bragora",
+   "vicino": true,
+   "chorus": true,
+   "nome": "San Giovanni in Bragora",
+   "dove": {
+    "it": "Castello, verso le rive.",
+    "en": "Castello, towards the waterfront.",
+    "de": "Castello, in Richtung Uferpromenade.",
+    "fr": "Castello, vers le bord de mer.",
+    "es": "Castello, hacia la ribera.",
+    "ru": "Кастелло, в сторону набережной.",
+    "ja": "カステッロ地区。海沿いの遊歩道の方向です。",
+    "zh": "城堡区,朝滨水大道方向。",
+    "ko": "카스텔로 지구, 해안 산책로 방향입니다."
+   },
+   "orari": {
+    "it": "Orario Chorus tipico: lun–sab 10:30–17:00 (verifica la scheda).",
+    "en": "Typical Chorus hours: Mon–Sat 10:30–17:00 (check the page).",
+    "de": "Übliche Chorus-Öffnungszeiten: Mo–Sa 10:30–17:00 (siehe Seite).",
+    "fr": "Horaires Chorus habituels : lun–sam 10h30–17h00 (voir la page).",
+    "es": "Horario habitual de Chorus: lun–sáb 10:30–17:00 (consulta la página).",
+    "ru": "Обычные часы Chorus: пн–сб 10:30–17:00 (уточняйте на странице).",
+    "ja": "コルス(Chorus)の通常の開館時間:月〜土 10:30〜17:00(ページでご確認ください)。",
+    "zh": "Chorus 通常开放时间:周一至周六 10:30–17:00(请查看相关页面)。",
+    "ko": "코루스(Chorus) 통상 운영 시간: 월–토 10:30–17:00 (페이지에서 확인하세요)."
+   },
+   "biglietti": {
+    "it": "Accesso libero; contributo per eventuali spazi interni 3,50 € / 2,50 €.",
+    "en": "Free entry; inner spaces may ask €3.50 / €2.50.",
+    "de": "Freier Eintritt; für einzelne Innenräume können 3,50 € / 2,50 € verlangt werden.",
+    "fr": "Entrée gratuite ; certains espaces intérieurs peuvent demander 3,50 € / 2,50 €.",
+    "es": "Entrada gratuita; algunos espacios interiores pueden pedir 3,50 € / 2,50 €.",
+    "ru": "Вход бесплатный; за отдельные внутренние помещения могут взять 3,50 € / 2,50 €.",
+    "ja": "入場無料。一部の内部スペースは €3.50 / €2.50 かかる場合があります。",
+    "zh": "免费入内;部分内部空间可能收费 3.50 / 2.50 欧元。",
+    "ko": "입장 무료. 일부 내부 공간은 €3.50 / €2.50를 받을 수 있습니다."
+   },
+   "url": "https://chorusvenezia.org/chiese/",
+   "buy": "https://chorusvenezia.org/"
+  },
+  {
+   "id": "miracoli",
+   "vicino": true,
+   "chorus": true,
+   "nome": "Santa Maria dei Miracoli",
+   "dove": {
+    "it": "Cannaregio, oltre il ponte verso i Miracoli.",
+    "en": "Cannaregio, just over the bridge towards the Miracoli.",
+    "de": "Cannaregio, gleich hinter der Brücke in Richtung Miracoli.",
+    "fr": "Cannaregio, juste après le pont, en direction des Miracoli.",
+    "es": "Cannaregio, justo al otro lado del puente, hacia los Miracoli.",
+    "ru": "Каннареджо, сразу за мостом в сторону Мираколи.",
+    "ja": "カンナレージョ地区。橋を渡ってすぐ、ミラーコリ教会の方向です。",
+    "zh": "坎纳雷吉欧区,过桥即到,朝 Miracoli 教堂方向。",
+    "ko": "카나레조 지구, 다리를 건너 곧바로 미라콜리 방향입니다."
+   },
+   "orari": {
+    "it": "Orario Chorus tipico: lun–sab 10:30–17:00 (verifica la scheda).",
+    "en": "Typical Chorus hours: Mon–Sat 10:30–17:00 (check the page).",
+    "de": "Übliche Chorus-Öffnungszeiten: Mo–Sa 10:30–17:00 (siehe Seite).",
+    "fr": "Horaires Chorus habituels : lun–sam 10h30–17h00 (voir la page).",
+    "es": "Horario habitual de Chorus: lun–sáb 10:30–17:00 (consulta la página).",
+    "ru": "Обычные часы Chorus: пн–сб 10:30–17:00 (уточняйте на странице).",
+    "ja": "コルス(Chorus)の通常の開館時間:月〜土 10:30〜17:00(ページでご確認ください)。",
+    "zh": "Chorus 通常开放时间:周一至周六 10:30–17:00(请查看相关页面)。",
+    "ko": "코루스(Chorus) 통상 운영 시간: 월–토 10:30–17:00 (페이지에서 확인하세요)."
+   },
+   "biglietti": {
+    "it": "Accesso libero; contributo per eventuali spazi interni 3,50 € / 2,50 €.",
+    "en": "Free entry; inner spaces may ask €3.50 / €2.50.",
+    "de": "Freier Eintritt; für einzelne Innenräume können 3,50 € / 2,50 € verlangt werden.",
+    "fr": "Entrée gratuite ; certains espaces intérieurs peuvent demander 3,50 € / 2,50 €.",
+    "es": "Entrada gratuita; algunos espacios interiores pueden pedir 3,50 € / 2,50 €.",
+    "ru": "Вход бесплатный; за отдельные внутренние помещения могут взять 3,50 € / 2,50 €.",
+    "ja": "入場無料。一部の内部スペースは €3.50 / €2.50 かかる場合があります。",
+    "zh": "免费入内;部分内部空间可能收费 3.50 / 2.50 欧元。",
+    "ko": "입장 무료. 일부 내부 공간은 €3.50 / €2.50를 받을 수 있습니다."
+   },
+   "url": "https://chorusvenezia.org/chiese/",
+   "buy": "https://chorusvenezia.org/"
+  },
+  {
+   "id": "pietro",
+   "vicino": true,
+   "chorus": true,
+   "nome": "San Pietro di Castello",
+   "dove": {
+    "it": "Isola di San Pietro, l'antica cattedrale di Venezia.",
+    "en": "The island of San Pietro, Venice's former cathedral.",
+    "de": "Die Insel San Pietro, die frühere Kathedrale Venedigs.",
+    "fr": "L'île de San Pietro, ancienne cathédrale de Venise.",
+    "es": "La isla de San Pietro, antigua catedral de Venecia.",
+    "ru": "Остров Сан-Пьетро, бывший кафедральный собор Венеции.",
+    "ja": "サン・ピエトロ島。かつてのヴェネツィアの司教座聖堂です。",
+    "zh": "圣彼得岛(San Pietro),威尼斯昔日的主教座堂所在地。",
+    "ko": "산 피에트로 섬, 과거 베네치아의 주교좌 성당이 있던 곳입니다."
+   },
+   "orari": {
+    "it": "Orario Chorus tipico: lun–sab 10:30–17:00 (verifica la scheda).",
+    "en": "Typical Chorus hours: Mon–Sat 10:30–17:00 (check the page).",
+    "de": "Übliche Chorus-Öffnungszeiten: Mo–Sa 10:30–17:00 (siehe Seite).",
+    "fr": "Horaires Chorus habituels : lun–sam 10h30–17h00 (voir la page).",
+    "es": "Horario habitual de Chorus: lun–sáb 10:30–17:00 (consulta la página).",
+    "ru": "Обычные часы Chorus: пн–сб 10:30–17:00 (уточняйте на странице).",
+    "ja": "コルス(Chorus)の通常の開館時間:月〜土 10:30〜17:00(ページでご確認ください)。",
+    "zh": "Chorus 通常开放时间:周一至周六 10:30–17:00(请查看相关页面)。",
+    "ko": "코루스(Chorus) 통상 운영 시간: 월–토 10:30–17:00 (페이지에서 확인하세요)."
+   },
+   "biglietti": {
+    "it": "Accesso libero; contributo per eventuali spazi interni 3,50 € / 2,50 €.",
+    "en": "Free entry; inner spaces may ask €3.50 / €2.50.",
+    "de": "Freier Eintritt; für einzelne Innenräume können 3,50 € / 2,50 € verlangt werden.",
+    "fr": "Entrée gratuite ; certains espaces intérieurs peuvent demander 3,50 € / 2,50 €.",
+    "es": "Entrada gratuita; algunos espacios interiores pueden pedir 3,50 € / 2,50 €.",
+    "ru": "Вход бесплатный; за отдельные внутренние помещения могут взять 3,50 € / 2,50 €.",
+    "ja": "入場無料。一部の内部スペースは €3.50 / €2.50 かかる場合があります。",
+    "zh": "免费入内;部分内部空间可能收费 3.50 / 2.50 欧元。",
+    "ko": "입장 무료. 일부 내부 공간은 €3.50 / €2.50를 받을 수 있습니다."
+   },
+   "url": "https://chorusvenezia.org/chiese/",
+   "buy": "https://chorusvenezia.org/"
+  },
+  {
+   "id": "zaccaria",
+   "vicino": false,
+   "chorus": true,
+   "nome": "San Zaccaria (museo)",
+   "dove": {
+    "it": "Dietro Piazza San Marco, verso le rive.",
+    "en": "Behind Piazza San Marco, towards the Riva.",
+    "de": "Hinter dem Markusplatz, in Richtung Riva.",
+    "fr": "Derrière la place Saint-Marc, vers la Riva.",
+    "es": "Detrás de la plaza de San Marcos, hacia la Riva.",
+    "ru": "За площадью Сан-Марко, в сторону набережной Рива.",
+    "ja": "サン・マルコ広場の裏手、リーヴァ(海岸通り)の方向です。",
+    "zh": "位于圣马可广场后方,朝滨水大道(Riva)方向。",
+    "ko": "산 마르코 광장 뒤쪽, 리바(해안 산책로) 방향입니다."
+   },
+   "orari": {
+    "it": "Museo di San Zaccaria: lunedì–domenica 10:00–18:00. Chiusure: 1° gennaio, Pasqua, 15 agosto, Natale e le domeniche (come da pagina Chorus).",
+    "en": "San Zaccaria museum: Monday–Sunday 10:00–18:00. Closures: 1 January, Easter, 15 August, Christmas and Sundays (as on the Chorus page).",
+    "de": "Museum San Zaccaria: Montag–Sonntag 10:00–18:00. Geschlossen: 1. Januar, Ostern, 15. August, Weihnachten und sonntags (wie auf der Chorus-Seite angegeben).",
+    "fr": "Musée de San Zaccaria : lundi–dimanche 10h00–18h00. Fermetures : 1er janvier, Pâques, 15 août, Noël et dimanches (comme indiqué sur la page Chorus).",
+    "es": "Museo de San Zaccaria: lunes–domingo 10:00–18:00. Cierres: 1 de enero, Pascua, 15 de agosto, Navidad y domingos (según la página de Chorus).",
+    "ru": "Музей Сан-Дзаккария: понедельник–воскресенье 10:00–18:00. Закрыт: 1 января, на Пасху, 15 августа, на Рождество и по воскресеньям (согласно странице Chorus).",
+    "ja": "サン・ザッカリア博物館:月〜日 10:00〜18:00。休館日:1月1日、イースター、8月15日、クリスマス、日曜(Chorusのページの記載による)。",
+    "zh": "圣扎卡里亚博物馆:周一至周日 10:00–18:00。闭馆:1 月 1 日、复活节、8 月 15 日、圣诞节及周日(依 Chorus 页面所示)。",
+    "ko": "산 자카리아 박물관: 월–일 10:00–18:00. 휴관: 1월 1일, 부활절, 8월 15일, 성탄절, 일요일(Chorus 페이지 기준)."
+   },
+   "biglietti": {
+    "it": "Contributo 3,50 €, studenti 2,50 €.",
+    "en": "Contribution €3.50, students €2.50.",
+    "de": "Beitrag 3,50 €, Studierende 2,50 €.",
+    "fr": "Contribution 3,50 €, étudiants 2,50 €.",
+    "es": "Aportación 3,50 €, estudiantes 2,50 €.",
+    "ru": "Взнос 3,50 €, студентам 2,50 €.",
+    "ja": "協力金 €3.50、学生 €2.50。",
+    "zh": "捐款 3.50 欧元,学生 2.50 欧元。",
+    "ko": "기부금 €3.50, 학생 €2.50."
+   },
+   "url": "https://chorusvenezia.org/informazioni-di-visita/",
+   "buy": "https://chorusvenezia.org/"
+  },
+  {
+   "id": "sanmarco",
+   "vicino": false,
+   "nome": "Basilica di San Marco",
+   "dove": {
+    "it": "Piazza San Marco.",
+    "en": "Piazza San Marco.",
+    "de": "Markusplatz.",
+    "fr": "Place Saint-Marc.",
+    "es": "Plaza de San Marcos.",
+    "ru": "Площадь Сан-Марко.",
+    "ja": "サン・マルコ広場。",
+    "zh": "圣马可广场。",
+    "ko": "산 마르코 광장."
+   },
+   "orari": {
+    "it": "Per la preghiera la Basilica apre ogni giorno alle 7:30 e chiude alle 19:30; accesso libero dalla Porta dei Fiori (Piazzetta dei Leoncini). Per la visita turistica occorrono biglietto e fascia oraria sul sito ufficiale: una pagina stabile con gli orari di sola visita non era pubblicata in modo chiaro il 2 dicembre 2026, quindi li rimandiamo al sito e alla biglietteria ufficiali.",
+    "en": "For prayer the Basilica opens daily at 7:30 and closes at 19:30; free access from the Porta dei Fiori (Piazzetta dei Leoncini). A tourist visit needs a ticket and a time slot on the official site: a stable page with visit-only hours was not clearly published on 2 December 2026, so we send you to the official site and ticket office.",
+    "de": "Zum Gebet ist die Basilika täglich von 7:30 bis 19:30 geöffnet; freier Zugang über die Porta dei Fiori (Piazzetta dei Leoncini). Für eine touristische Besichtigung sind Ticket und Zeitfenster auf der offiziellen Website nötig: Eine verlässliche Seite mit reinen Besichtigungszeiten war am 2. Dezember 2026 nicht eindeutig veröffentlicht, deshalb verweisen wir auf die offizielle Website und den Ticketschalter.",
+    "fr": "Pour la prière, la basilique ouvre tous les jours à 7h30 et ferme à 19h30 ; accès libre par la Porta dei Fiori (Piazzetta dei Leoncini). Une visite touristique nécessite un billet avec créneau horaire sur le site officiel : aucune page stable indiquant les seuls horaires de visite n'était clairement publiée le 2 décembre 2026, nous vous renvoyons donc au site officiel et à la billetterie.",
+    "es": "Para la oración, la basílica abre todos los días a las 7:30 y cierra a las 19:30; acceso libre por la Porta dei Fiori (Piazzetta dei Leoncini). La visita turística requiere entrada y franja horaria en el sitio oficial: el 2 de diciembre de 2026 no había una página estable con el horario solo de visita, por eso te remitimos al sitio oficial y a la taquilla.",
+    "ru": "Для молитвы базилика открыта ежедневно с 7:30 до 19:30; свободный вход через Порта-деи-Фьори (Пьяццетта-деи-Леончини). Для туристического осмотра нужны билет и временной слот на официальном сайте: постоянной страницы с часами только для осмотра на 2 декабря 2026 года опубликовано не было, поэтому отправляем вас на официальный сайт и в кассу.",
+    "ja": "祈りのための入堂は毎日7:30〜19:30で、ポルタ・デイ・フィオーリ(レオンチーニ小広場)から無料で入れます。観光見学には公式サイトでのチケットと時間枠の予約が必要です。2026年12月2日時点では、見学専用の開館時間を載せた安定したページが確認できなかったため、公式サイトとチケット窓口をご案内します。",
+    "zh": "祈祷时段大教堂每天 7:30 开放至 19:30,可经花门(Porta dei Fiori,Piazzetta dei Leoncini 一侧)免费入内。游览参观需在官网购票并预约时段:截至 2026 年 12 月 2 日,官方尚未明确公布仅限参观的稳定时间页面,因此请以官网和售票处为准。",
+    "ko": "기도 목적으로는 대성당이 매일 7:30에 열고 19:30에 닫으며, 포르타 데이 피오리(피아체타 데이 레온치니)에서 무료로 들어갈 수 있습니다. 관광 관람에는 공식 사이트에서 티켓과 시간대 예약이 필요합니다. 2026년 12월 2일 기준으로 관람 전용 시간을 명확히 안내하는 고정 페이지가 없어 공식 사이트와 매표소를 안내해 드립니다."
+   },
+   "biglietti": {
+    "it": "Tariffario ufficiale Procuratoria (privati): Basilica 10 €; Basilica e Pala d'Oro 20 €; Basilica e Museo 20 €; Museo/Loggia dei Cavalli 14 € (o 10 € in combinazione); Pala d'Oro 10 €; biglietto completo (Basilica, Pala d'Oro, Museo e Loggia) 30 €; Campanile 15 €. I biglietti sono nominativi e legati allo slot.",
+    "en": "Official Procuratoria tariff (private visitors): Basilica €10; Basilica and Pala d'Oro €20; Basilica and Museum €20; Museum/Loggia dei Cavalli €14 (or €10 in a combination); Pala d'Oro €10; full ticket (Basilica, Pala d'Oro, Museum and Loggia) €30; Campanile €15. Tickets are nominative and tied to a time slot.",
+    "de": "Offizieller Tarif der Procuratoria (Einzelbesucher): Basilika 10 €; Basilika und Pala d'Oro 20 €; Basilika und Museum 20 €; Museum/Loggia dei Cavalli 14 € (10 € im Kombiticket); Pala d'Oro 10 €; Gesamtticket (Basilika, Pala d'Oro, Museum und Loggia) 30 €; Campanile 15 €. Die Tickets sind personengebunden und an ein Zeitfenster gebunden.",
+    "fr": "Tarif officiel de la Procuratoria (visiteurs individuels) : basilique 10 € ; basilique et Pala d'Oro 20 € ; basilique et musée 20 € ; musée/Loggia dei Cavalli 14 € (ou 10 € en combiné) ; Pala d'Oro 10 € ; billet complet (basilique, Pala d'Oro, musée et loggia) 30 € ; campanile 15 €. Les billets sont nominatifs et liés à un créneau horaire.",
+    "es": "Tarifa oficial de la Procuratoria (visitantes particulares): basílica 10 €; basílica y Pala d'Oro 20 €; basílica y museo 20 €; museo/Loggia dei Cavalli 14 € (o 10 € en combinado); Pala d'Oro 10 €; entrada completa (basílica, Pala d'Oro, museo y logia) 30 €; campanile 15 €. Las entradas son nominativas y están ligadas a una franja horaria.",
+    "ru": "Официальный тариф Procuratoria (индивидуальные посетители): базилика 10 €; базилика и Пала д'Оро 20 €; базилика и музей 20 €; музей/Лоджия деи Кавалли 14 € (или 10 € в комбинации); Пала д'Оро 10 €; полный билет (базилика, Пала д'Оро, музей и лоджия) 30 €; кампанила 15 €. Билеты именные и привязаны к временному слоту.",
+    "ja": "プロクラトリア公式料金(個人客):大聖堂 €10、大聖堂+パラ・ドーロ €20、大聖堂+博物館 €20、博物館/馬のロッジア €14(セット利用時は €10)、パラ・ドーロ €10、フルチケット(大聖堂・パラ・ドーロ・博物館・ロッジア)€30、鐘楼 €15。チケットは記名式で、時間枠が指定されます。",
+    "zh": "圣马可教堂管理局(Procuratoria)官方票价(个人游客):大教堂 10 欧元;大教堂+黄金祭坛屏 20 欧元;大教堂+博物馆 20 欧元;博物馆/骏马露台 14 欧元(组合票为 10 欧元);黄金祭坛屏 10 欧元;全票(大教堂、黄金祭坛屏、博物馆和露台)30 欧元;钟楼 15 欧元。门票实名制,并与时段绑定。",
+    "ko": "프로쿠라토리아 공식 요금(개인 방문객): 대성당 €10, 대성당+팔라 도로 €20, 대성당+박물관 €20, 박물관/말의 로지아 €14(조합 시 €10), 팔라 도로 €10, 전체 티켓(대성당·팔라 도로·박물관·로지아) €30, 종탑 €15. 티켓은 기명식이며 시간대가 지정됩니다."
+   },
+   "url": "https://www.basilicasanmarco.it/",
+   "buy": "https://tickets.basilicasanmarco.it/it/"
+  },
+  {
+   "id": "frari",
+   "vicino": false,
+   "nome": "Santa Maria Gloriosa dei Frari",
+   "dove": {
+    "it": "San Polo.",
+    "en": "San Polo.",
+    "de": "San Polo.",
+    "fr": "San Polo.",
+    "es": "San Polo.",
+    "ru": "Сан-Поло.",
+    "ja": "サン・ポーロ地区。",
+    "zh": "圣波罗区(San Polo)。",
+    "ko": "산 폴로 지구."
+   },
+   "orari": {
+    "it": "Inverno (1° novembre–domenica di Pasqua): lun–sab 9:00–18:00; domenica e festivi 13:00–18:00. Estate (da sabato 25 aprile al 31 ottobre): lun–ven 9:00–19:30, sabato 9:00–18:00, domenica e festivi 13:00–18:00. Ultimo ingresso 30 minuti prima. Visite sospese a Natale, Pasqua e Ferragosto, e durante celebrazioni o concerti.",
+    "en": "Winter (1 November–Easter Sunday): Mon–Sat 9:00–18:00; Sundays and holidays 13:00–18:00. Summer (from Saturday 25 April to 31 October): Mon–Fri 9:00–19:30, Saturday 9:00–18:00, Sundays and holidays 13:00–18:00. Last entry 30 minutes before closing. Visits suspended on Christmas, Easter and Ferragosto, and during services or concerts.",
+    "de": "Winter (1. November–Ostersonntag): Mo–Sa 9:00–18:00; sonn- und feiertags 13:00–18:00. Sommer (von Samstag, 25. April, bis 31. Oktober): Mo–Fr 9:00–19:30, Samstag 9:00–18:00, sonn- und feiertags 13:00–18:00. Letzter Einlass 30 Minuten vor Schließung. Keine Besichtigung an Weihnachten, Ostern und Ferragosto sowie während Gottesdiensten und Konzerten.",
+    "fr": "Hiver (1er novembre–dimanche de Pâques) : lun–sam 9h00–18h00 ; dimanches et jours fériés 13h00–18h00. Été (du samedi 25 avril au 31 octobre) : lun–ven 9h00–19h30, samedi 9h00–18h00, dimanches et jours fériés 13h00–18h00. Dernière entrée 30 minutes avant la fermeture. Visites suspendues à Noël, à Pâques et le 15 août (Ferragosto), ainsi que pendant les offices ou concerts.",
+    "es": "Invierno (1 de noviembre–domingo de Pascua): lun–sáb 9:00–18:00; domingos y festivos 13:00–18:00. Verano (del sábado 25 de abril al 31 de octubre): lun–vie 9:00–19:30, sábado 9:00–18:00, domingos y festivos 13:00–18:00. Última entrada 30 minutos antes del cierre. Visitas suspendidas en Navidad, Pascua y Ferragosto, y durante las celebraciones o conciertos.",
+    "ru": "Зима (1 ноября–Пасхальное воскресенье): пн–сб 9:00–18:00; воскресенья и праздники 13:00–18:00. Лето (с субботы 25 апреля по 31 октября): пн–пт 9:00–19:30, суббота 9:00–18:00, воскресенья и праздники 13:00–18:00. Последний вход за 30 минут до закрытия. Осмотр приостановлен на Рождество, Пасху и Феррагосто, а также во время богослужений и концертов.",
+    "ja": "冬季(11月1日〜復活祭の日曜):月〜土 9:00〜18:00、日曜・祝日 13:00〜18:00。夏季(4月25日の土曜〜10月31日):月〜金 9:00〜19:30、土 9:00〜18:00、日曜・祝日 13:00〜18:00。最終入場は閉館30分前。クリスマス、イースター、フェッラゴスト(8月15日)、ならびにミサやコンサートの間は見学できません。",
+    "zh": "冬季(11 月 1 日至复活节周日):周一至周六 9:00–18:00;周日及节假日 13:00–18:00。夏季(4 月 25 日周六至 10 月 31 日):周一至周五 9:00–19:30,周六 9:00–18:00,周日及节假日 13:00–18:00。闭馆前 30 分钟停止入场。圣诞节、复活节、8 月 15 日(Ferragosto)以及礼拜或音乐会期间暂停参观。",
+    "ko": "겨울(11월 1일–부활절 일요일): 월–토 9:00–18:00, 일요일·공휴일 13:00–18:00. 여름(4월 25일 토요일–10월 31일): 월–금 9:00–19:30, 토 9:00–18:00, 일요일·공휴일 13:00–18:00. 마지막 입장은 폐관 30분 전. 성탄절, 부활절, 페라고스토(8월 15일)와 예배·콘서트 중에는 관람이 중단됩니다."
+   },
+   "biglietti": {
+    "it": "In biglietteria: intero 8 €; senior over 65 5 €; ridotto studenti 12–29 anni 3 €. Gratuità: under 11, disabilità e accompagnatore, guide e docenti (nelle condizioni indicate). La Basilica non aderisce a Venezia Unica né al Chorus Pass. Online (accesso facilitato e voucher bookshop) i prezzi sono diversi: intero 9,50 €, senior 6 €, studenti 3,50 €.",
+    "en": "At the ticket desk: full €8; seniors over 65 €5; reduced for students 12–29 €3. Free: under 11, visitors with disabilities and companion, guides and teachers (as stated). The Basilica is not part of Venezia Unica or the Chorus Pass. Online tickets (fast-track and bookshop voucher) cost €9.50 / seniors €6 / students €3.50.",
+    "de": "An der Kasse: Vollpreis 8 €; Senioren über 65 Jahre 5 €; ermäßigt für Studierende von 12 bis 29 Jahren 3 €. Frei: unter 11 Jahren, Menschen mit Behinderung und Begleitperson, Fremdenführer und Lehrkräfte (wie angegeben). Die Basilika gehört nicht zu Venezia Unica oder zum Chorus Pass. Online-Tickets (Fast-Track und Buchhandlungsgutschein) kosten 9,50 € / Senioren 6 € / Studierende 3,50 €.",
+    "fr": "À la billetterie : plein tarif 8 € ; seniors de plus de 65 ans 5 € ; réduit étudiants 12–29 ans 3 €. Gratuit : moins de 11 ans, personnes handicapées et accompagnateur, guides et enseignants (selon les conditions indiquées). La basilique ne fait pas partie de Venezia Unica ni du Chorus Pass. Billets en ligne (accès rapide et bon pour la librairie) : 9,50 € / seniors 6 € / étudiants 3,50 €.",
+    "es": "En taquilla: general 8 €; mayores de 65 años 5 €; reducida para estudiantes de 12 a 29 años 3 €. Gratis: menores de 11 años, personas con discapacidad y acompañante, guías y docentes (según lo indicado). La basílica no forma parte de Venezia Unica ni del Chorus Pass. Entradas en línea (acceso rápido y vale de librería): 9,50 € / mayores 6 € / estudiantes 3,50 €.",
+    "ru": "В кассе: полный билет 8 €; пенсионеры старше 65 лет 5 €; льготный для студентов 12–29 лет 3 €. Бесплатно: дети до 11 лет, люди с инвалидностью и сопровождающий, гиды и преподаватели (на указанных условиях). Базилика не входит в Venezia Unica и Chorus Pass. Онлайн-билеты (быстрый вход и ваучер в книжный магазин) стоят 9,50 € / пенсионерам 6 € / студентам 3,50 €.",
+    "ja": "窓口料金:一般 €8、65歳以上 €5、12〜29歳の学生割引 €3。無料:11歳未満、障害のある方と付添い者、ガイドと教員(所定の条件による)。この聖堂はヴェネツィア・ウニカやコルス・パスの対象外です。オンラインチケット(優先入場と書店クーポン付き)は €9.50、65歳以上 €6、学生 €3.50。",
+    "zh": "售票处:全价 8 欧元;65 岁以上老人 5 欧元;12–29 岁学生优惠 3 欧元。免费:11 岁以下、残障人士及其陪同者、导游和教师(按规定条件)。该大教堂不包含在 Venezia Unica 或 Chorus Pass 内。线上票(快速通道及书店代金券)为 9.50 欧元 / 老人 6 欧元 / 学生 3.50 欧元。",
+    "ko": "매표소: 일반 €8, 65세 이상 €5, 12–29세 학생 할인 €3. 무료: 11세 미만, 장애인과 동반자, 가이드와 교사(명시된 조건에 따름). 이 성당은 베네치아 우니카나 코루스 패스에 포함되지 않습니다. 온라인 티켓(빠른 입장 및 서점 바우처 포함)은 €9.50, 65세 이상 €6, 학생 €3.50입니다."
+   },
+   "url": "https://www.basilicadeifrari.it/orari-delle-visite/",
+   "buy": "https://www.basilicadeifrari.it/biglietto-di-ingresso/"
+  },
+  {
+   "id": "salute",
+   "vicino": false,
+   "nome": "Basilica di Santa Maria della Salute",
+   "dove": {
+    "it": "Punta della Dogana, Dorsoduro.",
+    "en": "Punta della Dogana, Dorsoduro.",
+    "de": "Punta della Dogana, Dorsoduro.",
+    "fr": "Punta della Dogana, Dorsoduro.",
+    "es": "Punta della Dogana, Dorsoduro.",
+    "ru": "Пунта-делла-Догана, Дорсодуро.",
+    "ja": "ドルソドゥーロ地区、プンタ・デッラ・ドガーナ。",
+    "zh": "多尔索杜罗区,海关角(Punta della Dogana)。",
+    "ko": "도르소두로 지구, 푼타 델라 도가나."
+   },
+   "orari": {
+    "it": "Ingresso alla rotonda maggiore libero, senza biglietto. Estate (1° aprile–31 ottobre): Basilica 9:00–12:00 e 15:00–17:30. Inverno (1° novembre–31 marzo): 9:30–12:30 e 15:00–17:30. La Sacrestia ha orari propri e chiusure (in estate lunedì e, al mattino, martedì). La rotonda minore è riservata alla preghiera.",
+    "en": "Admission to the main rotunda is free, without a ticket. Summer (1 April–31 October): Basilica 9:00–12:00 and 15:00–17:30. Winter (1 November–31 March): 9:30–12:30 and 15:00–17:30. The sacristy has its own hours and closures (in summer Monday, and Tuesday mornings). The smaller rotunda is reserved for prayer.",
+    "de": "Der Zutritt zur Hauptrotunde ist frei, ohne Ticket. Sommer (1. April–31. Oktober): Basilika 9:00–12:00 und 15:00–17:30. Winter (1. November–31. März): 9:30–12:30 und 15:00–17:30. Die Sakristei hat eigene Öffnungszeiten und Schließtage (im Sommer montags sowie dienstagvormittags). Die kleinere Rotunde ist dem Gebet vorbehalten.",
+    "fr": "L'accès à la rotonde principale est libre, sans billet. Été (1er avril–31 octobre) : basilique 9h00–12h00 et 15h00–17h30. Hiver (1er novembre–31 mars) : 9h30–12h30 et 15h00–17h30. La sacristie a ses propres horaires et jours de fermeture (en été le lundi et le mardi matin). La petite rotonde est réservée à la prière.",
+    "es": "El acceso a la rotonda principal es gratuito, sin entrada. Verano (1 de abril–31 de octubre): basílica 9:00–12:00 y 15:00–17:30. Invierno (1 de noviembre–31 de marzo): 9:30–12:30 y 15:00–17:30. La sacristía tiene su propio horario y cierres (en verano los lunes y los martes por la mañana). La rotonda menor está reservada a la oración.",
+    "ru": "Вход в главную ротонду бесплатный, без билета. Лето (1 апреля–31 октября): базилика 9:00–12:00 и 15:00–17:30. Зима (1 ноября–31 марта): 9:30–12:30 и 15:00–17:30. У ризницы свои часы и выходные (летом — понедельник и вторник утром). Малая ротонда предназначена для молитвы.",
+    "ja": "主ロトンダへの入場は無料で、チケットは不要です。夏季(4月1日〜10月31日):聖堂 9:00〜12:00、15:00〜17:30。冬季(11月1日〜3月31日):9:30〜12:30、15:00〜17:30。聖具室は独自の開館時間と休館日があります(夏季は月曜と火曜午前)。小ロトンダは祈りのための場所です。",
+    "zh": "主圆厅免费入内,无需门票。夏季(4 月 1 日至 10 月 31 日):大教堂 9:00–12:00 和 15:00–17:30。冬季(11 月 1 日至 3 月 31 日):9:30–12:30 和 15:00–17:30。圣器室另有开放时间和休息日(夏季为周一及周二上午)。小圆厅仅供祈祷。",
+    "ko": "중앙 원형홀은 티켓 없이 무료로 입장할 수 있습니다. 여름(4월 1일–10월 31일): 대성당 9:00–12:00, 15:00–17:30. 겨울(11월 1일–3월 31일): 9:30–12:30, 15:00–17:30. 성구실은 별도의 운영 시간과 휴무일이 있습니다(여름에는 월요일과 화요일 오전). 작은 원형홀은 기도 전용입니다."
+   },
+   "biglietti": {
+    "it": "La rotonda maggiore è libera. Per Sacrestia e balaustra/terrazza i biglietti si acquistano sul sito ufficiale (Sacrestia da 6 €, come indicato sulla scheda prodotto il 2 dicembre 2026).",
+    "en": "The main rotunda is free. Tickets for the sacristy and balustrade/terrace are sold on the official site (sacristy from €6, as shown on the product page on 2 December 2026).",
+    "de": "Die Hauptrotunde ist kostenlos. Tickets für die Sakristei und die Balustrade/Terrasse werden auf der offiziellen Website verkauft (Sakristei ab 6 €, laut Produktseite vom 2. Dezember 2026).",
+    "fr": "La rotonde principale est gratuite. Les billets pour la sacristie et la balustrade/terrasse se vendent sur le site officiel (sacristie à partir de 6 €, d'après la page produit du 2 décembre 2026).",
+    "es": "La rotonda principal es gratuita. Las entradas para la sacristía y la balaustrada/terraza se venden en el sitio oficial (sacristía desde 6 €, según la página del producto del 2 de diciembre de 2026).",
+    "ru": "Главная ротонда бесплатная. Билеты в ризницу и на балюстраду/террасу продаются на официальном сайте (ризница от 6 €, по данным страницы товара на 2 декабря 2026 года).",
+    "ja": "主ロトンダは無料です。聖具室と欄干テラスのチケットは公式サイトで販売されています(聖具室は €6から。2026年12月2日の商品ページによる)。",
+    "zh": "主圆厅免费。圣器室及露台/栏杆区的门票在官网出售(圣器室 6 欧元起,依 2026 年 12 月 2 日的商品页面)。",
+    "ko": "중앙 원형홀은 무료입니다. 성구실과 난간/테라스 티켓은 공식 사이트에서 판매합니다(성구실 €6부터, 2026년 12월 2일 상품 페이지 기준)."
+   },
+   "url": "https://basilicasalutevenezia.it/orari-e-visite-turistiche/",
+   "buy": "https://basilicasalutevenezia.it/prodotto/visita-la-sacrestia/"
+  }
+ ]
+}

@@ -84,7 +84,11 @@
   "en": "https://cda.ve.it/en/",
   "de": "https://cda.ve.it/de/",
   "fr": "https://cda.ve.it/fr/",
-  "es": "https://cda.ve.it/es/"
+  "es": "https://cda.ve.it/es/",
+  "ru": "https://cda.ve.it/en/",
+  "ja": "https://cda.ve.it/en/",
+  "zh": "https://cda.ve.it/en/",
+  "ko": "https://cda.ve.it/en/"
  },
  "testi": {
   "stato": {

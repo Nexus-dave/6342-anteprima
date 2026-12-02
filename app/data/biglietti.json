@@ -1,0 +1,73 @@
+{
+ "aggiornato": "2026-12-02",
+ "shop": {
+  "it": "https://www.veneziaunica.it/it/acquista-i-biglietti/trasporto-pubblico-a-venezia",
+  "en": "https://www.veneziaunica.it/en/buy-tickets",
+  "de": "https://www.veneziaunica.it/en/buy-tickets",
+  "fr": "https://www.veneziaunica.it/en/buy-tickets",
+  "es": "https://www.veneziaunica.it/en/buy-tickets",
+  "ru": "https://www.veneziaunica.it/en/buy-tickets",
+  "ja": "https://www.veneziaunica.it/en/buy-tickets",
+  "zh": "https://www.veneziaunica.it/en/buy-tickets",
+  "ko": "https://www.veneziaunica.it/en/buy-tickets"
+ },
+ "prodotti": [
+  {
+   "id": "75",
+   "prezzo": 9.5,
+   "url": "https://www.veneziaunica.it/it/acquista-i-biglietti/trasporto-pubblico-a-venezia/actv-biglietto-ordinario-75"
+  },
+  {
+   "id": "24",
+   "prezzo": 25,
+   "url": "https://www.veneziaunica.it/it/acquista-i-biglietti/trasporto-pubblico-a-venezia/actv-biglietto-1-giorno-venezia-daily-pass"
+  },
+  {
+   "id": "48",
+   "prezzo": 35,
+   "url": "https://www.veneziaunica.it/it/acquista-i-biglietti/trasporto-pubblico-a-venezia/actv-biglietto-2-giorni"
+  },
+  {
+   "id": "72",
+   "prezzo": 45,
+   "url": "https://www.veneziaunica.it/it/acquista-i-biglietti/trasporto-pubblico-a-venezia/actv-biglietto-3-giorni"
+  },
+  {
+   "id": "168",
+   "prezzo": 65,
+   "url": "https://www.veneziaunica.it/it/acquista-i-biglietti/trasporto-pubblico-a-venezia/actv-biglietto-7-giorni"
+  },
+  {
+   "id": "Roll",
+   "prezzo": 27,
+   "nota": "tkRollNote",
+   "url": "https://www.veneziaunica.it/it/acquista-i-biglietti/trasporto-pubblico-a-venezia/actv-trasporto-pubblico-3-giorni-rolling-venice"
+  }
+ ],
+ "app": {
+  "android": "https://play.google.com/store/apps/details?id=net.pluservice.Actv",
+  "ios": "https://apps.apple.com/it/app/avm-venezia-official-app/id1051672947"
+ },
+ "emv": "https://actv.avmspa.it/it/content/pagamenti-europay-mastercard-e-visa",
+ "ufficiale": "https://actv.avmspa.it/it/content/urbano-venezia-0",
+ "fermate": [
+  {
+   "nome": "Ospedale",
+   "m": 299,
+   "fonte": "https://www.openstreetmap.org/node/1996193060"
+  },
+  {
+   "nome": "Fondamente Nove",
+   "m": 523,
+   "fonte": "https://www.openstreetmap.org/node/643584311"
+  }
+ ],
+ "fonti": [
+  "https://actv.avmspa.it/it/content/urbano-venezia-0",
+  "https://avm.avmspa.it/it/content/vaporetto",
+  "https://actv.avmspa.it/it/content/pagamenti-europay-mastercard-e-visa",
+  "https://avm.avmspa.it/it/content/avm-venezia-official-app",
+  "https://avm.avmspa.it/it/content/rete-venezia-unica-0"
+ ],
+ "chatgo": "https://wa.me/393399908002"
+}

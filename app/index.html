@@ -53,6 +53,10 @@
   <symbol id="i-list" viewBox="0 0 24 24"><path d="M8.5 6.5H20M8.5 12H20M8.5 17.5H20M4 6.5h.5M4 12h.5M4 17.5h.5"/></symbol>
   <symbol id="i-locate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3.5c3.3 4.1 5.5 7 5.5 10a5.5 5.5 0 0 1-11 0c0-3 2.2-5.9 5.5-10Z"/><path d="M9.3 14.2a2.8 2.8 0 0 0 2.2 2.3"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="12" rx="2.5"/><path d="M9 8V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V8M9 12v4M15 12v4"/></symbol>
+<symbol id="i-walk" viewBox="0 0 24 24"><circle cx="13" cy="4.5" r="1.8"/><path d="M11 21l1.5-6-2.5-2.5 1-5 3 .5 2 3 2.5.5M10 8.5 7.5 12M12.5 15l3 2.5V21"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4.5 5.5C7 4.5 9.8 4.7 12 6.5c2.2-1.8 5-2 7.5-1v13c-2.5-1-5.3-.8-7.5 1-2.2-1.8-5-2-7.5-1z"/><path d="M12 6.5v13"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
  </defs>
 </svg>
@@ -126,7 +130,17 @@
    <div class="section two">
     <a class="tile reveal" href="#numeri"><svg><use href="#i-sos"/></svg><strong data-i18n="numbers">Numeri utili</strong><span data-i18n="numbersSub">Emergenze, gondole, taxi acqueo</span></a>
     <a class="tile reveal" href="#numeri" data-jump-cda><svg><use href="#i-ticket"/></svg><strong data-i18n="cdaTitle">Contributo di accesso</strong><span data-i18n="cdaSub">Chi paga, chi è esente, date 2027</span></a>
+    <a class="tile reveal" href="#numeri" data-jump-tk><svg><use href="#i-boat"/></svg><strong data-i18n="tkTitle">Biglietti vaporetto</strong><span data-i18n="tkSub">Compra, convalida, sali a bordo</span></a>
     <button class="tile tile-game reveal" type="button" data-open-game><svg><use href="#i-game"/></svg><strong>Pizza-Man</strong><span data-i18n="gameSub">Il nostro giochino</span></button>
+   </div>
+   <div class="section two visit-tiles">
+    <a class="tile reveal" href="#numeri" data-jump-tx><svg><use href="#i-boat"/></svg><strong data-i18n="txTitle">Taxi acqueo</strong><span data-i18n="txSub">Prenota, chiama, regole di servizio</span></a>
+    <a class="tile reveal" href="#numeri" data-jump-go><svg><use href="#i-gondola"/></svg><strong data-i18n="goTitle">Giro in gondola</strong><span data-i18n="goSub">Tariffa comunale, orari, stazi</span></a>
+    <a class="tile reveal" href="#venezia" data-jump-ch><svg><use href="#i-eventi"/></svg><strong data-i18n="chTitle">Chiese da visitare</strong><span data-i18n="chSub">Orari, biglietti, pass Chorus</span></a>
+    <a class="tile reveal" href="#venezia" data-jump-mu><svg><use href="#i-ticket"/></svg><strong data-i18n="muTitle">Musei</strong><span data-i18n="muSub">MUVE, Museum Pass, Guggenheim</span></a>
+    <a class="tile reveal" href="#venezia" data-jump-pl><svg><use href="#i-venezia"/></svg><strong data-i18n="plTitle">Palazzi del Canal Grande</strong><span data-i18n="plSub">Storie, leggende, qualche scintilla</span></a>
+    <a class="tile reveal" href="#venezia" data-jump-cu><svg><use href="#i-venezia"/></svg><strong data-i18n="cuTitle">Storia e curiosità</strong><span data-i18n="cuSub">Casanova, cortigiane, ponte dei Sospiri</span></a>
+    <a class="tile guida reveal" href="#guida"><svg><use href="#i-info"/></svg><strong data-i18n="guTitle">Guida pratica</strong><span data-i18n="guSub">Bagni, fontane, regole, aeroporto, passeggiate</span></a>
    </div>
    <footer class="foot">
     <a class="ig-handle" href="https://www.instagram.com/spaghetteria6342aletole/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>spaghetteria6342aletole</a>
@@ -192,6 +206,7 @@
     <div class="ven-hero-txt"><p class="eyebrow" data-i18n="venKicker">Castello · Barbaria de le Tole</p><h1 id="h-venezia" data-i18n="venTitle">Storie del nostro sestiere</h1><p class="cap" data-i18n="illustration">Illustrazione ad acquerello</p></div>
    </div>
    <div class="stories" id="stories"></div>
+   <div id="ven-extra"></div>
    <div class="section">
     <div class="sec-head"><h2><span class="num">✦</span> <span data-i18n="nearArt">Arte a due passi</span></h2></div>
     <div class="near" id="near"></div>
@@ -209,6 +224,15 @@
    </div>
    <div id="numeri-list"></div>
    <p class="fine" data-i18n="numNote">Ogni numero viene da una fonte ufficiale (tocca «fonte»). In caso di pericolo chiama il 112.</p>
+  </section>
+
+  <!-- GUIDA PRATICA -->
+  <section class="view" id="v-guida" data-view="guida" aria-labelledby="h-guida">
+   <div class="page-head painted">
+    <p class="eyebrow" data-i18n="venKicker">Castello · Barbaria de le Tole</p>
+    <h1 id="h-guida" data-i18n="guTitle">Guida pratica</h1>
+   </div>
+   <div id="guida-body"></div>
   </section>
  </main>
 

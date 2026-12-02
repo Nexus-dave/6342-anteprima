@@ -25,7 +25,14 @@
    "m": 39,
    "note": {
     "it": "Facciata di Longhena e Sala della Musica",
-    "en": "Longhena façade and Music Room"
+    "en": "Longhena façade and Music Room",
+    "de": "Fassade von Longhena und Sala della Musica",
+    "fr": "Façade de Longhena et Sala della Musica",
+    "es": "Fachada de Longhena y Sala della Musica",
+    "ru": "Фасад Лонгены и Музыкальный зал (Sala della Musica)",
+    "ja": "ロンゲーナ設計のファサードと音楽の間(Sala della Musica)",
+    "zh": "隆盖纳设计的立面与音乐厅(Sala della Musica)",
+    "ko": "롱게나의 파사드와 음악의 방(Sala della Musica)"
    },
    "source": "https://www.openstreetmap.org/way/138801138"
   },
@@ -39,7 +46,14 @@
    "m": 59,
    "note": {
     "it": "San Zanipolo, il pantheon dei dogi",
-    "en": "San Zanipolo, the pantheon of the doges"
+    "en": "San Zanipolo, the pantheon of the doges",
+    "de": "San Zanipolo, das Pantheon der Dogen",
+    "fr": "San Zanipolo, le panthéon des doges",
+    "es": "San Zanipolo, el panteón de los dogos",
+    "ru": "Сан-Дзаниполо, пантеон дожей",
+    "ja": "サン・ザニポロ、ドージェたちのパンテオン",
+    "zh": "圣扎尼波罗教堂,总督们的万神殿",
+    "ko": "산 자니폴로, 총독들의 판테온"
    },
    "source": "https://www.openstreetmap.org/way/153483298"
   },
@@ -53,7 +67,14 @@
    "m": 138,
    "note": {
     "it": "Facciata rinascimentale, oggi ingresso dell'ospedale",
-    "en": "Renaissance façade, now the hospital entrance"
+    "en": "Renaissance façade, now the hospital entrance",
+    "de": "Renaissance-Fassade, heute Eingang des Krankenhauses",
+    "fr": "Façade Renaissance, aujourd'hui entrée de l'hôpital",
+    "es": "Fachada renacentista, hoy entrada del hospital",
+    "ru": "Ренессансный фасад, сегодня вход в больницу",
+    "ja": "ルネサンス様式のファサード、現在は病院の入口",
+    "zh": "文艺复兴式立面,如今是医院入口",
+    "ko": "르네상스 양식 파사드, 현재는 병원 입구"
    },
    "source": "https://www.openstreetmap.org/node/4798279235"
   },
@@ -67,7 +88,14 @@
    "m": 220,
    "note": {
     "it": "Chiesa e campo",
-    "en": "Church and campo"
+    "en": "Church and campo",
+    "de": "Kirche und Campo (Platz)",
+    "fr": "Église et campo (place)",
+    "es": "Iglesia y campo (plaza)",
+    "ru": "Церковь и кампо (площадь)",
+    "ja": "教会とカンポ(広場)",
+    "zh": "教堂和 campo(小广场)",
+    "ko": "교회와 캄포(광장)"
    },
    "source": "https://www.openstreetmap.org/way/138804512"
   },
@@ -81,7 +109,14 @@
    "m": 262,
    "note": {
     "it": "Chiesa",
-    "en": "Church"
+    "en": "Church",
+    "de": "Kirche",
+    "fr": "Église",
+    "es": "Iglesia",
+    "ru": "Церковь",
+    "ja": "教会",
+    "zh": "教堂",
+    "ko": "교회"
    },
    "source": "https://www.openstreetmap.org/way/138800840"
   },
@@ -95,13 +130,30 @@
    "m": 277,
    "note": {
     "it": "Museo, biblioteca e Carlo Scarpa · mar–dom 10–18",
-    "en": "Museum, library and Carlo Scarpa · Tue–Sun 10am–6pm"
+    "en": "Museum, library and Carlo Scarpa · Tue–Sun 10am–6pm",
+    "de": "Museum, Bibliothek und Carlo Scarpa · Di–So 10–18 Uhr",
+    "fr": "Musée, bibliothèque et Carlo Scarpa · mar–dim 10h–18h",
+    "es": "Museo, biblioteca y Carlo Scarpa · mar–dom 10:00–18:00",
+    "ru": "Музей, библиотека и Карло Скарпа · вт–вс 10:00–18:00",
+    "ja": "美術館、図書館、カルロ・スカルパ · 火〜日 10〜18時",
+    "zh": "博物馆、图书馆与卡洛·斯卡帕 · 周二至周日 10:00–18:00",
+    "ko": "박물관, 도서관, 카를로 스카르파 · 화–일 10–18시"
    },
    "source": "https://www.openstreetmap.org/node/5366863424"
   },
   {
    "cat": "atm",
-   "name": "Bancomat · Euronet",
+   "name": {
+    "it": "Bancomat · Euronet",
+    "en": "ATM · Euronet",
+    "de": "Geldautomat · Euronet",
+    "fr": "Distributeur · Euronet",
+    "es": "Cajero · Euronet",
+    "ru": "Банкомат · Euronet",
+    "ja": "ATM · Euronet",
+    "zh": "自动取款机 · Euronet",
+    "ko": "ATM · Euronet"
+   },
    "ll": [
     45.43881,
     12.34224
@@ -109,13 +161,30 @@
    "m": 17,
    "note": {
     "it": "Sportello ATM",
-    "en": "Cash machine"
+    "en": "Cash machine",
+    "de": "Geldautomat",
+    "fr": "Distributeur de billets",
+    "es": "Cajero automático",
+    "ru": "Банкомат",
+    "ja": "ATM",
+    "zh": "自动取款机",
+    "ko": "ATM"
    },
    "source": "https://www.openstreetmap.org/node/14014434523"
   },
   {
    "cat": "atm",
-   "name": "Bancomat · Euronet Worldwide",
+   "name": {
+    "it": "Bancomat · Euronet Worldwide",
+    "en": "ATM · Euronet Worldwide",
+    "de": "Geldautomat · Euronet Worldwide",
+    "fr": "Distributeur · Euronet Worldwide",
+    "es": "Cajero · Euronet Worldwide",
+    "ru": "Банкомат · Euronet Worldwide",
+    "ja": "ATM · Euronet Worldwide",
+    "zh": "自动取款机 · Euronet Worldwide",
+    "ko": "ATM · Euronet Worldwide"
+   },
    "ll": [
     45.43795,
     12.34231
@@ -123,13 +192,30 @@
    "m": 89,
    "note": {
     "it": "Sportello ATM",
-    "en": "Cash machine"
+    "en": "Cash machine",
+    "de": "Geldautomat",
+    "fr": "Distributeur de billets",
+    "es": "Cajero automático",
+    "ru": "Банкомат",
+    "ja": "ATM",
+    "zh": "自动取款机",
+    "ko": "ATM"
    },
    "source": "https://www.openstreetmap.org/node/4858450703"
   },
   {
    "cat": "atm",
-   "name": "Bancomat",
+   "name": {
+    "it": "Bancomat",
+    "en": "ATM",
+    "de": "Geldautomat",
+    "fr": "Distributeur de billets",
+    "es": "Cajero automático",
+    "ru": "Банкомат",
+    "ja": "ATM",
+    "zh": "自动取款机",
+    "ko": "ATM"
+   },
    "ll": [
     45.43854,
     12.34395
@@ -137,13 +223,30 @@
    "m": 120,
    "note": {
     "it": "Sportello ATM",
-    "en": "Cash machine"
+    "en": "Cash machine",
+    "de": "Geldautomat",
+    "fr": "Distributeur de billets",
+    "es": "Cajero automático",
+    "ru": "Банкомат",
+    "ja": "ATM",
+    "zh": "自动取款机",
+    "ko": "ATM"
    },
    "source": "https://www.openstreetmap.org/node/10286129433"
   },
   {
    "cat": "atm",
-   "name": "Bancomat",
+   "name": {
+    "it": "Bancomat",
+    "en": "ATM",
+    "de": "Geldautomat",
+    "fr": "Distributeur de billets",
+    "es": "Cajero automático",
+    "ru": "Банкомат",
+    "ja": "ATM",
+    "zh": "自动取款机",
+    "ko": "ATM"
+   },
    "ll": [
     45.44013,
     12.34241
@@ -151,13 +254,30 @@
    "m": 154,
    "note": {
     "it": "Sportello ATM",
-    "en": "Cash machine"
+    "en": "Cash machine",
+    "de": "Geldautomat",
+    "fr": "Distributeur de billets",
+    "es": "Cajero automático",
+    "ru": "Банкомат",
+    "ja": "ATM",
+    "zh": "自动取款机",
+    "ko": "ATM"
    },
    "source": "https://www.openstreetmap.org/node/6961293386"
   },
   {
    "cat": "atm",
-   "name": "Bancomat",
+   "name": {
+    "it": "Bancomat",
+    "en": "ATM",
+    "de": "Geldautomat",
+    "fr": "Distributeur de billets",
+    "es": "Cajero automático",
+    "ru": "Банкомат",
+    "ja": "ATM",
+    "zh": "自动取款机",
+    "ko": "ATM"
+   },
    "ll": [
     45.43668,
     12.34198
@@ -165,13 +285,30 @@
    "m": 233,
    "note": {
     "it": "Sportello ATM",
-    "en": "Cash machine"
+    "en": "Cash machine",
+    "de": "Geldautomat",
+    "fr": "Distributeur de billets",
+    "es": "Cajero automático",
+    "ru": "Банкомат",
+    "ja": "ATM",
+    "zh": "自动取款机",
+    "ko": "ATM"
    },
    "source": "https://www.openstreetmap.org/node/12193916054"
   },
   {
    "cat": "atm",
-   "name": "Bancomat · Euronet",
+   "name": {
+    "it": "Bancomat · Euronet",
+    "en": "ATM · Euronet",
+    "de": "Geldautomat · Euronet",
+    "fr": "Distributeur · Euronet",
+    "es": "Cajero · Euronet",
+    "ru": "Банкомат · Euronet",
+    "ja": "ATM · Euronet",
+    "zh": "自动取款机 · Euronet",
+    "ko": "ATM · Euronet"
+   },
    "ll": [
     45.43983,
     12.33975
@@ -179,13 +316,30 @@
    "m": 242,
    "note": {
     "it": "Sportello ATM",
-    "en": "Cash machine"
+    "en": "Cash machine",
+    "de": "Geldautomat",
+    "fr": "Distributeur de billets",
+    "es": "Cajero automático",
+    "ru": "Банкомат",
+    "ja": "ATM",
+    "zh": "自动取款机",
+    "ko": "ATM"
    },
    "source": "https://www.openstreetmap.org/node/10922233465"
   },
   {
    "cat": "atm",
-   "name": "Bancomat · Euronet",
+   "name": {
+    "it": "Bancomat · Euronet",
+    "en": "ATM · Euronet",
+    "de": "Geldautomat · Euronet",
+    "fr": "Distributeur · Euronet",
+    "es": "Cajero · Euronet",
+    "ru": "Банкомат · Euronet",
+    "ja": "ATM · Euronet",
+    "zh": "自动取款机 · Euronet",
+    "ko": "ATM · Euronet"
+   },
    "ll": [
     45.43829,
     12.33928
@@ -193,13 +347,30 @@
    "m": 252,
    "note": {
     "it": "Sportello ATM",
-    "en": "Cash machine"
+    "en": "Cash machine",
+    "de": "Geldautomat",
+    "fr": "Distributeur de billets",
+    "es": "Cajero automático",
+    "ru": "Банкомат",
+    "ja": "ATM",
+    "zh": "自动取款机",
+    "ko": "ATM"
    },
    "source": "https://www.openstreetmap.org/node/10922241638"
   },
   {
    "cat": "atm",
-   "name": "Bancomat · ATM",
+   "name": {
+    "it": "Bancomat · ATM",
+    "en": "ATM",
+    "de": "Geldautomat",
+    "fr": "Distributeur de billets",
+    "es": "Cajero automático",
+    "ru": "Банкомат",
+    "ja": "ATM",
+    "zh": "自动取款机",
+    "ko": "ATM"
+   },
    "ll": [
     45.44088,
     12.33991
@@ -207,7 +378,14 @@
    "m": 309,
    "note": {
     "it": "Sportello ATM",
-    "en": "Cash machine"
+    "en": "Cash machine",
+    "de": "Geldautomat",
+    "fr": "Distributeur de billets",
+    "es": "Cajero automático",
+    "ru": "Банкомат",
+    "ja": "ATM",
+    "zh": "自动取款机",
+    "ko": "ATM"
    },
    "source": "https://www.openstreetmap.org/node/10922227417"
   },
@@ -221,7 +399,14 @@
    "m": 170,
    "note": {
     "it": "Farmacia · orari OSM: Mo-Sa 09:00-19:30",
-    "en": "Pharmacy · OSM hours: Mo-Sa 09:00-19:30"
+    "en": "Pharmacy · OSM hours: Mo-Sa 09:00-19:30",
+    "de": "Apotheke · Öffnungszeiten (OSM): Mo–Sa 09:00–19:30",
+    "fr": "Pharmacie · Horaires (OSM): lun–sam 09:00–19:30",
+    "es": "Farmacia · Horario (OSM): lun–sáb 09:00–19:30",
+    "ru": "Аптека · Часы работы (OSM): пн–сб 09:00–19:30",
+    "ja": "薬局 · 営業時間(OSM): 月–土 09:00–19:30",
+    "zh": "药房 · 营业时间(OSM): 周一–周六 09:00–19:30",
+    "ko": "약국 · 운영 시간(OSM): 월–토 09:00–19:30"
    },
    "source": "https://www.openstreetmap.org/node/12815212493"
   },
@@ -235,7 +420,14 @@
    "m": 318,
    "note": {
     "it": "Farmacia · orari OSM: Mo-Fr 08:30-13:00,15:30-19:30; Sa 08:45-12:45",
-    "en": "Pharmacy · OSM hours: Mo-Fr 08:30-13:00,15:30-19:30; Sa 08:45-12:45"
+    "en": "Pharmacy · OSM hours: Mo-Fr 08:30-13:00,15:30-19:30; Sa 08:45-12:45",
+    "de": "Apotheke · Öffnungszeiten (OSM): Mo–Fr 08:30–13:00,15:30–19:30; Sa 08:45–12:45",
+    "fr": "Pharmacie · Horaires (OSM): lun–ven 08:30–13:00,15:30–19:30; sam 08:45–12:45",
+    "es": "Farmacia · Horario (OSM): lun–vie 08:30–13:00,15:30–19:30; sáb 08:45–12:45",
+    "ru": "Аптека · Часы работы (OSM): пн–пт 08:30–13:00,15:30–19:30; сб 08:45–12:45",
+    "ja": "薬局 · 営業時間(OSM): 月–金 08:30–13:00,15:30–19:30; 土 08:45–12:45",
+    "zh": "药房 · 营业时间(OSM): 周一–周五 08:30–13:00,15:30–19:30; 周六 08:45–12:45",
+    "ko": "약국 · 운영 시간(OSM): 월–금 08:30–13:00,15:30–19:30; 토 08:45–12:45"
    },
    "source": "https://www.openstreetmap.org/node/1636849138"
   },
@@ -249,7 +441,14 @@
    "m": 356,
    "note": {
     "it": "Farmacia",
-    "en": "Pharmacy"
+    "en": "Pharmacy",
+    "de": "Apotheke",
+    "fr": "Pharmacie",
+    "es": "Farmacia",
+    "ru": "Аптека",
+    "ja": "薬局",
+    "zh": "药房",
+    "ko": "약국"
    },
    "source": "https://www.openstreetmap.org/node/1625636300"
   },
@@ -263,7 +462,14 @@
    "m": 415,
    "note": {
     "it": "Farmacia",
-    "en": "Pharmacy"
+    "en": "Pharmacy",
+    "de": "Apotheke",
+    "fr": "Pharmacie",
+    "es": "Farmacia",
+    "ru": "Аптека",
+    "ja": "薬局",
+    "zh": "药房",
+    "ko": "약국"
    },
    "source": "https://www.openstreetmap.org/node/4437783675"
   },
@@ -277,7 +483,14 @@
    "m": 446,
    "note": {
     "it": "Farmacia · orari OSM: Mo-Sa 09:00-19:30",
-    "en": "Pharmacy · OSM hours: Mo-Sa 09:00-19:30"
+    "en": "Pharmacy · OSM hours: Mo-Sa 09:00-19:30",
+    "de": "Apotheke · Öffnungszeiten (OSM): Mo–Sa 09:00–19:30",
+    "fr": "Pharmacie · Horaires (OSM): lun–sam 09:00–19:30",
+    "es": "Farmacia · Horario (OSM): lun–sáb 09:00–19:30",
+    "ru": "Аптека · Часы работы (OSM): пн–сб 09:00–19:30",
+    "ja": "薬局 · 営業時間(OSM): 月–土 09:00–19:30",
+    "zh": "药房 · 营业时间(OSM): 周一–周六 09:00–19:30",
+    "ko": "약국 · 운영 시간(OSM): 월–토 09:00–19:30"
    },
    "source": "https://www.openstreetmap.org/node/590057613"
   },
@@ -291,7 +504,14 @@
    "m": 450,
    "note": {
     "it": "Farmacia",
-    "en": "Pharmacy"
+    "en": "Pharmacy",
+    "de": "Apotheke",
+    "fr": "Pharmacie",
+    "es": "Farmacia",
+    "ru": "Аптека",
+    "ja": "薬局",
+    "zh": "药房",
+    "ko": "약국"
    },
    "source": "https://www.openstreetmap.org/node/4217838067"
   },
@@ -305,7 +525,14 @@
    "m": 468,
    "note": {
     "it": "Farmacia",
-    "en": "Pharmacy"
+    "en": "Pharmacy",
+    "de": "Apotheke",
+    "fr": "Pharmacie",
+    "es": "Farmacia",
+    "ru": "Аптека",
+    "ja": "薬局",
+    "zh": "药房",
+    "ko": "약국"
    },
    "source": "https://www.openstreetmap.org/node/11951647170"
   },
@@ -319,13 +546,30 @@
    "m": 520,
    "note": {
     "it": "Farmacia",
-    "en": "Pharmacy"
+    "en": "Pharmacy",
+    "de": "Apotheke",
+    "fr": "Pharmacie",
+    "es": "Farmacia",
+    "ru": "Аптека",
+    "ja": "薬局",
+    "zh": "药房",
+    "ko": "약국"
    },
    "source": "https://www.openstreetmap.org/node/1624050560"
   },
   {
    "cat": "gondola",
-   "name": "Stazio e traghetto Santa Sofia",
+   "name": {
+    "it": "Stazio e traghetto Santa Sofia",
+    "en": "Gondola station and traghetto · Santa Sofia",
+    "de": "Gondelstation und Traghetto · Santa Sofia",
+    "fr": "Station de gondoles et traghetto · Santa Sofia",
+    "es": "Estación de góndolas y traghetto · Santa Sofia",
+    "ru": "Станция гондол и traghetto · Santa Sofia",
+    "ja": "ゴンドラ乗り場とトラゲット · サンタ・ソフィア",
+    "zh": "贡多拉码头与 traghetto 渡口 · Santa Sofia",
+    "ko": "곤돌라 승강장과 트라게토 · 산타 소피아"
+   },
    "ll": [
     45.44018,
     12.33441
@@ -333,14 +577,31 @@
    "m": 647,
    "note": {
     "it": "Attraversamento del Canal Grande in gondola · orari OSM: Mo-Fr 08:30-19:00; Sa-Su, PH 09:00-18:00 · giri: tel. 041 4765349",
-    "en": "Grand Canal crossing by gondola · OSM hours: Mo-Fr 08:30-19:00; Sa-Su, PH 09:00-18:00 · rides: tel. +39 041 4765349"
+    "en": "Grand Canal crossing by gondola · OSM hours: Mo-Fr 08:30-19:00; Sa-Su, PH 09:00-18:00 · rides: tel. +39 041 4765349",
+    "de": "Überfahrt über den Canal Grande per Gondel · Öffnungszeiten (OSM): Mo–Fr 08:30–19:00; Sa–So, Feiertage 09:00–18:00 · Fahrten: Tel. +39 041 4765349",
+    "fr": "Traversée du Grand Canal en gondole · Horaires (OSM): lun–ven 08:30–19:00; sam–dim, jours fériés 09:00–18:00 · courses : tél. +39 041 4765349",
+    "es": "Cruce del Gran Canal en góndola · Horario (OSM): lun–vie 08:30–19:00; sáb–dom, festivos 09:00–18:00 · viajes: tel. +39 041 4765349",
+    "ru": "Переправа через Гранд-канал на гондоле · Часы работы (OSM): пн–пт 08:30–19:00; сб–вс, праздники 09:00–18:00 · поездки: тел. +39 041 4765349",
+    "ja": "ゴンドラで大運河を渡る · 営業時間(OSM): 月–金 08:30–19:00; 土–日, 祝日 09:00–18:00 · 乗船予約:電話 +39 041 4765349",
+    "zh": "乘贡多拉横渡大运河 · 营业时间(OSM): 周一–周五 08:30–19:00; 周六–周日, 节假日 09:00–18:00 · 乘船:电话 +39 041 4765349",
+    "ko": "곤돌라로 대운하 건너기 · 운영 시간(OSM): 월–금 08:30–19:00; 토–일, 공휴일 09:00–18:00 · 탑승: 전화 +39 041 4765349"
    },
    "source": "https://www.openstreetmap.org/way/216893104 ; https://www.comune.venezia.it/it/content/servizio-gondola",
    "tel": "+390414765349"
   },
   {
    "cat": "gondola",
-   "name": "Stazio gondole San Beneto · Bacino Orseolo",
+   "name": {
+    "it": "Stazio gondole San Beneto · Bacino Orseolo",
+    "en": "Gondola station · San Beneto · Bacino Orseolo",
+    "de": "Gondelstation · San Beneto · Bacino Orseolo",
+    "fr": "Station de gondoles · San Beneto · Bacino Orseolo",
+    "es": "Estación de góndolas · San Beneto · Bacino Orseolo",
+    "ru": "Станция гондол · San Beneto · Bacino Orseolo",
+    "ja": "ゴンドラ乗り場 · サン・ベネト · オルセオロ水域",
+    "zh": "贡多拉码头 · San Beneto · Bacino Orseolo",
+    "ko": "곤돌라 승강장 · 산 베네토 · 바치노 오르세올로"
+   },
    "ll": [
     45.43426,
     12.33694
@@ -348,14 +609,31 @@
    "m": 658,
    "note": {
     "it": "Giro in gondola: tariffa comunale 90 € / 30 min (9–19) · tel. 347 5425236",
-    "en": "Gondola ride: city fare €90 / 30 min (9am–7pm) · tel. +39 347 5425236"
+    "en": "Gondola ride: city fare €90 / 30 min (9am–7pm) · tel. +39 347 5425236",
+    "de": "Gondelfahrt: städtischer Tarif 90 € / 30 Min. (9–19 Uhr) · Tel. +39 347 5425236",
+    "fr": "Promenade en gondole : tarif municipal 90 € / 30 min (9h–19h) · tél. +39 347 5425236",
+    "es": "Paseo en góndola: tarifa municipal 90 € / 30 min (9:00–19:00) · tel. +39 347 5425236",
+    "ru": "Прогулка на гондоле: городской тариф 90 € / 30 мин (9:00–19:00) · тел. +39 347 5425236",
+    "ja": "ゴンドラ遊覧:市の公定料金 €90 / 30分(9〜19時) · 電話 +39 347 5425236",
+    "zh": "乘坐贡多拉:市政定价 90 欧元 / 30 分钟(9:00–19:00) · 电话 +39 347 5425236",
+    "ko": "곤돌라 탑승: 시 공시 요금 €90 / 30분(9–19시) · 전화 +39 347 5425236"
    },
    "source": "https://www.comune.venezia.it/it/content/servizio-gondola ; posizione: https://www.openstreetmap.org/way/348956092",
    "tel": "+393475425236"
   },
   {
    "cat": "gondola",
-   "name": "Traghetto in gondola Riva del Vin",
+   "name": {
+    "it": "Traghetto in gondola Riva del Vin",
+    "en": "Gondola traghetto · Riva del Vin",
+    "de": "Gondel-Traghetto · Riva del Vin",
+    "fr": "Traghetto en gondole · Riva del Vin",
+    "es": "Traghetto en góndola · Riva del Vin",
+    "ru": "Traghetto на гондоле · Riva del Vin",
+    "ja": "ゴンドラのトラゲット · リーヴァ・デル・ヴィン",
+    "zh": "贡多拉 traghetto 渡口 · Riva del Vin",
+    "ko": "곤돌라 트라게토 · 리바 델 빈"
+   },
    "ll": [
     45.43693,
     12.33411
@@ -363,13 +641,30 @@
    "m": 681,
    "note": {
     "it": "Attraversamento del Canal Grande in gondola · orari OSM: Mo-Fr 09:00-12:00; Sa, Su, PH closed",
-    "en": "Grand Canal crossing by gondola · OSM hours: Mo-Fr 09:00-12:00; Sa, Su, PH closed"
+    "en": "Grand Canal crossing by gondola · OSM hours: Mo-Fr 09:00-12:00; Sa, Su, PH closed",
+    "de": "Überfahrt über den Canal Grande per Gondel · Öffnungszeiten (OSM): Mo–Fr 09:00–12:00; Sa, So, Feiertage geschlossen",
+    "fr": "Traversée du Grand Canal en gondole · Horaires (OSM): lun–ven 09:00–12:00; sam, dim, jours fériés fermé",
+    "es": "Cruce del Gran Canal en góndola · Horario (OSM): lun–vie 09:00–12:00; sáb, dom, festivos cerrado",
+    "ru": "Переправа через Гранд-канал на гондоле · Часы работы (OSM): пн–пт 09:00–12:00; сб, вс, праздники закрыто",
+    "ja": "ゴンドラで大運河を渡る · 営業時間(OSM): 月–金 09:00–12:00; 土, 日, 祝日 休み",
+    "zh": "乘贡多拉横渡大运河 · 营业时间(OSM): 周一–周五 09:00–12:00; 周六, 周日, 节假日 休息",
+    "ko": "곤돌라로 대운하 건너기 · 운영 시간(OSM): 월–금 09:00–12:00; 토, 일, 공휴일 휴무"
    },
    "source": "https://www.openstreetmap.org/way/1388486822"
   },
   {
    "cat": "gondola",
-   "name": "Stazio e traghetto Dogana",
+   "name": {
+    "it": "Stazio e traghetto Dogana",
+    "en": "Gondola station and traghetto · Dogana",
+    "de": "Gondelstation und Traghetto · Dogana",
+    "fr": "Station de gondoles et traghetto · Dogana",
+    "es": "Estación de góndolas y traghetto · Dogana",
+    "ru": "Станция гондол и traghetto · Dogana",
+    "ja": "ゴンドラ乗り場とトラゲット · ドガーナ",
+    "zh": "贡多拉码头与 traghetto 渡口 · Dogana",
+    "ko": "곤돌라 승강장과 트라게토 · 도가나"
+   },
    "ll": [
     45.43171,
     12.33675
@@ -377,14 +672,31 @@
    "m": 900,
    "note": {
     "it": "Attraversamento del Canal Grande in gondola · orari OSM: 10:00-18:00 · giri: tel. 041 5206120",
-    "en": "Grand Canal crossing by gondola · OSM hours: 10:00-18:00 · rides: tel. +39 041 5206120"
+    "en": "Grand Canal crossing by gondola · OSM hours: 10:00-18:00 · rides: tel. +39 041 5206120",
+    "de": "Überfahrt über den Canal Grande per Gondel · Öffnungszeiten (OSM): 10:00–18:00 · Fahrten: Tel. +39 041 5206120",
+    "fr": "Traversée du Grand Canal en gondole · Horaires (OSM): 10:00–18:00 · courses : tél. +39 041 5206120",
+    "es": "Cruce del Gran Canal en góndola · Horario (OSM): 10:00–18:00 · viajes: tel. +39 041 5206120",
+    "ru": "Переправа через Гранд-канал на гондоле · Часы работы (OSM): 10:00–18:00 · поездки: тел. +39 041 5206120",
+    "ja": "ゴンドラで大運河を渡る · 営業時間(OSM): 10:00–18:00 · 乗船予約:電話 +39 041 5206120",
+    "zh": "乘贡多拉横渡大运河 · 营业时间(OSM): 10:00–18:00 · 乘船:电话 +39 041 5206120",
+    "ko": "곤돌라로 대운하 건너기 · 운영 시간(OSM): 10:00–18:00 · 탑승: 전화 +39 041 5206120"
    },
    "source": "https://www.openstreetmap.org/way/952112466 ; https://www.comune.venezia.it/it/content/servizio-gondola",
    "tel": "+390415206120"
   },
   {
    "cat": "info",
-   "name": "Informazioni turistiche",
+   "name": {
+    "it": "Informazioni turistiche",
+    "en": "Tourist information",
+    "de": "Touristeninformation",
+    "fr": "Informations touristiques",
+    "es": "Información turística",
+    "ru": "Туристическая информация",
+    "ja": "観光案内所",
+    "zh": "旅游信息",
+    "ko": "관광 안내"
+   },
    "ll": [
     45.43332,
     12.33727
@@ -392,13 +704,30 @@
    "m": 726,
    "note": {
     "it": "Ufficio informazioni (dato OSM, verificare orari) · call center Venezia Unica 041 2424",
-    "en": "Tourist office (OSM data, check hours) · Venezia Unica call centre +39 041 2424"
+    "en": "Tourist office (OSM data, check hours) · Venezia Unica call centre +39 041 2424",
+    "de": "Touristeninformation (OSM-Daten, Öffnungszeiten prüfen) · Venezia Unica Callcenter +39 041 2424",
+    "fr": "Office de tourisme (données OSM, vérifier les horaires) · centre d'appels Venezia Unica +39 041 2424",
+    "es": "Oficina de turismo (datos OSM, comprueba el horario) · centro de llamadas de Venezia Unica +39 041 2424",
+    "ru": "Туристический офис (данные OSM, уточняйте часы работы) · колл-центр Venezia Unica +39 041 2424",
+    "ja": "観光案内所(OSMデータ、営業時間はご確認ください) · ヴェネツィア・ウニカ コールセンター +39 041 2424",
+    "zh": "游客中心(OSM 数据,请核对开放时间) · Venezia Unica 客服中心 +39 041 2424",
+    "ko": "관광 안내소(OSM 데이터, 운영 시간은 확인하세요) · 베네치아 우니카 콜센터 +39 041 2424"
    },
    "source": "https://www.openstreetmap.org/node/4214533862"
   },
   {
    "cat": "ospedale",
-   "name": "Ospedale SS. Giovanni e Paolo · Pronto soccorso",
+   "name": {
+    "it": "Ospedale SS. Giovanni e Paolo · Pronto soccorso",
+    "en": "Hospital SS. Giovanni e Paolo · Emergency department",
+    "de": "Krankenhaus SS. Giovanni e Paolo · Notaufnahme",
+    "fr": "Hôpital SS. Giovanni e Paolo · Urgences",
+    "es": "Hospital SS. Giovanni e Paolo · Urgencias",
+    "ru": "Больница SS. Giovanni e Paolo · Приёмное отделение (скорая помощь)",
+    "ja": "SS. ジョヴァンニ・エ・パオロ病院 · 救急外来",
+    "zh": "SS. Giovanni e Paolo 医院 · 急诊",
+    "ko": "SS. 조반니 에 파올로 병원 · 응급실"
+   },
    "ll": [
     45.44036,
     12.34347
@@ -406,14 +735,31 @@
    "m": 196,
    "note": {
     "it": "Castello 6777 · centralino 041 5294111",
-    "en": "Castello 6777 · switchboard +39 041 5294111"
+    "en": "Castello 6777 · switchboard +39 041 5294111",
+    "de": "Castello 6777 · Zentrale +39 041 5294111",
+    "fr": "Castello 6777 · standard +39 041 5294111",
+    "es": "Castello 6777 · centralita +39 041 5294111",
+    "ru": "Castello 6777 · коммутатор +39 041 5294111",
+    "ja": "Castello 6777 · 代表電話 +39 041 5294111",
+    "zh": "Castello 6777 · 总机 +39 041 5294111",
+    "ko": "Castello 6777 · 대표전화 +39 041 5294111"
    },
    "source": "https://www.openstreetmap.org/way/170235724",
    "tel": "+390415294111"
   },
   {
    "cat": "taxi",
-   "name": "Posteggio taxi acqueo",
+   "name": {
+    "it": "Posteggio taxi acqueo",
+    "en": "Water-taxi stand",
+    "de": "Wassertaxi-Haltestelle",
+    "fr": "Station de taxis aquatiques",
+    "es": "Parada de taxis acuáticos",
+    "ru": "Стоянка водных такси",
+    "ja": "水上タクシー乗り場",
+    "zh": "水上出租车站",
+    "ko": "수상택시 승강장"
+   },
    "ll": [
     45.43773,
     12.33592
@@ -421,7 +767,14 @@
    "m": 521,
    "note": {
     "it": "Prenotazioni 24h: Consorzio Motoscafi 041 522 2303",
-    "en": "24h bookings: Consorzio Motoscafi +39 041 522 2303"
+    "en": "24h bookings: Consorzio Motoscafi +39 041 522 2303",
+    "de": "Buchung rund um die Uhr: Consorzio Motoscafi +39 041 522 2303",
+    "fr": "Réservations 24 h/24 : Consorzio Motoscafi +39 041 522 2303",
+    "es": "Reservas 24 h: Consorzio Motoscafi +39 041 522 2303",
+    "ru": "Бронирование круглосуточно: Consorzio Motoscafi +39 041 522 2303",
+    "ja": "24時間予約受付:Consorzio Motoscafi +39 041 522 2303",
+    "zh": "24 小时预订:Consorzio Motoscafi +39 041 522 2303",
+    "ko": "24시간 예약: Consorzio Motoscafi +39 041 522 2303"
    },
    "source": "https://www.openstreetmap.org/node/11288618854",
    "tel": "+390415222303"
@@ -436,7 +789,14 @@
    "m": 299,
    "note": {
     "it": "Fermata Actv (1 pontile) · info 041 2424",
-    "en": "Actv stop (1 pier) · info +39 041 2424"
+    "en": "Actv stop (1 pier) · info +39 041 2424",
+    "de": "Actv-Haltestelle (1 Steg) · Info +39 041 2424",
+    "fr": "Arrêt Actv (1 ponton) · infos +39 041 2424",
+    "es": "Parada Actv (1 pantalán) · info +39 041 2424",
+    "ru": "Остановка Actv (1 причал) · справки +39 041 2424",
+    "ja": "Actv乗り場(桟橋1基) · 案内 +39 041 2424",
+    "zh": "Actv 站点(1 个码头) · 咨询 +39 041 2424",
+    "ko": "Actv 정류장(부두 1개) · 문의 +39 041 2424"
    },
    "source": "https://www.openstreetmap.org/node/1996193060",
    "tel": "+390412424"
@@ -451,7 +811,14 @@
    "m": 523,
    "note": {
     "it": "Fermata Actv (4 pontili) · info 041 2424",
-    "en": "Actv stop (4 piers) · info +39 041 2424"
+    "en": "Actv stop (4 piers) · info +39 041 2424",
+    "de": "Actv-Haltestelle (4 Stege) · Info +39 041 2424",
+    "fr": "Arrêt Actv (4 pontons) · infos +39 041 2424",
+    "es": "Parada Actv (4 pantalanes) · info +39 041 2424",
+    "ru": "Остановка Actv (4 причала) · справки +39 041 2424",
+    "ja": "Actv乗り場(桟橋4基) · 案内 +39 041 2424",
+    "zh": "Actv 站点(4 个码头) · 咨询 +39 041 2424",
+    "ko": "Actv 정류장(부두 4개) · 문의 +39 041 2424"
    },
    "source": "https://www.openstreetmap.org/node/643584311",
    "tel": "+390412424"
@@ -466,7 +833,14 @@
    "m": 562,
    "note": {
     "it": "Fermata Actv (1 pontile) · info 041 2424",
-    "en": "Actv stop (1 pier) · info +39 041 2424"
+    "en": "Actv stop (1 pier) · info +39 041 2424",
+    "de": "Actv-Haltestelle (1 Steg) · Info +39 041 2424",
+    "fr": "Arrêt Actv (1 ponton) · infos +39 041 2424",
+    "es": "Parada Actv (1 pantalán) · info +39 041 2424",
+    "ru": "Остановка Actv (1 причал) · справки +39 041 2424",
+    "ja": "Actv乗り場(桟橋1基) · 案内 +39 041 2424",
+    "zh": "Actv 站点(1 个码头) · 咨询 +39 041 2424",
+    "ko": "Actv 정류장(부두 1개) · 문의 +39 041 2424"
    },
    "source": "https://www.openstreetmap.org/node/2090158891",
    "tel": "+390412424"
@@ -481,7 +855,14 @@
    "m": 566,
    "note": {
     "it": "Fermata Actv (1 pontile) · info 041 2424",
-    "en": "Actv stop (1 pier) · info +39 041 2424"
+    "en": "Actv stop (1 pier) · info +39 041 2424",
+    "de": "Actv-Haltestelle (1 Steg) · Info +39 041 2424",
+    "fr": "Arrêt Actv (1 ponton) · infos +39 041 2424",
+    "es": "Parada Actv (1 pantalán) · info +39 041 2424",
+    "ru": "Остановка Actv (1 причал) · справки +39 041 2424",
+    "ja": "Actv乗り場(桟橋1基) · 案内 +39 041 2424",
+    "zh": "Actv 站点(1 个码头) · 咨询 +39 041 2424",
+    "ko": "Actv 정류장(부두 1개) · 문의 +39 041 2424"
    },
    "source": "https://www.openstreetmap.org/node/1996193107",
    "tel": "+390412424"
@@ -496,7 +877,14 @@
    "m": 597,
    "note": {
     "it": "Fermata Actv (7 pontili) · info 041 2424",
-    "en": "Actv stop (7 piers) · info +39 041 2424"
+    "en": "Actv stop (7 piers) · info +39 041 2424",
+    "de": "Actv-Haltestelle (7 Stege) · Info +39 041 2424",
+    "fr": "Arrêt Actv (7 pontons) · infos +39 041 2424",
+    "es": "Parada Actv (7 pantalanes) · info +39 041 2424",
+    "ru": "Остановка Actv (7 причалов) · справки +39 041 2424",
+    "ja": "Actv乗り場(桟橋7基) · 案内 +39 041 2424",
+    "zh": "Actv 站点(7 个码头) · 咨询 +39 041 2424",
+    "ko": "Actv 정류장(부두 7개) · 문의 +39 041 2424"
    },
    "source": "https://www.openstreetmap.org/node/27465310",
    "tel": "+390412424"
@@ -511,7 +899,14 @@
    "m": 599,
    "note": {
     "it": "Fermata Actv (4 pontili) · info 041 2424",
-    "en": "Actv stop (4 piers) · info +39 041 2424"
+    "en": "Actv stop (4 piers) · info +39 041 2424",
+    "de": "Actv-Haltestelle (4 Stege) · Info +39 041 2424",
+    "fr": "Arrêt Actv (4 pontons) · infos +39 041 2424",
+    "es": "Parada Actv (4 pantalanes) · info +39 041 2424",
+    "ru": "Остановка Actv (4 причала) · справки +39 041 2424",
+    "ja": "Actv乗り場(桟橋4基) · 案内 +39 041 2424",
+    "zh": "Actv 站点(4 个码头) · 咨询 +39 041 2424",
+    "ko": "Actv 정류장(부두 4개) · 문의 +39 041 2424"
    },
    "source": "https://www.openstreetmap.org/node/2961006745",
    "tel": "+390412424"
@@ -526,7 +921,14 @@
    "m": 696,
    "note": {
     "it": "Fermata Actv (1 pontile) · info 041 2424",
-    "en": "Actv stop (1 pier) · info +39 041 2424"
+    "en": "Actv stop (1 pier) · info +39 041 2424",
+    "de": "Actv-Haltestelle (1 Steg) · Info +39 041 2424",
+    "fr": "Arrêt Actv (1 ponton) · infos +39 041 2424",
+    "es": "Parada Actv (1 pantalán) · info +39 041 2424",
+    "ru": "Остановка Actv (1 причал) · справки +39 041 2424",
+    "ja": "Actv乗り場(桟橋1基) · 案内 +39 041 2424",
+    "zh": "Actv 站点(1 个码头) · 咨询 +39 041 2424",
+    "ko": "Actv 정류장(부두 1개) · 문의 +39 041 2424"
    },
    "source": "https://www.openstreetmap.org/node/1905904217",
    "tel": "+390412424"
@@ -541,7 +943,14 @@
    "m": 755,
    "note": {
     "it": "Fermata Actv (1 pontile) · info 041 2424",
-    "en": "Actv stop (1 pier) · info +39 041 2424"
+    "en": "Actv stop (1 pier) · info +39 041 2424",
+    "de": "Actv-Haltestelle (1 Steg) · Info +39 041 2424",
+    "fr": "Arrêt Actv (1 ponton) · infos +39 041 2424",
+    "es": "Parada Actv (1 pantalán) · info +39 041 2424",
+    "ru": "Остановка Actv (1 причал) · справки +39 041 2424",
+    "ja": "Actv乗り場(桟橋1基) · 案内 +39 041 2424",
+    "zh": "Actv 站点(1 个码头) · 咨询 +39 041 2424",
+    "ko": "Actv 정류장(부두 1개) · 문의 +39 041 2424"
    },
    "source": "https://www.openstreetmap.org/node/2090158879",
    "tel": "+390412424"
@@ -556,7 +965,14 @@
    "m": 784,
    "note": {
     "it": "Fermata Actv (2 pontili) · info 041 2424",
-    "en": "Actv stop (2 piers) · info +39 041 2424"
+    "en": "Actv stop (2 piers) · info +39 041 2424",
+    "de": "Actv-Haltestelle (2 Stege) · Info +39 041 2424",
+    "fr": "Arrêt Actv (2 pontons) · infos +39 041 2424",
+    "es": "Parada Actv (2 pantalanes) · info +39 041 2424",
+    "ru": "Остановка Actv (2 причала) · справки +39 041 2424",
+    "ja": "Actv乗り場(桟橋2基) · 案内 +39 041 2424",
+    "zh": "Actv 站点(2 个码头) · 咨询 +39 041 2424",
+    "ko": "Actv 정류장(부두 2개) · 문의 +39 041 2424"
    },
    "source": "https://www.openstreetmap.org/node/2962870911",
    "tel": "+390412424"
@@ -571,7 +987,14 @@
    "m": 809,
    "note": {
     "it": "Fermata Actv (2 pontili) · info 041 2424",
-    "en": "Actv stop (2 piers) · info +39 041 2424"
+    "en": "Actv stop (2 piers) · info +39 041 2424",
+    "de": "Actv-Haltestelle (2 Stege) · Info +39 041 2424",
+    "fr": "Arrêt Actv (2 pontons) · infos +39 041 2424",
+    "es": "Parada Actv (2 pantalanes) · info +39 041 2424",
+    "ru": "Остановка Actv (2 причала) · справки +39 041 2424",
+    "ja": "Actv乗り場(桟橋2基) · 案内 +39 041 2424",
+    "zh": "Actv 站点(2 个码头) · 咨询 +39 041 2424",
+    "ko": "Actv 정류장(부두 2개) · 문의 +39 041 2424"
    },
    "source": "https://www.openstreetmap.org/node/2714417418",
    "tel": "+390412424"
@@ -586,14 +1009,31 @@
    "m": 836,
    "note": {
     "it": "Fermata Actv (2 pontili) · info 041 2424",
-    "en": "Actv stop (2 piers) · info +39 041 2424"
+    "en": "Actv stop (2 piers) · info +39 041 2424",
+    "de": "Actv-Haltestelle (2 Stege) · Info +39 041 2424",
+    "fr": "Arrêt Actv (2 pontons) · infos +39 041 2424",
+    "es": "Parada Actv (2 pantalanes) · info +39 041 2424",
+    "ru": "Остановка Actv (2 причала) · справки +39 041 2424",
+    "ja": "Actv乗り場(桟橋2基) · 案内 +39 041 2424",
+    "zh": "Actv 站点(2 个码头) · 咨询 +39 041 2424",
+    "ko": "Actv 정류장(부두 2개) · 문의 +39 041 2424"
    },
    "source": "https://www.openstreetmap.org/node/2714417410",
    "tel": "+390412424"
   },
   {
    "cat": "wc",
-   "name": "WC pubblico",
+   "name": {
+    "it": "WC pubblico",
+    "en": "Public toilet",
+    "de": "Öffentliche Toilette",
+    "fr": "Toilettes publiques",
+    "es": "Aseo público",
+    "ru": "Общественный туалет",
+    "ja": "公衆トイレ",
+    "zh": "公共厕所",
+    "ko": "공중화장실"
+   },
    "ll": [
     45.4376,
     12.34594
@@ -601,13 +1041,30 @@
    "m": 302,
    "note": {
     "it": "Servizio a pagamento",
-    "en": "Paid public toilet"
+    "en": "Paid public toilet",
+    "de": "Gebührenpflichtige öffentliche Toilette",
+    "fr": "Toilettes publiques payantes",
+    "es": "Aseo público de pago",
+    "ru": "Платный общественный туалет",
+    "ja": "有料公衆トイレ",
+    "zh": "收费公共厕所",
+    "ko": "유료 공중화장실"
    },
    "source": "https://www.openstreetmap.org/way/454534527"
   },
   {
    "cat": "wc",
-   "name": "WC pubblico · Veritas",
+   "name": {
+    "it": "WC pubblico · Veritas",
+    "en": "Public toilet · Veritas",
+    "de": "Öffentliche Toilette · Veritas",
+    "fr": "Toilettes publiques · Veritas",
+    "es": "Aseo público · Veritas",
+    "ru": "Общественный туалет · Veritas",
+    "ja": "公衆トイレ · Veritas",
+    "zh": "公共厕所 · Veritas",
+    "ko": "공중화장실 · Veritas"
+   },
    "ll": [
     45.4352,
     12.34109
@@ -615,13 +1072,30 @@
    "m": 408,
    "note": {
     "it": "Servizio a pagamento · orari OSM: Mo-Th 09:30-19:30; Fr-Sa 09:30-21:00; Su 09:30-20:30",
-    "en": "Paid public toilet · OSM hours: Mo-Th 09:30-19:30; Fr-Sa 09:30-21:00; Su 09:30-20:30"
+    "en": "Paid public toilet · OSM hours: Mo-Th 09:30-19:30; Fr-Sa 09:30-21:00; Su 09:30-20:30",
+    "de": "Gebührenpflichtige öffentliche Toilette · Öffnungszeiten (OSM): Mo–Do 09:30–19:30; Fr–Sa 09:30–21:00; So 09:30–20:30",
+    "fr": "Toilettes publiques payantes · Horaires (OSM): lun–jeu 09:30–19:30; ven–sam 09:30–21:00; dim 09:30–20:30",
+    "es": "Aseo público de pago · Horario (OSM): lun–jue 09:30–19:30; vie–sáb 09:30–21:00; dom 09:30–20:30",
+    "ru": "Платный общественный туалет · Часы работы (OSM): пн–чт 09:30–19:30; пт–сб 09:30–21:00; вс 09:30–20:30",
+    "ja": "有料公衆トイレ · 営業時間(OSM): 月–木 09:30–19:30; 金–土 09:30–21:00; 日 09:30–20:30",
+    "zh": "收费公共厕所 · 营业时间(OSM): 周一–周四 09:30–19:30; 周五–周六 09:30–21:00; 周日 09:30–20:30",
+    "ko": "유료 공중화장실 · 운영 시간(OSM): 월–목 09:30–19:30; 금–토 09:30–21:00; 일 09:30–20:30"
    },
    "source": "https://www.openstreetmap.org/node/7133830587"
   },
   {
    "cat": "wc",
-   "name": "WC pubblico",
+   "name": {
+    "it": "WC pubblico",
+    "en": "Public toilet",
+    "de": "Öffentliche Toilette",
+    "fr": "Toilettes publiques",
+    "es": "Aseo público",
+    "ru": "Общественный туалет",
+    "ja": "公衆トイレ",
+    "zh": "公共厕所",
+    "ko": "공중화장실"
+   },
    "ll": [
     45.43798,
     12.33714
@@ -629,13 +1103,30 @@
    "m": 422,
    "note": {
     "it": "Servizio a pagamento · orari OSM: Mo-Su 09:00-21:00",
-    "en": "Paid public toilet · OSM hours: Mo-Su 09:00-21:00"
+    "en": "Paid public toilet · OSM hours: Mo-Su 09:00-21:00",
+    "de": "Gebührenpflichtige öffentliche Toilette · Öffnungszeiten (OSM): täglich 09:00–21:00",
+    "fr": "Toilettes publiques payantes · Horaires (OSM): tous les jours 09:00–21:00",
+    "es": "Aseo público de pago · Horario (OSM): todos los días 09:00–21:00",
+    "ru": "Платный общественный туалет · Часы работы (OSM): ежедневно 09:00–21:00",
+    "ja": "有料公衆トイレ · 営業時間(OSM): 毎日 09:00–21:00",
+    "zh": "收费公共厕所 · 营业时间(OSM): 每天 09:00–21:00",
+    "ko": "유료 공중화장실 · 운영 시간(OSM): 매일 09:00–21:00"
    },
    "source": "https://www.openstreetmap.org/node/1681395357"
   },
   {
    "cat": "wc",
-   "name": "WC pubblico",
+   "name": {
+    "it": "WC pubblico",
+    "en": "Public toilet",
+    "de": "Öffentliche Toilette",
+    "fr": "Toilettes publiques",
+    "es": "Aseo público",
+    "ru": "Общественный туалет",
+    "ja": "公衆トイレ",
+    "zh": "公共厕所",
+    "ko": "공중화장실"
+   },
    "ll": [
     45.43839,
     12.33468
@@ -643,13 +1134,30 @@
    "m": 606,
    "note": {
     "it": "Servizio a pagamento · orari OSM: Mo-Su 09:00-19:30",
-    "en": "Paid public toilet · OSM hours: Mo-Su 09:00-19:30"
+    "en": "Paid public toilet · OSM hours: Mo-Su 09:00-19:30",
+    "de": "Gebührenpflichtige öffentliche Toilette · Öffnungszeiten (OSM): täglich 09:00–19:30",
+    "fr": "Toilettes publiques payantes · Horaires (OSM): tous les jours 09:00–19:30",
+    "es": "Aseo público de pago · Horario (OSM): todos los días 09:00–19:30",
+    "ru": "Платный общественный туалет · Часы работы (OSM): ежедневно 09:00–19:30",
+    "ja": "有料公衆トイレ · 営業時間(OSM): 毎日 09:00–19:30",
+    "zh": "收费公共厕所 · 营业时间(OSM): 每天 09:00–19:30",
+    "ko": "유료 공중화장실 · 운영 시간(OSM): 매일 09:00–19:30"
    },
    "source": "https://www.openstreetmap.org/node/1681395362"
   },
   {
    "cat": "wc",
-   "name": "WC pubblico",
+   "name": {
+    "it": "WC pubblico",
+    "en": "Public toilet",
+    "de": "Öffentliche Toilette",
+    "fr": "Toilettes publiques",
+    "es": "Aseo público",
+    "ru": "Общественный туалет",
+    "ja": "公衆トイレ",
+    "zh": "公共厕所",
+    "ko": "공중화장실"
+   },
    "ll": [
     45.43412,
     12.34813
@@ -657,13 +1165,30 @@
    "m": 680,
    "note": {
     "it": "Servizio a pagamento · orari OSM: Mo-Su 10:00-18:00; PH off",
-    "en": "Paid public toilet · OSM hours: Mo-Su 10:00-18:00; PH off"
+    "en": "Paid public toilet · OSM hours: Mo-Su 10:00-18:00; PH off",
+    "de": "Gebührenpflichtige öffentliche Toilette · Öffnungszeiten (OSM): täglich 10:00–18:00; Feiertage geschlossen",
+    "fr": "Toilettes publiques payantes · Horaires (OSM): tous les jours 10:00–18:00; jours fériés fermé",
+    "es": "Aseo público de pago · Horario (OSM): todos los días 10:00–18:00; festivos cerrado",
+    "ru": "Платный общественный туалет · Часы работы (OSM): ежедневно 10:00–18:00; праздники закрыто",
+    "ja": "有料公衆トイレ · 営業時間(OSM): 毎日 10:00–18:00; 祝日 休み",
+    "zh": "收费公共厕所 · 营业时间(OSM): 每天 10:00–18:00; 节假日 休息",
+    "ko": "유료 공중화장실 · 운영 시간(OSM): 매일 10:00–18:00; 공휴일 휴무"
    },
    "source": "https://www.openstreetmap.org/node/1854966424"
   },
   {
    "cat": "wc",
-   "name": "WC pubblico",
+   "name": {
+    "it": "WC pubblico",
+    "en": "Public toilet",
+    "de": "Öffentliche Toilette",
+    "fr": "Toilettes publiques",
+    "es": "Aseo público",
+    "ru": "Общественный туалет",
+    "ja": "公衆トイレ",
+    "zh": "公共厕所",
+    "ko": "공중화장실"
+   },
    "ll": [
     45.43353,
     12.33677
@@ -671,13 +1196,30 @@
    "m": 730,
    "note": {
     "it": "Servizio a pagamento · orari OSM: Mo-Su 09:30-20:00",
-    "en": "Paid public toilet · OSM hours: Mo-Su 09:30-20:00"
+    "en": "Paid public toilet · OSM hours: Mo-Su 09:30-20:00",
+    "de": "Gebührenpflichtige öffentliche Toilette · Öffnungszeiten (OSM): täglich 09:30–20:00",
+    "fr": "Toilettes publiques payantes · Horaires (OSM): tous les jours 09:30–20:00",
+    "es": "Aseo público de pago · Horario (OSM): todos los días 09:30–20:00",
+    "ru": "Платный общественный туалет · Часы работы (OSM): ежедневно 09:30–20:00",
+    "ja": "有料公衆トイレ · 営業時間(OSM): 毎日 09:30–20:00",
+    "zh": "收费公共厕所 · 营业时间(OSM): 每天 09:30–20:00",
+    "ko": "유료 공중화장실 · 운영 시간(OSM): 매일 09:30–20:00"
    },
    "source": "https://www.openstreetmap.org/node/2830828621"
   },
   {
    "cat": "wc",
-   "name": "WC pubblico",
+   "name": {
+    "it": "WC pubblico",
+    "en": "Public toilet",
+    "de": "Öffentliche Toilette",
+    "fr": "Toilettes publiques",
+    "es": "Aseo público",
+    "ru": "Общественный туалет",
+    "ja": "公衆トイレ",
+    "zh": "公共厕所",
+    "ko": "공중화장실"
+   },
    "ll": [
     45.43281,
     12.3375
@@ -685,7 +1227,14 @@
    "m": 764,
    "note": {
     "it": "Servizio a pagamento · orari OSM: Mo-Su 09:30-17:30; PH closed",
-    "en": "Paid public toilet · OSM hours: Mo-Su 09:30-17:30; PH closed"
+    "en": "Paid public toilet · OSM hours: Mo-Su 09:30-17:30; PH closed",
+    "de": "Gebührenpflichtige öffentliche Toilette · Öffnungszeiten (OSM): täglich 09:30–17:30; Feiertage geschlossen",
+    "fr": "Toilettes publiques payantes · Horaires (OSM): tous les jours 09:30–17:30; jours fériés fermé",
+    "es": "Aseo público de pago · Horario (OSM): todos los días 09:30–17:30; festivos cerrado",
+    "ru": "Платный общественный туалет · Часы работы (OSM): ежедневно 09:30–17:30; праздники закрыто",
+    "ja": "有料公衆トイレ · 営業時間(OSM): 毎日 09:30–17:30; 祝日 休み",
+    "zh": "收费公共厕所 · 营业时间(OSM): 每天 09:30–17:30; 节假日 休息",
+    "ko": "유료 공중화장실 · 운영 시간(OSM): 매일 09:30–17:30; 공휴일 휴무"
    },
    "source": "https://www.openstreetmap.org/node/10611341982"
   }

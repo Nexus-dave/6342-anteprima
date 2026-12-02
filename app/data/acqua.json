@@ -1,0 +1,182 @@
+{
+ "aggiornato": "2026-12-02",
+ "taxi": {
+  "consorzio": {
+   "tel_24h": "+390415222303",
+   "tel_24h_label": "041 522 2303",
+   "tel_ufficio": "+390412406711",
+   "tel_ufficio_label": "041 240 6711",
+   "ufficio_orario": {
+    "it": "Lun–ven 9–18, sab 9–16 (corsa già prenotata).",
+    "en": "Mon–Fri 9–18, Sat 9–16 (already booked).",
+    "de": "Mo–Fr 9–18, Sa 9–16 (bereits gebucht).",
+    "fr": "Lun–ven 9–18, sam 9–16 (course déjà réservée).",
+    "es": "Lun–vie 9–18, sáb 9–16 (viaje ya reservado).",
+    "ru": "Пн–пт 9–18, сб 9–16 (поездка уже забронирована).",
+    "ja": "月〜金 9〜18時、土 9〜16時(予約済みの運航)。",
+    "zh": "周一至周五 9–18 点,周六 9–16 点(已预订的行程)。",
+    "ko": "월–금 9–18시, 토 9–16시 (예약이 완료된 운행)."
+   },
+   "notturno_euro": 15,
+   "notturno_da": "22:00",
+   "notturno_a": "07:00",
+   "max_persone": 10,
+   "persone_incluse": 4,
+   "extra_persona": 10,
+   "max_bagagli": 12,
+   "bagagli_inclusi": 4,
+   "extra_bagaglio": 5,
+   "prenota": "https://www.motoscafivenezia.com/it/biglietto/scegli-destinazione.php",
+   "info": "https://www.motoscafivenezia.com/it/informazioni.php",
+   "contatti": "https://www.motoscafivenezia.com/it/contatti.php"
+  },
+  "vicino": {
+   "nome": {
+    "it": "Posteggio taxi acqueo (mappa OSM)",
+    "en": "Water-taxi stand (OSM map)",
+    "de": "Wassertaxi-Haltestelle (OSM-Karte)",
+    "fr": "Station de taxis aquatiques (carte OSM)",
+    "es": "Parada de taxis acuáticos (mapa OSM)",
+    "ru": "Стоянка водных такси (карта OSM)",
+    "ja": "水上タクシー乗り場(OSM地図)",
+    "zh": "水上出租车站(OSM 地图)",
+    "ko": "수상택시 승강장(OSM 지도)"
+   },
+   "m": 521,
+   "fonte": "https://www.openstreetmap.org/node/11288618854"
+  },
+  "fonti": [
+   "https://www.motoscafivenezia.com/it/informazioni.php",
+   "https://www.motoscafivenezia.com/it/contatti.php"
+  ]
+ },
+ "gondole": {
+  "fonte": "https://www.comune.venezia.it/it/content/servizio-gondola",
+  "pagina_titolo": "Tariffe, orari e stazi",
+  "aggiornamento_pagina": "2025-05-30",
+  "delibera": "Delibera di Giunta n. 89 del 20/04/2023",
+  "giorno": {
+   "da": "09:00",
+   "a": "19:00",
+   "euro": 90,
+   "minuti": 30
+  },
+  "notte": {
+   "da": "19:00",
+   "a": "04:00",
+   "euro": 110,
+   "minuti": 35
+  },
+  "max_passeggeri": 5,
+  "vicini": [
+   {
+    "id": "sofia",
+    "nome": "Santa Sofia",
+    "m": 647,
+    "tel": "0414765349",
+    "tel_label": "041 476 5349",
+    "nota": {
+     "it": "Anche traghetto (attraversamento del Canal Grande).",
+     "en": "Also a traghetto (Grand Canal crossing).",
+     "de": "Auch ein Traghetto (Überfahrt über den Canal Grande).",
+     "fr": "Également un traghetto (traversée du Grand Canal).",
+     "es": "También es un traghetto (cruce del Gran Canal).",
+     "ru": "Здесь же traghetto (переправа через Гранд-канал).",
+     "ja": "トラゲット(大運河の渡し舟)の乗り場も兼ねています。",
+     "zh": "同时也是 traghetto 渡口(横渡大运河)。",
+     "ko": "트라게토(대운하 건너는 곤돌라 나룻배) 승강장이기도 합니다."
+    }
+   },
+   {
+    "id": "beneto",
+    "nome": "San Beneto · Bacino Orseolo",
+    "m": 658,
+    "tel": "3475425236",
+    "tel_label": "347 542 5236",
+    "nota": {
+     "it": "Stazio per giri in gondola.",
+     "en": "Station for gondola rides.",
+     "de": "Station für Gondelfahrten.",
+     "fr": "Station pour les promenades en gondole.",
+     "es": "Estación para paseos en góndola.",
+     "ru": "Станция для прогулок на гондоле.",
+     "ja": "ゴンドラ乗り場です。",
+     "zh": "乘坐贡多拉游船的码头。",
+     "ko": "곤돌라 탑승장입니다."
+    }
+   },
+   {
+    "id": "dogana",
+    "nome": "Dogana",
+    "m": 900,
+    "tel": "0415206120",
+    "tel_label": "041 520 6120",
+    "nota": {
+     "it": "Anche traghetto.",
+     "en": "Also a traghetto.",
+     "de": "Auch ein Traghetto.",
+     "fr": "Également un traghetto.",
+     "es": "También es un traghetto.",
+     "ru": "Здесь же traghetto.",
+     "ja": "トラゲットの乗り場も兼ねています。",
+     "zh": "同时也是 traghetto 渡口。",
+     "ko": "트라게토 승강장이기도 합니다."
+    }
+   }
+  ],
+  "stazi": [
+   {
+    "nome": "Danieli",
+    "tel": "0415222254",
+    "tel_label": "041 522 2254"
+   },
+   {
+    "nome": "Molo",
+    "tel": "0415200685",
+    "tel_label": "041 520 0685"
+   },
+   {
+    "nome": "Dogana",
+    "tel": "0415206120",
+    "tel_label": "041 520 6120"
+   },
+   {
+    "nome": "Trinità",
+    "tel": "0415231837",
+    "tel_label": "041 523 1837"
+   },
+   {
+    "nome": "Santa Maria del Giglio",
+    "tel": "0415222073",
+    "tel_label": "041 522 2073"
+   },
+   {
+    "nome": "San Tomà",
+    "tel": "0415205275",
+    "tel2": "3408677568",
+    "tel_label": "041 520 5275",
+    "tel2_label": "340 867 7568"
+   },
+   {
+    "nome": "San Beneto",
+    "tel": "3475425236",
+    "tel_label": "347 542 5236"
+   },
+   {
+    "nome": "Carbon",
+    "tel": "0415299028",
+    "tel_label": "041 529 9028"
+   },
+   {
+    "nome": "Santa Sofia",
+    "tel": "0414765349",
+    "tel_label": "041 476 5349"
+   },
+   {
+    "nome": "San Marcuola",
+    "tel": "3382599604",
+    "tel_label": "338 259 9604"
+   }
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "ca-dario": {
+  "file": "assets/img/palazzi/ca-dario-1000.webp",
+  "title": "File:Venice, Canal Grande, Dorsoduro, Plzo Dario.jpg",
+  "author": "Armin Kleiner",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Venice,_Canal_Grande,_Dorsoduro,_Plzo_Dario.jpg"
+ },
+ "guggenheim": {
+  "file": "assets/img/palazzi/guggenheim-1000.webp",
+  "title": "File:Palazzo Venier dei Leoni a Dorsoduro Venezia.jpg",
+  "author": "Wolfgang Moroder",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Palazzo_Venier_dei_Leoni_a_Dorsoduro_Venezia.jpg"
+ },
+ "rezzonico": {
+  "file": "assets/img/palazzi/rezzonico-1000.webp",
+  "title": "File:Ca' Rezzonico (Venice).jpg",
+  "author": "Didier Descouens",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ca%27_Rezzonico_(Venice).jpg"
+ },
+ "pesaro": {
+  "file": "assets/img/palazzi/pesaro-1000.webp",
+  "title": "File:Ca'Pesaro di Baldassarre Longhena facciata sul Canal Grande.jpg",
+  "author": "Wolfgang Moroder",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ca%27Pesaro_di_Baldassarre_Longhena_facciata_sul_Canal_Grande.jpg"
+ },
+ "mocenigo-stae": {
+  "file": "assets/img/palazzi/mocenigo-stae-1000.webp",
+  "title": "File:Veduta sul canale del Palazzo Mocenigo a Venezia.jpg",
+  "author": "Wolfgang Moroder",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Veduta_sul_canale_del_Palazzo_Mocenigo_a_Venezia.jpg"
+ },
+ "mocenigo-samuele": {
+  "file": "assets/img/palazzi/mocenigo-samuele-1000.webp",
+  "title": "File:Palazzo Mocenigo Casa Nuova Canal Grande Venezia.jpg",
+  "author": "Wolfgang Moroder",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Palazzo_Mocenigo_Casa_Nuova_Canal_Grande_Venezia.jpg"
+ },
+ "ca-doro": {
+  "file": "assets/img/palazzi/ca-doro-1000.webp",
+  "title": "File:Ca d Oro Venezia facciata Canal Grande.jpg",
+  "author": "Wolfgang Moroder",
+  "lic": "CC BY 3.0",
+  "licurl": "https://creativecommons.org/licenses/by/3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ca_d_Oro_Venezia_facciata_Canal_Grande.jpg"
+ },
+ "foscari": {
+  "file": "assets/img/palazzi/foscari-1000.webp",
+  "title": "File:Palazzo Ca Foscari facciata Canal Grande.jpg",
+  "author": "Wolfgang Moroder",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Palazzo_Ca_Foscari_facciata_Canal_Grande.jpg"
+ },
+ "grassi": {
+  "file": "assets/img/palazzi/grassi-1000.webp",
+  "title": "File:Venice, Canal Grande, Plzo. Grassi (SM).jpg",
+  "author": "Armin Kleiner",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Venice,_Canal_Grande,_Plzo._Grassi_(SM).jpg"
+ },
+ "turchi": {
+  "file": "assets/img/palazzi/turchi-1000.webp",
+  "title": "File:Venice, Canal Grande, Fondaco dei Turchi 1.jpg",
+  "author": "Armin Kleiner",
+  "lic": "CC BY-SA 4.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Venice,_Canal_Grande,_Fondaco_dei_Turchi_1.jpg"
+ },
+ "vendramin": {
+  "file": "assets/img/palazzi/vendramin-1000.webp",
+  "title": "File:Palazzo Vendramin Calergi Canal Grande Venezia.jpg",
+  "author": "Wolfgang Moroder",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Palazzo_Vendramin_Calergi_Canal_Grande_Venezia.jpg"
+ },
+ "desdemona": {
+  "file": "assets/img/palazzi/desdemona-1000.webp",
+  "title": "File:Palazzo Contarini Fasan Canal Grande Venezia.jpg",
+  "author": "Wolfgang Moroder",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Palazzo_Contarini_Fasan_Canal_Grande_Venezia.jpg"
+ },
+ "labia": {
+  "file": "assets/img/palazzi/labia-1000.webp",
+  "title": "File:Palazzo Labia San Geremia.jpg",
+  "author": "Wolfgang Moroder",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Palazzo_Labia_San_Geremia.jpg"
+ }
+}

@@ -1,0 +1,863 @@
+{
+ "aggiornato": "2026-12-02",
+ "palazzi": [
+  {
+   "id": "ca-dario",
+   "nome": "Ca' Dario",
+   "dove": {
+    "it": "Dorsoduro, Canal Grande, verso la Salute.",
+    "en": "Dorsoduro, Grand Canal, towards the Salute.",
+    "de": "Dorsoduro, am Canal Grande, in Richtung Salute.",
+    "fr": "Dorsoduro, sur le Grand Canal, vers la Salute.",
+    "es": "Dorsoduro, en el Gran Canal, hacia la Salute.",
+    "ru": "Дорсодуро, Гранд-канал, в сторону Салюте.",
+    "ja": "ドルソドゥーロ地区、大運河沿い、サルーテ教会の方向です。",
+    "zh": "多尔索杜罗区,大运河畔,朝安康圣母教堂(Salute)方向。",
+    "ko": "도르소두로 지구, 대운하변, 살루테 성당 방향입니다."
+   },
+   "storia": {
+    "it": "Facciata rinascimentale preziosa come un cofanetto, voluta nel Quattrocento da Giovanni Dario, segretario della Repubblica. È una casa privata: si ammira dalla riva o dal vaporetto, senza entrare.",
+    "en": "A Renaissance façade as precious as a jewel-box, commissioned in the fifteenth century by Giovanni Dario, secretary to the Republic. It is a private house: you admire it from the bank or the vaporetto, without going in.",
+    "de": "Eine Renaissance-Fassade, kostbar wie ein Schmuckkästchen, im 15. Jahrhundert von Giovanni Dario, dem Sekretär der Republik, in Auftrag gegeben. Es ist ein Privathaus: Man bewundert es vom Ufer oder vom Vaporetto aus, ohne hineinzugehen.",
+    "fr": "Une façade Renaissance précieuse comme un écrin, commandée au XVe siècle par Giovanni Dario, secrétaire de la République. C'est une maison privée : on l'admire depuis la rive ou le vaporetto, sans y entrer.",
+    "es": "Una fachada renacentista tan preciosa como un joyero, encargada en el siglo XV por Giovanni Dario, secretario de la República. Es una casa privada: se admira desde la orilla o desde el vaporetto, sin entrar.",
+    "ru": "Ренессансный фасад, драгоценный, как шкатулка, заказанный в XV веке Джованни Дарио, секретарём Республики. Это частный дом: им любуются с набережной или с вапоретто, не заходя внутрь.",
+    "ja": "宝石箱のように美しいルネサンス様式のファサード。15世紀に共和国の書記官ジョヴァンニ・ダリオが建てさせました。個人の邸宅のため、内部には入れず、岸辺やヴァポレットから眺めて楽しみます。",
+    "zh": "文艺复兴式立面精美如首饰盒,15 世纪由共和国秘书乔瓦尼·达里奥(Giovanni Dario)下令建造。这是一座私人住宅:只能从岸边或水上巴士上欣赏,不能入内。",
+    "ko": "보석함처럼 섬세한 르네상스 양식의 파사드로, 15세기에 공화국 서기관 조반니 다리오가 지었습니다. 개인 저택이라 안에는 들어갈 수 없고, 강변이나 바포레토에서 감상합니다."
+   },
+   "curiosita": [
+    {
+     "tipo": "leggenda",
+     "testo": {
+      "it": "Si narra che la casa porti sfortuna a chi la possiede. È una leggenda cara alle cronache moderne, non un fatto storico accertato: la racconterete a tavola con un sorriso, non come una sentenza.",
+      "en": "The story goes that the house brings misfortune to those who own it. It is a legend dear to modern gossip, not an established historical fact — a tale for the table, not a verdict.",
+      "de": "Man erzählt, das Haus bringe seinen Besitzern Unglück. Es ist eine Legende, die der modernen Klatschpresse lieb ist, keine gesicherte historische Tatsache – eine Geschichte für den Tisch, kein Urteil.",
+      "fr": "Selon la légende, la maison porterait malheur à ceux qui la possèdent. C'est une légende chère aux potins modernes, non un fait historique établi : une histoire pour la table, pas un verdict.",
+      "es": "Se cuenta que la casa trae mala suerte a quienes la poseen. Es una leyenda querida por el cotilleo moderno, no un hecho histórico establecido: un relato para la sobremesa, no un veredicto.",
+      "ru": "Говорят, что дом приносит несчастье тем, кто им владеет. Это легенда, любимая современными сплетнями, а не установленный исторический факт — байка для застолья, а не приговор.",
+      "ja": "「この家の持ち主には不幸が訪れる」と言い伝えられています。現代のうわさ話が好む伝説であり、歴史的に確かな事実ではありません。食卓の話のタネであって、断定ではないのです。",
+      "zh": "相传这座宅子会给主人带来厄运。这只是现代八卦津津乐道的传说,并非确凿的史实——饭桌上的谈资,而非定论。",
+      "ko": "이 집의 주인에게는 불운이 따른다고 전해집니다. 현대의 소문이 즐기는 전설일 뿐 확립된 역사적 사실은 아닙니다. 식탁 위의 이야깃거리이지 판결이 아닙니다."
+     }
+    }
+   ],
+   "fonti": [
+    {
+     "nome": {
+      "it": "tradizione popolare (leggenda)",
+      "en": "popular tradition (legend)",
+      "de": "Volksüberlieferung (Legende)",
+      "fr": "tradition populaire (légende)",
+      "es": "tradición popular (leyenda)",
+      "ru": "народное предание (легенда)",
+      "ja": "民間の言い伝え(伝説)",
+      "zh": "民间传说(传闻)",
+      "ko": "민간 전승(전설)"
+     },
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "guggenheim",
+   "nome": "Palazzo Venier dei Leoni — Collezione Peggy Guggenheim",
+   "dove": {
+    "it": "Dorsoduro, Canal Grande.",
+    "en": "Dorsoduro, Grand Canal.",
+    "de": "Dorsoduro, am Canal Grande.",
+    "fr": "Dorsoduro, sur le Grand Canal.",
+    "es": "Dorsoduro, en el Gran Canal.",
+    "ru": "Дорсодуро, Гранд-канал.",
+    "ja": "ドルソドゥーロ地区、大運河沿い。",
+    "zh": "多尔索杜罗区,大运河畔。",
+    "ko": "도르소두로 지구, 대운하변."
+   },
+   "storia": {
+    "it": "I Venier sognarono un palazzo enorme e ne lasciarono un piano solo, incompleto e perciò modernissimo. Nel 1949 Peggy Guggenheim ne fece la propria casa veneziana e vi visse fino al 1979, circondata dalla collezione che oggi si visita.",
+    "en": "The Venier family dreamed of a vast palace and left it a single storey — unfinished, and therefore strikingly modern. In 1949 Peggy Guggenheim made it her Venetian home and lived there until 1979, surrounded by the collection you can visit today.",
+    "de": "Die Familie Venier träumte von einem gewaltigen Palast und ließ ihn bei einem einzigen Stockwerk – unvollendet und deshalb erstaunlich modern. 1949 machte Peggy Guggenheim ihn zu ihrem venezianischen Zuhause und lebte dort bis 1979, umgeben von der Sammlung, die man heute besichtigen kann.",
+    "fr": "La famille Venier rêvait d'un vaste palais et le laissa à un seul étage – inachevé, donc étonnamment moderne. En 1949, Peggy Guggenheim en fit sa demeure vénitienne et y vécut jusqu'en 1979, entourée de la collection que l'on visite aujourd'hui.",
+    "es": "La familia Venier soñó con un vasto palacio y lo dejó en una sola planta: inacabado y, por ello, sorprendentemente moderno. En 1949 Peggy Guggenheim lo convirtió en su hogar veneciano y vivió allí hasta 1979, rodeada de la colección que hoy se puede visitar.",
+    "ru": "Семья Венье мечтала о огромном дворце, но построила лишь один этаж — недостроенный, а потому удивительно современный. В 1949 году Пегги Гуггенхайм сделала его своим венецианским домом и жила здесь до 1979 года в окружении коллекции, которую можно посетить сегодня.",
+    "ja": "ヴェニエル家は壮大な宮殿を夢見ながら、1階だけで建築を終えました。未完成のため、かえって驚くほどモダンです。1949年にペギー・グッゲンハイムがここを自邸とし、1979年まで暮らしました。今、訪れることができるコレクションに囲まれて。",
+    "zh": "韦尼耶家族曾梦想建造一座宏伟的宫殿,却只建到一层就停了工——因未完工,反而显得格外现代。1949 年佩姬·古根海姆将它作为自己在威尼斯的家,一直住到 1979 年,身边环绕着今天可供参观的藏品。",
+    "ko": "베니에르 가문은 거대한 궁전을 꿈꿨지만 한 층만 짓고 멈췄습니다. 미완성이어서 오히려 놀랍도록 현대적입니다. 1949년 페기 구겐하임이 이곳을 베네치아의 집으로 삼아 1979년까지 살았고, 오늘 관람할 수 있는 컬렉션에 둘러싸여 지냈습니다."
+   },
+   "curiosita": [
+    {
+     "tipo": "fatto",
+     "testo": {
+      "it": "Collezionista dal carattere libero, fu sposata con lo scrittore Laurence Vail e, più tardi, con il pittore Max Ernst. La sua casa sul Canal Grande fu salotto di artisti: degli amori che accompagnarono quella vita mondana lei stessa non fece mistero, con l'eleganza di chi collezionava l'avanguardia e le persone che la rendevano possibile.",
+      "en": "A collector of independent spirit, she was married to the writer Laurence Vail and later to the painter Max Ernst. Her Grand Canal house was a salon for artists: of the attachments that accompanied that worldly life she made no secret, with the poise of someone who collected the avant-garde — and the people who made it possible.",
+      "de": "Als Sammlerin von unabhängigem Geist war sie mit dem Schriftsteller Laurence Vail und später mit dem Maler Max Ernst verheiratet. Ihr Haus am Canal Grande war ein Salon der Künstler: Aus den Bindungen, die dieses weltläufige Leben begleiteten, machte sie kein Geheimnis – mit der Haltung einer Frau, die die Avantgarde sammelte und die Menschen, die sie möglich machten.",
+      "fr": "Collectionneuse à l'esprit indépendant, elle fut mariée à l'écrivain Laurence Vail puis au peintre Max Ernst. Sa maison du Grand Canal était un salon d'artistes : des liaisons qui accompagnaient cette vie mondaine, elle ne fit jamais mystère, avec l'aplomb de celle qui collectionnait l'avant-garde – et ceux qui la rendaient possible.",
+      "es": "Coleccionista de espíritu independiente, estuvo casada con el escritor Laurence Vail y más tarde con el pintor Max Ernst. Su casa del Gran Canal era un salón de artistas: de los afectos que acompañaron aquella vida mundana no hizo ningún secreto, con la elegancia de quien coleccionaba la vanguardia y a las personas que la hacían posible.",
+      "ru": "Коллекционер независимого нрава, она была замужем за писателем Лоренсом Вейлом, а позднее за художником Максом Эрнстом. Её дом на Гранд-канале был салоном художников: о привязанностях, сопровождавших эту светскую жизнь, она не делала тайны — с невозмутимостью человека, собиравшего авангард и тех, кто делал его возможным.",
+      "ja": "独立心の強いコレクターで、作家ローレンス・ヴェイルと、のちに画家マックス・エルンストと結婚しました。大運河沿いの邸宅は芸術家たちのサロンでした。華やかな暮らしに伴う恋愛を隠すことはなく、前衛芸術と、それを支える人々を集める人らしい堂々とした振る舞いでした。",
+      "zh": "她是一位独立不羁的收藏家,先后嫁给作家劳伦斯·韦尔(Laurence Vail)和画家马克斯·恩斯特。她在大运河畔的家是艺术家的沙龙:对于伴随这种社交生活的感情往事,她从不讳言——那是一位既收藏前卫艺术、也收藏成就它的人们的女子的从容。",
+      "ko": "독립적인 기질의 컬렉터였던 그녀는 작가 로런스 베일, 이어 화가 막스 에른스트와 결혼했습니다. 대운하변의 저택은 예술가들의 살롱이었습니다. 화려한 사교 생활에 따르던 연애사도 숨기지 않았는데, 전위 예술과 그것을 가능하게 한 사람들을 수집하던 이다운 당당함이었습니다."
+     }
+    }
+   ],
+   "fonti": [
+    {
+     "nome": {
+      "it": "guggenheim-venice.it (visita)",
+      "en": "guggenheim-venice.it (visit)",
+      "de": "guggenheim-venice.it (Besuch)",
+      "fr": "guggenheim-venice.it (visite)",
+      "es": "guggenheim-venice.it (visita)",
+      "ru": "guggenheim-venice.it (посещение)",
+      "ja": "guggenheim-venice.it(見学)",
+      "zh": "guggenheim-venice.it(参观)",
+      "ko": "guggenheim-venice.it (관람)"
+     },
+     "url": "https://www.guggenheim-venice.it/it/visita/"
+    }
+   ]
+  },
+  {
+   "id": "rezzonico",
+   "nome": "Ca' Rezzonico",
+   "dove": {
+    "it": "Dorsoduro, Canal Grande.",
+    "en": "Dorsoduro, Grand Canal.",
+    "de": "Dorsoduro, am Canal Grande.",
+    "fr": "Dorsoduro, sur le Grand Canal.",
+    "es": "Dorsoduro, en el Gran Canal.",
+    "ru": "Дорсодуро, Гранд-канал.",
+    "ja": "ドルソドゥーロ地区、大運河沿い。",
+    "zh": "多尔索杜罗区,大运河畔。",
+    "ko": "도르소두로 지구, 대운하변."
+   },
+   "storia": {
+    "it": "Iniziata da Baldassare Longhena per i Bon e compiuta per i Rezzonico, è oggi il Museo del Settecento veneziano: saloni, affreschi e mobilio di un secolo che a Venezia fu teatro, profumo e conversazione.",
+    "en": "Begun by Baldassare Longhena for the Bon family and finished for the Rezzonico, it is now the Museum of eighteenth-century Venice: halls, frescoes and furnishings from a century that, here, meant theatre, perfume and conversation.",
+    "de": "Von Baldassare Longhena für die Familie Bon begonnen und für die Rezzonico vollendet, ist es heute das Museum des Venedig des 18. Jahrhunderts: Säle, Fresken und Möbel eines Jahrhunderts, das hier Theater, Parfüm und Konversation bedeutete.",
+    "fr": "Commencé par Baldassare Longhena pour la famille Bon et achevé pour les Rezzonico, il abrite aujourd'hui le Musée du XVIIIe siècle vénitien : salles, fresques et mobilier d'un siècle qui, ici, rimait avec théâtre, parfum et conversation.",
+    "es": "Iniciado por Baldassare Longhena para la familia Bon y terminado para los Rezzonico, es hoy el Museo del Setecientos veneciano: salas, frescos y muebles de un siglo que aquí significaba teatro, perfume y conversación.",
+    "ru": "Начатый Бальдассаре Лонгеной для семьи Бон и достроенный для Реццонико, он сегодня — Музей Венеции XVIII века: залы, фрески и обстановка столетия, которое здесь означало театр, духи и беседу.",
+    "ja": "バルダッサーレ・ロンゲーナがボン家のために着工し、レッツォーニコ家のために完成させた宮殿で、現在は18世紀ヴェネツィア博物館です。劇場と香水と会話の世紀を物語る広間、フレスコ画、調度品が並びます。",
+    "zh": "由巴尔达萨雷·隆盖纳为邦(Bon)家族动工、为雷佐尼科(Rezzonico)家族竣工,如今是 18 世纪威尼斯博物馆:厅堂、壁画与家具,诉说着一个在此意味着戏剧、香水与交谈的世纪。",
+    "ko": "발다사레 롱게나가 본 가문을 위해 착공하고 레초니코 가문을 위해 완성했으며, 현재는 18세기 베네치아 박물관입니다. 연극과 향수, 대화의 세기를 보여주는 방, 프레스코, 가구가 이어집니다."
+   },
+   "curiosita": [
+    {
+     "tipo": "fatto",
+     "testo": {
+      "it": "Carlo Rezzonico divenne papa Clemente XIII. Nel 1889, in queste stanze, morì il poeta Robert Browning: un ospite inglese in un palazzo che sembra fatto per essere raccontato.",
+      "en": "Carlo Rezzonico became Pope Clement XIII. In 1889 the poet Robert Browning died in these rooms: an English guest in a palace that seems made to be talked about.",
+      "de": "Carlo Rezzonico wurde Papst Clemens XIII. 1889 starb der Dichter Robert Browning in diesen Räumen: ein englischer Gast in einem Palast, der gemacht scheint, um darüber zu sprechen.",
+      "fr": "Carlo Rezzonico devint le pape Clément XIII. En 1889, le poète Robert Browning mourut dans ces salles : un hôte anglais dans un palais qui semble fait pour qu'on en parle.",
+      "es": "Carlo Rezzonico llegó a ser el papa Clemente XIII. En 1889 el poeta Robert Browning murió en estas salas: un huésped inglés en un palacio que parece hecho para dar que hablar.",
+      "ru": "Карло Реццонико стал папой Климентом XIII. В 1889 году в этих покоях умер поэт Роберт Браунинг: английский гость во дворце, который словно создан для разговоров.",
+      "ja": "カルロ・レッツォーニコは教皇クレメンス13世となりました。1889年には詩人ロバート・ブラウニングがこの部屋で亡くなっています。語られるために生まれたような宮殿に、イギリス人の客人が。",
+      "zh": "卡洛·雷佐尼科后来成为教皇克雷芒十三世。1889 年,诗人罗伯特·勃朗宁在这些房间里去世:一位英国客人,身处一座仿佛天生就为人们谈论的宫殿。",
+      "ko": "카를로 레초니코는 교황 클레멘스 13세가 되었습니다. 1889년 시인 로버트 브라우닝이 이 방에서 숨을 거두었습니다. 이야깃거리가 되기 위해 지어진 듯한 궁전에 머문 영국인 손님이었습니다."
+     }
+    }
+   ],
+   "fonti": [
+    {
+     "nome": "visitmuve.it / Ca' Rezzonico",
+     "url": "https://carezzonico.visitmuve.it/"
+    },
+    {
+     "nome": {
+      "it": "visitmuve.it/visita (orari)",
+      "en": "visitmuve.it/visita (hours)",
+      "de": "visitmuve.it/visita (Öffnungszeiten)",
+      "fr": "visitmuve.it/visita (horaires)",
+      "es": "visitmuve.it/visita (horarios)",
+      "ru": "visitmuve.it/visita (часы работы)",
+      "ja": "visitmuve.it/visita(開館時間)",
+      "zh": "visitmuve.it/visita(开放时间)",
+      "ko": "visitmuve.it/visita (운영 시간)"
+     },
+     "url": "https://www.visitmuve.it/visita/"
+    }
+   ]
+  },
+  {
+   "id": "pesaro",
+   "nome": "Ca' Pesaro",
+   "dove": {
+    "it": "Santa Croce, Canal Grande.",
+    "en": "Santa Croce, Grand Canal.",
+    "de": "Santa Croce, am Canal Grande.",
+    "fr": "Santa Croce, sur le Grand Canal.",
+    "es": "Santa Croce, en el Gran Canal.",
+    "ru": "Санта-Кроче, Гранд-канал.",
+    "ja": "サンタ・クローチェ地区、大運河沿い。",
+    "zh": "圣十字区(Santa Croce),大运河畔。",
+    "ko": "산타 크로체 지구, 대운하변."
+   },
+   "storia": {
+    "it": "Altro capolavoro di Longhena, oggi Galleria Internazionale d'Arte Moderna: Klimt, Rodin, Kandinsky e i compagni di un secolo che entrò in palazzo senza chiedere permesso allo stile barocco.",
+    "en": "Another Longhena masterpiece, now the International Gallery of Modern Art: Klimt, Rodin, Kandinsky and the company of a century that walked into a baroque palace without asking leave.",
+    "de": "Ein weiteres Meisterwerk Longhenas, heute die Internationale Galerie für Moderne Kunst: Klimt, Rodin, Kandinsky und die Gesellschaft eines Jahrhunderts, das ohne Erlaubnis in einen Barockpalast eintrat.",
+    "fr": "Autre chef-d'œuvre de Longhena, aujourd'hui Galerie internationale d'art moderne : Klimt, Rodin, Kandinsky et la compagnie d'un siècle entré sans permission dans un palais baroque.",
+    "es": "Otra obra maestra de Longhena, hoy Galería Internacional de Arte Moderno: Klimt, Rodin, Kandinsky y la compañía de un siglo que entró en un palacio barroco sin pedir permiso.",
+    "ru": "Ещё один шедевр Лонгены, сегодня — Международная галерея современного искусства: Климт, Роден, Кандинский и компания века, без спроса вошедшего в барочный дворец.",
+    "ja": "ロンゲーナのもうひとつの傑作で、現在は国際近代美術館です。クリムト、ロダン、カンディンスキー。許しも請わずバロックの宮殿に足を踏み入れた、ある世紀の仲間たちです。",
+    "zh": "隆盖纳的又一杰作,如今是国际现代艺术馆:克里姆特、罗丹、康定斯基……一个世纪的同伴,未经许可便走进了这座巴洛克宫殿。",
+    "ko": "롱게나의 또 다른 걸작으로, 현재는 국제 현대미술관입니다. 클림트, 로댕, 칸딘스키 등 한 세기의 동료들이 허락도 구하지 않고 바로크 궁전에 들어선 듯합니다."
+   },
+   "curiosita": [
+    {
+     "tipo": "fatto",
+     "testo": {
+      "it": "I Pesaro volevano ostentare potenza sulla curva del Canal Grande. Il destino, con garbo, ci ha messo una pinacoteca: la magnificenza è rimasta, è solo cambiato il genere dei tesori.",
+      "en": "The Pesaro family meant to display their power on this bend of the Grand Canal. Fate, rather politely, installed an art gallery: the magnificence remains; only the treasures have changed.",
+      "de": "Die Familie Pesaro wollte an dieser Biegung des Canal Grande ihre Macht zur Schau stellen. Das Schicksal setzte, recht höflich, eine Kunstgalerie hinein: Die Pracht ist geblieben, nur die Schätze sind andere.",
+      "fr": "La famille Pesaro voulait afficher sa puissance dans cette courbe du Grand Canal. Le destin, fort poliment, y a installé une galerie d'art : la magnificence demeure ; seuls les trésors ont changé.",
+      "es": "La familia Pesaro quiso exhibir su poder en esta curva del Gran Canal. El destino, con bastante cortesía, instaló una galería de arte: la magnificencia permanece; solo han cambiado los tesoros.",
+      "ru": "Семья Пезаро хотела продемонстрировать свою мощь на этом изгибе Гранд-канала. Судьба, довольно учтиво, поселила здесь картинную галерею: великолепие осталось, изменились лишь сокровища.",
+      "ja": "ペーザロ家は大運河のこのカーブで権勢を見せつけようとしました。運命はごく丁重に、そこへ美術館を据えました。壮麗さは残り、変わったのは宝物だけです。",
+      "zh": "佩萨罗家族本想在大运河的这处拐弯显耀权势。命运却颇为礼貌地在这里安置了一座美术馆:华丽依旧,换的只是珍宝。",
+      "ko": "페사로 가문은 대운하의 이 굽이에서 권세를 과시하려 했습니다. 운명은 꽤 정중하게 미술관을 들여놓았습니다. 웅장함은 그대로이고, 바뀐 것은 보물뿐입니다."
+     }
+    }
+   ],
+   "fonti": [
+    {
+     "nome": "visitmuve.it / Ca' Pesaro",
+     "url": "https://capesaro.visitmuve.it/"
+    }
+   ]
+  },
+  {
+   "id": "mocenigo-stae",
+   "nome": "Palazzo Mocenigo a San Stae",
+   "dove": {
+    "it": "Santa Croce, Canal Grande, a San Stae.",
+    "en": "Santa Croce, Grand Canal, at San Stae.",
+    "de": "Santa Croce, am Canal Grande, bei San Stae.",
+    "fr": "Santa Croce, sur le Grand Canal, à San Stae.",
+    "es": "Santa Croce, en el Gran Canal, junto a San Stae.",
+    "ru": "Санта-Кроче, Гранд-канал, у Сан-Стае.",
+    "ja": "サンタ・クローチェ地区、大運河沿い、サン・スタエ付近。",
+    "zh": "圣十字区,大运河畔,圣斯塔埃(San Stae)旁。",
+    "ko": "산타 크로체 지구, 대운하변, 산 스타에 부근."
+   },
+   "storia": {
+    "it": "Dimora della famiglia Mocenigo, oggi museo MUVE del tessuto, del costume e del profumo: corsetti, essenze e abiti che raccontano come Venezia si mostrava al mondo.",
+    "en": "A residence of the Mocenigo family, now the MUVE museum of textiles, costume and perfume: bodices, essences and gowns that show how Venice presented itself to the world.",
+    "de": "Ein Wohnsitz der Familie Mocenigo, heute das MUVE-Museum für Textilien, Kostüm und Parfüm: Mieder, Essenzen und Kleider, die zeigen, wie Venedig sich der Welt präsentierte.",
+    "fr": "Une demeure de la famille Mocenigo, aujourd'hui musée MUVE du textile, du costume et du parfum : corsages, essences et robes qui montrent comment Venise se présentait au monde.",
+    "es": "Una residencia de la familia Mocenigo, hoy museo MUVE del tejido, el traje y el perfume: corpiños, esencias y vestidos que muestran cómo Venecia se presentaba al mundo.",
+    "ru": "Резиденция семьи Мочениго, ныне музей тканей, костюма и парфюмерии MUVE: корсажи, эссенции и платья, показывающие, как Венеция представляла себя миру.",
+    "ja": "モチェニーゴ家の邸宅で、現在はMUVEの織物・衣装・香水博物館です。ヴェネツィアが世界にどう自らを見せたかを物語るボディス、香り、ドレスが並びます。",
+    "zh": "莫琴尼戈家族的府邸,如今是 MUVE 纺织、服饰与香水博物馆:紧身胸衣、香精与礼服,展现威尼斯如何向世界展示自己。",
+    "ko": "모체니고 가문의 저택으로, 현재는 MUVE 직물·의상·향수 박물관입니다. 베네치아가 세상에 자신을 어떻게 보여주었는지 알려 주는 보디스, 향, 드레스가 전시됩니다."
+   },
+   "curiosita": [
+    {
+     "tipo": "fatto",
+     "testo": {
+      "it": "Attenzione a non confonderlo con i palazzi Mocenigo di San Samuele, più a valle sul Canal Grande: è là, non qui, che soggiornò Lord Byron. Questo è il palazzo dei merletti e dei flaconi.",
+      "en": "Do not confuse it with the Mocenigo palaces at San Samuele, further down the Grand Canal: it is there, not here, that Lord Byron stayed. This is the palace of lace and scent bottles.",
+      "de": "Nicht zu verwechseln mit den Palazzi Mocenigo in San Samuele, weiter unten am Canal Grande: Dort, nicht hier, wohnte Lord Byron. Dies ist der Palast der Spitzen und Parfümflakons.",
+      "fr": "À ne pas confondre avec les palais Mocenigo de San Samuele, plus bas sur le Grand Canal : c'est là, et non ici, que séjourna Lord Byron. Ici, c'est le palais des dentelles et des flacons de parfum.",
+      "es": "No lo confundas con los palacios Mocenigo de San Samuele, más abajo en el Gran Canal: allí, y no aquí, se alojó Lord Byron. Este es el palacio de los encajes y los frascos de perfume.",
+      "ru": "Не путайте его с дворцами Мочениго в Сан-Самуэле, ниже по Гранд-каналу: именно там, а не здесь, жил лорд Байрон. Это дворец кружев и флаконов духов.",
+      "ja": "大運河をさらに下ったサン・サムエーレのモチェニーゴ宮と混同しないでください。バイロン卿が滞在したのは、ここではなくあちらです。こちらはレースと香水瓶の宮殿です。",
+      "zh": "请勿与大运河下游圣萨穆埃莱的莫琴尼戈宫混淆:拜伦勋爵住的是那里,而不是这里。这里是蕾丝与香水瓶的宫殿。",
+      "ko": "대운하 아래쪽 산 사무엘레의 모체니고 궁전들과 혼동하지 마세요. 바이런 경이 머문 곳은 이곳이 아니라 그쪽입니다. 이곳은 레이스와 향수병의 궁전입니다."
+     }
+    }
+   ],
+   "fonti": [
+    {
+     "nome": "visitmuve.it / Palazzo Mocenigo",
+     "url": "https://mocenigo.visitmuve.it/"
+    }
+   ]
+  },
+  {
+   "id": "mocenigo-samuele",
+   "nome": "Palazzi Mocenigo a San Samuele",
+   "dove": {
+    "it": "San Marco, Canal Grande, a San Samuele.",
+    "en": "San Marco, Grand Canal, at San Samuele.",
+    "de": "San Marco, am Canal Grande, bei San Samuele.",
+    "fr": "San Marco, sur le Grand Canal, à San Samuele.",
+    "es": "San Marco, en el Gran Canal, junto a San Samuele.",
+    "ru": "Сан-Марко, Гранд-канал, у Сан-Самуэле.",
+    "ja": "サン・マルコ地区、大運河沿い、サン・サムエーレ付近。",
+    "zh": "圣马可区,大运河畔,圣萨穆埃莱(San Samuele)旁。",
+    "ko": "산 마르코 지구, 대운하변, 산 사무엘레 부근."
+   },
+   "storia": {
+    "it": "Un complesso di palazzi della famiglia Mocenigo, tra i più imponenti del Canal Grande. Sono dimore private o sedi diverse dal museo di San Stae.",
+    "en": "A complex of Mocenigo family palaces, among the most imposing on the Grand Canal. They are private houses or other seats — not the museum at San Stae.",
+    "de": "Ein Komplex von Palästen der Familie Mocenigo, zu den imposantesten am Canal Grande zählend. Es sind Privathäuser oder andere Sitze – nicht das Museum bei San Stae.",
+    "fr": "Un ensemble de palais de la famille Mocenigo, parmi les plus imposants du Grand Canal. Ce sont des demeures privées ou d'autres sièges – pas le musée de San Stae.",
+    "es": "Un conjunto de palacios de la familia Mocenigo, entre los más imponentes del Gran Canal. Son casas privadas u otras sedes, no el museo de San Stae.",
+    "ru": "Комплекс дворцов семьи Мочениго, одних из самых внушительных на Гранд-канале. Это частные дома и иные резиденции, а не музей в Сан-Стае.",
+    "ja": "モチェニーゴ家の宮殿群で、大運河でも屈指の威容を誇ります。個人邸宅などで、サン・スタエの博物館ではありません。",
+    "zh": "莫琴尼戈家族的宫殿群,是大运河沿岸最气势恢宏的建筑之一。它们是私人住宅或其他机构的所在地,并非圣斯塔埃的那座博物馆。",
+    "ko": "모체니고 가문의 궁전군으로, 대운하에서 가장 웅장한 건물에 속합니다. 개인 저택이나 다른 기관이 쓰고 있으며 산 스타에의 박물관이 아닙니다."
+   },
+   "curiosita": [
+    {
+     "tipo": "fatto",
+     "testo": {
+      "it": "Nel 1818–1819 Lord Byron affittò uno di questi palazzi. Il soggiorno veneziano è documentato dalle sue lettere: qui scrisse, ricevette e visse con un seguito che fece parlare la città, tra nuoto nel Canal Grande e una sociabilità piuttosto libera, che la cronaca dell'epoca non si fece scrupolo di annotare.",
+      "en": "In 1818–1819 Lord Byron rented one of these palaces. His Venetian stay is documented in his letters: he wrote, received guests, and lived with a household that set the city talking — swimming in the Grand Canal and a rather free sociability, which contemporary gossip did not hesitate to record.",
+      "de": "1818–1819 mietete Lord Byron einen dieser Paläste. Sein venezianischer Aufenthalt ist in seinen Briefen belegt: Er schrieb, empfing Gäste und lebte mit einem Hausstand, über den die Stadt sprach – Schwimmen im Canal Grande und ein recht freier Umgang, den der zeitgenössische Klatsch durchaus festhielt.",
+      "fr": "En 1818–1819, Lord Byron loua l'un de ces palais. Son séjour vénitien est documenté par ses lettres : il écrivait, recevait des invités et vivait avec une maisonnée qui faisait parler la ville – nager dans le Grand Canal et une sociabilité plutôt libre, que les potins de l'époque n'ont pas manqué de relever.",
+      "es": "En 1818–1819 Lord Byron alquiló uno de estos palacios. Su estancia veneciana está documentada en sus cartas: escribía, recibía invitados y vivía con una casa que daba que hablar a la ciudad —nadar en el Gran Canal y una sociabilidad bastante libre, que el cotilleo de la época no dudó en registrar.",
+      "ru": "В 1818–1819 годах лорд Байрон снял один из этих дворцов. Его венецианская жизнь отражена в письмах: он писал, принимал гостей и жил с домочадцами, о которых судачил весь город — купание в Гранд-канале и довольно свободное общение, что не преминули отметить сплетни того времени.",
+      "ja": "1818〜1819年、バイロン卿はこれらの宮殿のひとつを借りていました。ヴェネツィア滞在は書簡に記録されています。執筆し、客をもてなし、街の噂になる家人たちと暮らし、大運河で泳ぎ、かなり自由な交友を重ねました。当時のうわさ話もそれをしっかり書き留めています。",
+      "zh": "1818–1819 年,拜伦勋爵租下了其中一座宫殿。他在威尼斯的生活见于书信:他写作、会客,与让全城议论纷纷的家人同住——在大运河里游泳,交往相当自由,当时的流言蜚语对此毫不吝于记录。",
+      "ko": "1818~1819년 바이런 경은 이 궁전들 가운데 한 곳을 빌렸습니다. 베네치아에서의 체류는 그의 편지에 기록되어 있습니다. 글을 쓰고 손님을 맞았으며, 도시의 화제가 된 식솔들과 함께 지냈습니다. 대운하에서 수영하고 꽤 자유롭게 어울렸는데, 당시의 소문도 이를 그대로 기록했습니다."
+     }
+    }
+   ],
+   "fonti": [
+    {
+     "nome": {
+      "it": "lettere e biografie di Byron (fatto del soggiorno a San Samuele); da non confondere col museo MUVE",
+      "en": "Byron's letters and biographies (fact of his stay at San Samuele); not to be confused with the MUVE museum",
+      "de": "Briefe und Biografien Byrons (Tatsache seines Aufenthalts in San Samuele); nicht mit dem MUVE-Museum zu verwechseln",
+      "fr": "lettres et biographies de Byron (fait de son séjour à San Samuele) ; à ne pas confondre avec le musée MUVE",
+      "es": "cartas y biografías de Byron (hecho de su estancia en San Samuele); no confundir con el museo MUVE",
+      "ru": "письма и биографии Байрона (факт его пребывания в Сан-Самуэле); не путать с музеем MUVE",
+      "ja": "バイロンの書簡と伝記(サン・サムエーレ滞在の事実)。MUVEの博物館とは別です",
+      "zh": "拜伦的书信与传记(其在圣萨穆埃莱居住的事实);勿与 MUVE 博物馆混淆",
+      "ko": "바이런의 편지와 전기(산 사무엘레 체류 사실). MUVE 박물관과 혼동하지 마세요"
+     },
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "ca-doro",
+   "nome": "Ca' d'Oro",
+   "dove": {
+    "it": "Cannaregio, Canal Grande.",
+    "en": "Cannaregio, Grand Canal.",
+    "de": "Cannaregio, am Canal Grande.",
+    "fr": "Cannaregio, sur le Grand Canal.",
+    "es": "Cannaregio, en el Gran Canal.",
+    "ru": "Каннареджо, Гранд-канал.",
+    "ja": "カンナレージョ地区、大運河沿い。",
+    "zh": "坎纳雷吉欧区,大运河畔。",
+    "ko": "카나레조 지구, 대운하변."
+   },
+   "storia": {
+    "it": "Capolavoro del gotico veneziano, fatta costruire dai Contarini e detta «d'Oro» per le foglie d'oro che un tempo coprivano la facciata. Oggi è la Galleria Giorgio Franchetti.",
+    "en": "A masterpiece of Venetian Gothic, built for the Contarini and called 'd'Oro' for the gold leaf that once covered the façade. It is now the Galleria Giorgio Franchetti.",
+    "de": "Ein Meisterwerk der venezianischen Gotik, für die Contarini erbaut und „d'Oro“ („vergoldet“) genannt nach dem Blattgold, das einst die Fassade bedeckte. Heute beherbergt es die Galleria Giorgio Franchetti.",
+    "fr": "Chef-d'œuvre du gothique vénitien, construit pour les Contarini et surnommé « d'Oro » pour la feuille d'or qui recouvrait autrefois la façade. Il abrite aujourd'hui la Galleria Giorgio Franchetti.",
+    "es": "Obra maestra del gótico veneciano, construida para los Contarini y llamada «d'Oro» por la hoja de oro que antaño cubría la fachada. Hoy alberga la Galleria Giorgio Franchetti.",
+    "ru": "Шедевр венецианской готики, построенный для Контарини и прозванный «д'Оро» («золотым») за золотые листы, когда-то покрывавшие фасад. Сегодня здесь Галерея Джорджо Франкетти.",
+    "ja": "ヴェネツィア・ゴシックの傑作。コンタリーニ家のために建てられ、かつてファサードを覆っていた金箔にちなんで「ドーロ(黄金)」と呼ばれます。現在はジョルジョ・フランケッティ美術館です。",
+    "zh": "威尼斯哥特式建筑的杰作,为孔塔里尼(Contarini)家族而建,因立面曾覆有金箔而得名“d'Oro”(黄金)。如今是乔治·弗兰凯蒂美术馆(Galleria Giorgio Franchetti)。",
+    "ko": "베네치아 고딕 양식의 걸작으로, 콘타리니 가문을 위해 지어졌고 한때 파사드를 덮었던 금박 덕분에 '도로(황금)'라 불립니다. 현재는 조르조 프랑케티 갤러리입니다."
+   },
+   "curiosita": [
+    {
+     "tipo": "fatto",
+     "testo": {
+      "it": "L'oro è quasi sparito, ma il soprannome è rimasto: a Venezia anche il lusso, quando scolorisce, lascia un nome che vale più di una patina.",
+      "en": "The gold has almost gone, but the nickname remains: in Venice even faded luxury leaves a name worth more than a patina.",
+      "de": "Das Gold ist fast verschwunden, doch der Beiname ist geblieben: In Venedig hinterlässt selbst verblasster Luxus einen Namen, der mehr wert ist als eine Patina.",
+      "fr": "L'or a presque disparu, mais le surnom est resté : à Venise, même un luxe fané laisse un nom qui vaut plus qu'une patine.",
+      "es": "El oro casi ha desaparecido, pero el apodo permanece: en Venecia incluso el lujo marchito deja un nombre que vale más que una pátina.",
+      "ru": "Золото почти исчезло, но прозвище осталось: в Венеции даже поблёкшая роскошь оставляет имя, которое стоит больше любой патины.",
+      "ja": "金はほとんど消えましたが、呼び名は残りました。ヴェネツィアでは、色褪せた贅沢でさえ、古色よりも値打ちのある名を遺すのです。",
+      "zh": "金箔几乎已经褪尽,美名却留了下来:在威尼斯,即便褪色的奢华,也会留下一个比古旧光泽更有价值的名字。",
+      "ko": "금은 거의 사라졌지만 별명은 남았습니다. 베네치아에서는 빛바랜 사치도 낡은 윤기보다 값진 이름을 남깁니다."
+     }
+    }
+   ],
+   "fonti": [
+    {
+     "nome": "cadoro.org",
+     "url": "https://www.cadoro.org/"
+    }
+   ]
+  },
+  {
+   "id": "foscari",
+   "nome": "Ca' Foscari",
+   "dove": {
+    "it": "Dorsoduro, volta del Canal Grande.",
+    "en": "Dorsoduro, on the bend of the Grand Canal.",
+    "de": "Dorsoduro, an der Biegung des Canal Grande.",
+    "fr": "Dorsoduro, dans la courbe du Grand Canal.",
+    "es": "Dorsoduro, en la curva del Gran Canal.",
+    "ru": "Дорсодуро, на изгибе Гранд-канала.",
+    "ja": "ドルソドゥーロ地区、大運河のカーブ沿い。",
+    "zh": "多尔索杜罗区,大运河拐弯处。",
+    "ko": "도르소두로 지구, 대운하가 굽이치는 곳."
+   },
+   "storia": {
+    "it": "Voluta dal doge Francesco Foscari nel Quattrocento, è oggi sede dell'Università Ca' Foscari. La facciata gotica guarda la curva più fotografata del canale.",
+    "en": "Commissioned by Doge Francesco Foscari in the fifteenth century, it is now Ca' Foscari University. The Gothic façade looks onto the most photographed bend of the canal.",
+    "de": "Im 15. Jahrhundert von Doge Francesco Foscari in Auftrag gegeben, beherbergt es heute die Universität Ca' Foscari. Die gotische Fassade blickt auf die meistfotografierte Biegung des Kanals.",
+    "fr": "Commandé au XVe siècle par le doge Francesco Foscari, il abrite aujourd'hui l'Université Ca' Foscari. La façade gothique donne sur la courbe la plus photographiée du canal.",
+    "es": "Encargado en el siglo XV por el dogo Francesco Foscari, es hoy la Universidad Ca' Foscari. La fachada gótica se asoma a la curva más fotografiada del canal.",
+    "ru": "Заказанный в XV веке дожем Франческо Фоскари, сегодня он — Университет Ка' Фоскари. Готический фасад смотрит на самый фотографируемый изгиб канала.",
+    "ja": "15世紀にドージェ、フランチェスコ・フォスカリが建てさせ、現在はカ・フォスカリ大学です。ゴシック様式のファサードは、運河で最も多く撮影されるカーブに面しています。",
+    "zh": "15 世纪由总督弗朗切斯科·福斯卡里(Francesco Foscari)下令兴建,如今是威尼斯卡福斯卡里大学(Ca' Foscari)。哥特式立面正对运河上被拍摄次数最多的那处转弯。",
+    "ko": "15세기 총독 프란체스코 포스카리의 명으로 지어졌으며, 지금은 카 포스카리 대학교입니다. 고딕 양식의 파사드는 운하에서 가장 많이 촬영되는 굽이를 마주합니다."
+   },
+   "curiosita": [
+    {
+     "tipo": "fatto",
+     "testo": {
+      "it": "Il doge Foscari fu costretto a lasciare il corno ducale dopo una tragedia familiare che colpì il figlio Jacopo, esiliato più volte. È storia della Repubblica, non una diceria da calle: il potere, a Venezia, sapeva essere anche spietato con i propri.",
+      "en": "Doge Foscari was forced to lay down the ducal horn after a family tragedy that struck his son Jacopo, repeatedly exiled. This is the history of the Republic, not alley gossip: in Venice, power could be pitiless even to its own.",
+      "de": "Doge Foscari musste das Dogenhorn nach einer Familientragödie ablegen, die seinen Sohn Jacopo traf, der mehrfach verbannt wurde. Das ist Geschichte der Republik, kein Gassentratsch: In Venedig konnte die Macht selbst gegen die Eigenen gnadenlos sein.",
+      "fr": "Le doge Foscari dut déposer la corne ducale après un drame familial qui frappa son fils Jacopo, à plusieurs reprises exilé. C'est l'histoire de la République, non un commérage de ruelle : à Venise, le pouvoir pouvait être impitoyable même envers les siens.",
+      "es": "El dogo Foscari se vio obligado a dejar el cuerno ducal tras una tragedia familiar que golpeó a su hijo Jacopo, desterrado repetidamente. Es historia de la República, no chismorreo de callejuela: en Venecia el poder podía ser despiadado incluso con los suyos.",
+      "ru": "Дож Фоскари был вынужден сложить дожескую корону-рог после семейной трагедии, постигшей его сына Якопо, не раз отправлявшегося в изгнание. Это история Республики, а не уличные сплетни: в Венеции власть могла быть безжалостной даже к своим.",
+      "ja": "ドージェ・フォスカリは、息子ヤコポがたびたび追放されるという一家の悲劇のあと、ドージェの角帽を脱ぐことを強いられました。これは路地裏のうわさではなく共和国の歴史です。ヴェネツィアでは、権力は身内にさえ容赦なく振るわれることがありました。",
+      "zh": "总督福斯卡里在其子雅各布(多次被流放)遭遇家庭悲剧后,被迫摘下总督冠冕。这是共和国的历史,而非巷尾闲话:在威尼斯,权力对自己人也可以毫不留情。",
+      "ko": "포스카리 총독은 아들 야코포가 여러 차례 추방당하는 가족의 비극 끝에 총독의 뿔 모자를 내려놓아야 했습니다. 골목의 뜬소문이 아니라 공화국의 역사입니다. 베네치아에서 권력은 자기 사람에게조차 냉혹할 수 있었습니다."
+     }
+    }
+   ],
+   "fonti": [
+    {
+     "nome": {
+      "it": "Università Ca' Foscari / storiografia sul dogado Foscari",
+      "en": "Ca' Foscari University / historiography on Doge Foscari's reign",
+      "de": "Universität Ca' Foscari / Geschichtsschreibung zum Dogat Foscaris",
+      "fr": "Université Ca' Foscari / historiographie sur le dogat de Foscari",
+      "es": "Universidad Ca' Foscari / historiografía sobre el dogado de Foscari",
+      "ru": "Университет Ка' Фоскари / историография о правлении дожа Фоскари",
+      "ja": "カ・フォスカリ大学 / フォスカリ総督時代に関する歴史研究",
+      "zh": "卡福斯卡里大学 / 关于福斯卡里总督任期的史学著作",
+      "ko": "카 포스카리 대학교 / 포스카리 총독 시대에 관한 역사 연구"
+     },
+     "url": "https://www.unive.it/"
+    }
+   ]
+  },
+  {
+   "id": "grassi",
+   "nome": "Palazzo Grassi",
+   "dove": {
+    "it": "San Marco, Canal Grande.",
+    "en": "San Marco, Grand Canal.",
+    "de": "San Marco, am Canal Grande.",
+    "fr": "San Marco, sur le Grand Canal.",
+    "es": "San Marco, en el Gran Canal.",
+    "ru": "Сан-Марко, Гранд-канал.",
+    "ja": "サン・マルコ地区、大運河沿い。",
+    "zh": "圣马可区,大运河畔。",
+    "ko": "산 마르코 지구, 대운하변."
+   },
+   "storia": {
+    "it": "Ultimo grande palazzo patrizio sorto sul Canal Grande prima della caduta della Repubblica, oggi sede della Pinault Collection, con mostre di arte contemporanea.",
+    "en": "The last great patrician palace built on the Grand Canal before the fall of the Republic, now home to the Pinault Collection and its contemporary exhibitions.",
+    "de": "Der letzte große Patrizierpalast am Canal Grande vor dem Untergang der Republik, heute Sitz der Pinault Collection und ihrer Ausstellungen zeitgenössischer Kunst.",
+    "fr": "Le dernier grand palais patricien construit sur le Grand Canal avant la chute de la République, aujourd'hui siège de la Collection Pinault et de ses expositions d'art contemporain.",
+    "es": "El último gran palacio patricio construido en el Gran Canal antes de la caída de la República, hoy sede de la Colección Pinault y sus exposiciones contemporáneas.",
+    "ru": "Последний великий патрицианский дворец, построенный на Гранд-канале до падения Республики; сегодня здесь Коллекция Пино с её выставками современного искусства.",
+    "ja": "共和国崩壊前に大運河に建てられた、最後の大貴族の宮殿。現在はピノー・コレクションの本拠で、現代美術の展覧会が開かれています。",
+    "zh": "共和国覆灭前在大运河畔建成的最后一座大型贵族宫殿,如今是皮诺藏品(Pinault Collection)的所在地,举办当代艺术展览。",
+    "ko": "공화국이 무너지기 전 대운하에 지어진 마지막 대형 귀족 궁전으로, 지금은 피노 컬렉션과 그 현대미술 전시가 자리하고 있습니다."
+   },
+   "curiosita": [
+    {
+     "tipo": "fatto",
+     "testo": {
+      "it": "Da dimora di famiglia a palcoscenico dell'arte di oggi: il Canal Grande continua a cambiare padrone, ma non il vizio di farsi guardare.",
+      "en": "From a family residence to a stage for art today: the Grand Canal keeps changing hands, but not its habit of being looked at.",
+      "de": "Vom Familiensitz zur Bühne der heutigen Kunst: Der Canal Grande wechselt immer wieder den Besitzer, nur nicht seine Gewohnheit, bewundert zu werden.",
+      "fr": "De demeure familiale à scène de l'art d'aujourd'hui : le Grand Canal change toujours de mains, mais pas de son habitude d'être regardé.",
+      "es": "De residencia familiar a escenario del arte de hoy: el Gran Canal cambia de manos, pero no su costumbre de ser contemplado.",
+      "ru": "Из семейной резиденции в сцену сегодняшнего искусства: Гранд-канал переходит из рук в руки, но не отказывается от привычки быть на виду.",
+      "ja": "家族の邸宅から、現代アートの舞台へ。大運河の持ち主は変わり続けても、眺められるという習慣だけは変わりません。",
+      "zh": "从家族府邸变成今日艺术的舞台:大运河的主人不断更替,唯独“被人注视”的习惯始终不变。",
+      "ko": "가문의 저택에서 오늘날 예술의 무대로. 대운하는 주인이 계속 바뀌어도, 누군가 바라봐 주기를 바라는 습관만은 변하지 않습니다."
+     }
+    }
+   ],
+   "fonti": [
+    {
+     "nome": "pinaultcollection.com / Palazzo Grassi",
+     "url": "https://www.pinaultcollection.com/palazzograssi/it"
+    }
+   ]
+  },
+  {
+   "id": "turchi",
+   "nome": "Fondaco dei Turchi",
+   "dove": {
+    "it": "Santa Croce, Canal Grande.",
+    "en": "Santa Croce, Grand Canal.",
+    "de": "Santa Croce, am Canal Grande.",
+    "fr": "Santa Croce, sur le Grand Canal.",
+    "es": "Santa Croce, en el Gran Canal.",
+    "ru": "Санта-Кроче, Гранд-канал.",
+    "ja": "サンタ・クローチェ地区、大運河沿い。",
+    "zh": "圣十字区(Santa Croce),大运河畔。",
+    "ko": "산타 크로체 지구, 대운하변."
+   },
+   "storia": {
+    "it": "Antico fondaco, poi sede dei mercanti ottomani. Oggi ospita il Museo di Storia Naturale Giancarlo Ligabue, tra dinosauri e collezioni scientifiche, in un palazzo dal profilo di fortilizio sul canale.",
+    "en": "A former warehouse, later the seat of Ottoman merchants. It now houses the Giancarlo Ligabue Museum of Natural History — dinosaurs and scientific collections behind a fortress-like profile on the canal.",
+    "de": "Ein ehemaliges Warenlager, später Sitz osmanischer Kaufleute. Heute beherbergt es das Naturhistorische Museum Giancarlo Ligabue – Dinosaurier und wissenschaftliche Sammlungen hinter einer festungsartigen Silhouette am Kanal.",
+    "fr": "Ancien entrepôt, puis siège de marchands ottomans. Il abrite aujourd'hui le Musée d'histoire naturelle Giancarlo Ligabue – dinosaures et collections scientifiques derrière un profil de forteresse sur le canal.",
+    "es": "Antiguo almacén, más tarde sede de comerciantes otomanos. Hoy alberga el Museo de Historia Natural Giancarlo Ligabue: dinosaurios y colecciones científicas tras un perfil de fortaleza sobre el canal.",
+    "ru": "Бывший склад, позднее — резиденция османских купцов. Теперь здесь Музей естественной истории Джанкарло Лигабуэ: динозавры и научные коллекции за крепостным силуэтом над каналом.",
+    "ja": "もとは倉庫で、のちにオスマン帝国の商人たちの拠点となりました。現在はジャンカルロ・リガブーエ自然史博物館があり、運河に面した要塞のような外観の奥に恐竜や学術コレクションが収められています。",
+    "zh": "这里原是仓库,后来成为奥斯曼商人的驻地。如今是詹卡洛·利加布埃自然史博物馆(Museo di Storia Naturale Giancarlo Ligabue)——在运河边堡垒般的外观之后,收藏着恐龙化石与科学藏品。",
+    "ko": "원래 창고였다가 오스만 상인들의 거점이 되었습니다. 지금은 잔카를로 리가부에 자연사 박물관이 들어서 있어, 운하변의 요새 같은 외관 뒤에 공룡과 과학 컬렉션이 있습니다."
+   },
+   "curiosita": [
+    {
+     "tipo": "fatto",
+     "testo": {
+      "it": "Dove un tempo si pesava il commercio con Levante, oggi si pesano le ossa di un dinosauro: Venezia, da sempre, ama i tesori arrivati da lontano.",
+      "en": "Where trade with the Levant was once weighed, a dinosaur's bones are weighed today: Venice has always loved treasures that arrived from afar.",
+      "de": "Wo einst der Handel mit dem Orient gewogen wurde, wiegt man heute Dinosaurierknochen: Venedig liebte schon immer Schätze, die von weither kamen.",
+      "fr": "Là où l'on pesait jadis le commerce avec le Levant, on pèse aujourd'hui des ossements de dinosaure : Venise a toujours aimé les trésors venus de loin.",
+      "es": "Donde antes se pesaba el comercio con el Levante, hoy se pesan huesos de dinosaurio: Venecia siempre amó los tesoros llegados de lejos.",
+      "ru": "Там, где когда-то взвешивали левантийскую торговлю, сегодня взвешивают кости динозавра: Венеция всегда любила сокровища, прибывшие издалека.",
+      "ja": "かつてレヴァント貿易の品を量った場所で、いまは恐竜の骨を量っています。ヴェネツィアは昔から、遠くから来た宝物が大好きなのです。",
+      "zh": "昔日在此称量黎凡特贸易货物的地方,如今称量的是恐龙骨骼:威尼斯从来就钟爱来自远方的珍宝。",
+      "ko": "한때 레반트 무역의 물품을 달던 곳에서 이제는 공룡 뼈를 답니다. 베네치아는 언제나 먼 곳에서 온 보물을 사랑했습니다."
+     }
+    }
+   ],
+   "fonti": [
+    {
+     "nome": "visitmuve.it / Museo di Storia Naturale",
+     "url": "https://msnvenezia.visitmuve.it/"
+    }
+   ]
+  },
+  {
+   "id": "vendramin",
+   "nome": "Palazzo Vendramin-Calergi",
+   "dove": {
+    "it": "Cannaregio, Canal Grande.",
+    "en": "Cannaregio, Grand Canal.",
+    "de": "Cannaregio, am Canal Grande.",
+    "fr": "Cannaregio, sur le Grand Canal.",
+    "es": "Cannaregio, en el Gran Canal.",
+    "ru": "Каннареджо, Гранд-канал.",
+    "ja": "カンナレージョ地区、大運河沿い。",
+    "zh": "坎纳雷吉欧区,大运河畔。",
+    "ko": "카나레조 지구, 대운하변."
+   },
+   "storia": {
+    "it": "Capolavoro rinascimentale (spesso legato al nome di Mauro Codussi), oggi sede del Casinò di Venezia e di spazi concertistici.",
+    "en": "A Renaissance masterpiece (often linked to Mauro Codussi), now home to the Venice Casino and concert rooms.",
+    "de": "Ein Meisterwerk der Renaissance (oft mit Mauro Codussi in Verbindung gebracht), heute Sitz des Casinò von Venedig und von Konzertsälen.",
+    "fr": "Chef-d'œuvre de la Renaissance (souvent rattaché à Mauro Codussi), aujourd'hui siège du Casino de Venise et de salles de concert.",
+    "es": "Obra maestra del Renacimiento (a menudo vinculada a Mauro Codussi), hoy sede del Casino de Venecia y de salas de concierto.",
+    "ru": "Шедевр Ренессанса (его часто связывают с Мауро Кодуччи), сегодня здесь казино Венеции и концертные залы.",
+    "ja": "ルネサンスの傑作(マウロ・コドゥッシの作とされることが多い)で、現在はヴェネツィア・カジノとコンサートホールが入っています。",
+    "zh": "文艺复兴时期的杰作(常被认为与毛罗·科杜西有关),如今是威尼斯赌场与音乐厅所在地。",
+    "ko": "르네상스의 걸작(마우로 코두시의 작품으로 자주 거론됨)으로, 지금은 베네치아 카지노와 콘서트홀이 있습니다."
+   },
+   "curiosita": [
+    {
+     "tipo": "fatto",
+     "testo": {
+      "it": "Qui morì Richard Wagner, il 13 febbraio 1883. Il palazzo che oggi accoglie il gioco d'azzardo ha dunque anche una stanza della musica, e un anniversario che i wagneriani non dimenticano.",
+      "en": "Richard Wagner died here on 13 February 1883. The palace that now hosts the casino therefore also holds a room of music, and an anniversary Wagnerians do not forget.",
+      "de": "Richard Wagner starb hier am 13. Februar 1883. Der Palast, der heute das Casino beherbergt, birgt deshalb auch einen Raum der Musik und ein Jubiläum, das Wagnerianer nicht vergessen.",
+      "fr": "Richard Wagner est mort ici le 13 février 1883. Le palais qui abrite aujourd'hui le casino garde donc aussi une salle de musique et un anniversaire que les wagnériens n'oublient pas.",
+      "es": "Richard Wagner murió aquí el 13 de febrero de 1883. El palacio que hoy alberga el casino guarda, por tanto, también una sala de música y un aniversario que los wagnerianos no olvidan.",
+      "ru": "Рихард Вагнер умер здесь 13 февраля 1883 года. Поэтому во дворце, где теперь казино, есть и музыкальный зал, и годовщина, которую вагнерианцы не забывают.",
+      "ja": "リヒャルト・ヴァーグナーは1883年2月13日にここで亡くなりました。現在カジノが入るこの宮殿には、音楽の部屋もあり、ワーグナー愛好家が忘れない記念日があります。",
+      "zh": "理查德·瓦格纳于 1883 年 2 月 13 日在此去世。因此,如今设有赌场的这座宫殿里,也留有一间音乐厅,和一个瓦格纳迷永远不会忘记的纪念日。",
+      "ko": "리하르트 바그너는 1883년 2월 13일 이곳에서 세상을 떠났습니다. 지금 카지노가 있는 이 궁전에는 그래서 음악의 방도 있고, 바그너 애호가들이 잊지 않는 기일도 있습니다."
+     }
+    }
+   ],
+   "fonti": [
+    {
+     "nome": {
+      "it": "storiografia e commemorazioni wagneriane (data della morte: 13 febbraio 1883)",
+      "en": "historiography and Wagnerian commemorations (date of death: 13 February 1883)",
+      "de": "Geschichtsschreibung und Wagner-Gedenken (Todesdatum: 13. Februar 1883)",
+      "fr": "historiographie et commémorations wagnériennes (date du décès : 13 février 1883)",
+      "es": "historiografía y conmemoraciones wagnerianas (fecha de la muerte: 13 de febrero de 1883)",
+      "ru": "историография и вагнеровские памятные мероприятия (дата смерти: 13 февраля 1883 г.)",
+      "ja": "歴史研究とワーグナー追悼行事(没年月日:1883年2月13日)",
+      "zh": "史学著作与瓦格纳纪念活动(逝世日期:1883 年 2 月 13 日)",
+      "ko": "역사 연구와 바그너 추모 행사(사망일: 1883년 2월 13일)"
+     },
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "desdemona",
+   "nome": "Palazzo Contarini Fasan",
+   "dove": {
+    "it": "San Marco, Canal Grande, piccolo e gotico.",
+    "en": "San Marco, Grand Canal: small and Gothic.",
+    "de": "San Marco, am Canal Grande: klein und gotisch.",
+    "fr": "San Marco, sur le Grand Canal : petit et gothique.",
+    "es": "San Marco, en el Gran Canal: pequeño y gótico.",
+    "ru": "Сан-Марко, Гранд-канал: небольшой и готический.",
+    "ja": "サン・マルコ地区、大運河沿い。小ぶりなゴシック様式です。",
+    "zh": "圣马可区,大运河畔:小巧的哥特式建筑。",
+    "ko": "산 마르코 지구, 대운하변. 작지만 고딕 양식입니다."
+   },
+   "storia": {
+    "it": "Un palazzetto gotico slanciato, tra i più fotografati del canale, appartenuto ai Contarini detti «Fasan».",
+    "en": "A slender Gothic house, among the most photographed on the canal, that belonged to the Contarini known as 'Fasan'.",
+    "de": "Ein schlankes gotisches Haus, eines der meistfotografierten am Kanal, das den Contarini gehörte, die „Fasan“ genannt wurden.",
+    "fr": "Une fine maison gothique, parmi les plus photographiées du canal, qui appartenait aux Contarini dits « Fasan ».",
+    "es": "Una esbelta casa gótica, de las más fotografiadas del canal, que perteneció a los Contarini conocidos como «Fasan».",
+    "ru": "Стройный готический дом, один из самых фотографируемых на канале, принадлежавший Контарини по прозвищу «Фазан» (Fasan).",
+    "ja": "運河で最もよく撮影される建物のひとつ、すらりとしたゴシックの邸宅。「ファザン(雉)」と呼ばれたコンタリーニ家のものでした。",
+    "zh": "一座纤细的哥特式住宅,是运河上被拍摄最多的建筑之一,曾属于绰号“Fasan”(野鸡)的孔塔里尼家族。",
+    "ko": "운하에서 가장 많이 촬영되는 건물 중 하나인 가냘픈 고딕 양식의 집으로, '파산(Fasan, 꿩)'이라 불리던 콘타리니 가문의 소유였습니다."
+   },
+   "curiosita": [
+    {
+     "tipo": "leggenda",
+     "testo": {
+      "it": "Si narra che sia la «casa di Desdemona», l'eroina dell'Otello. È un'attribuzione romantica dell'Ottocento, cara alle guide, non una prova storica: Shakespeare non lasciò l'indirizzo.",
+      "en": "The story goes that this is 'Desdemona's house', the heroine of Othello. It is a nineteenth-century romantic attribution, dear to guidebooks, not a historical proof: Shakespeare left no address.",
+      "de": "Man erzählt, dies sei das „Haus der Desdemona“, der Heldin des Othello. Es ist eine romantische Zuschreibung des 19. Jahrhunderts, den Reiseführern lieb, kein historischer Beweis: Shakespeare hat keine Adresse hinterlassen.",
+      "fr": "Selon la légende, ce serait la « maison de Desdémone », l'héroïne d'Othello. C'est une attribution romantique du XIXe siècle, chère aux guides, non une preuve historique : Shakespeare n'a laissé aucune adresse.",
+      "es": "Se cuenta que es la «casa de Desdémona», la heroína de Otelo. Es una atribución romántica del siglo XIX, querida por las guías, no una prueba histórica: Shakespeare no dejó ninguna dirección.",
+      "ru": "Говорят, что это «дом Дездемоны», героини «Отелло». Это романтическая атрибуция XIX века, любимая путеводителями, а не исторический факт: Шекспир не оставил адреса.",
+      "ja": "ここは『オセロ』のヒロイン「デズデモーナの家」だと言い伝えられています。19世紀にロマンチックに名づけられたもので、ガイドブックに愛されていますが、歴史的な証拠はありません。シェイクスピアは住所を残していないのです。",
+      "zh": "相传这里是《奥赛罗》女主角“苔丝狄蒙娜之家”。这是 19 世纪浪漫的附会,深受旅游指南喜爱,并非史实:莎士比亚并没有留下地址。",
+      "ko": "이곳이 《오셀로》의 여주인공 '데스데모나의 집'이라고 전해집니다. 19세기에 붙은 낭만적인 설로 가이드북이 좋아하지만 역사적 증거는 아닙니다. 셰익스피어는 주소를 남기지 않았으니까요."
+     }
+    }
+   ],
+   "fonti": [
+    {
+     "nome": {
+      "it": "tradizione ottocentesca (leggenda)",
+      "en": "nineteenth-century tradition (legend)",
+      "de": "Überlieferung des 19. Jahrhunderts (Legende)",
+      "fr": "tradition du XIXe siècle (légende)",
+      "es": "tradición decimonónica (leyenda)",
+      "ru": "предание XIX века (легенда)",
+      "ja": "19世紀の言い伝え(伝説)",
+      "zh": "19 世纪的传说(传闻)",
+      "ko": "19세기의 전승(전설)"
+     },
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "labia",
+   "nome": "Palazzo Labia",
+   "dove": {
+    "it": "Alla confluenza del Canal Grande e del Canale di Cannaregio.",
+    "en": "At the meeting of the Grand Canal and the Cannaregio Canal.",
+    "de": "An der Einmündung des Canal Grande in den Canale di Cannaregio.",
+    "fr": "À la jonction du Grand Canal et du canal de Cannaregio.",
+    "es": "En la confluencia del Gran Canal y el Canal de Cannaregio.",
+    "ru": "У слияния Гранд-канала и канала Каннареджо.",
+    "ja": "大運河とカンナレージョ運河が合流する場所です。",
+    "zh": "位于大运河与坎纳雷吉欧运河的交汇处。",
+    "ko": "대운하와 카나레조 운하가 만나는 곳입니다."
+   },
+   "storia": {
+    "it": "Palazzo dei Labia, ricchi arrivati, che si fecero dipingere da Giambattista Tiepolo il Banchetto di Antonio e Cleopatra: un trionfo di lusso dipinto per chi il lusso voleva ostentarlo.",
+    "en": "Palace of the Labia, wealthy newcomers, who had Giambattista Tiepolo paint the Banquet of Antony and Cleopatra: a triumph of painted luxury for those who wished to display the real thing.",
+    "de": "Palast der Labia, wohlhabender Neuankömmlinge, die Giambattista Tiepolo das Gastmahl von Antonius und Kleopatra malen ließen: ein Triumph gemalten Luxus für jene, die den echten zur Schau stellen wollten.",
+    "fr": "Palais des Labia, riches nouveaux venus, qui firent peindre à Giambattista Tiepolo le Banquet d'Antoine et Cléopâtre : un triomphe du luxe peint pour ceux qui voulaient étaler le vrai.",
+    "es": "Palacio de los Labia, ricos recién llegados, que encargaron a Giambattista Tiepolo pintar el Banquete de Antonio y Cleopatra: un triunfo del lujo pintado para quienes querían exhibir el verdadero.",
+    "ru": "Дворец Лабиа, богатых нуворишей, заказавших Джамбаттисте Тьеполо роспись «Пир Антония и Клеопатры»: триумф нарисованной роскоши для тех, кто желал выставить напоказ настоящую.",
+    "ja": "新興の富豪ラビア家の宮殿で、ジャンバッティスタ・ティエポロに『アントニウスとクレオパトラの饗宴』を描かせました。本物の贅沢を見せつけたい人々のための、描かれた贅沢の勝利です。",
+    "zh": "这是新贵拉比亚(Labia)家族的宫殿,他们请乔瓦尼·巴蒂斯塔·提埃波罗绘制了《安东尼与克娄巴特拉的宴会》:对想炫耀真实奢华的人来说,这是一场彩绘奢华的胜利。",
+    "ko": "신흥 부호 라비아 가문의 궁전으로, 잠바티스타 티에폴로에게 〈안토니우스와 클레오파트라의 연회〉를 그리게 했습니다. 진짜 사치를 과시하고 싶었던 이들을 위한, 그림으로 그려진 사치의 승리입니다."
+   },
+   "curiosita": [
+    {
+     "tipo": "fatto",
+     "testo": {
+      "it": "Nel 1951 Carlos de Beistegui vi diede un ballo rimasto negli annali della vita mondana, il cosiddetto «ballo del secolo». Venezia, anche nel Novecento, sapeva ancora gettare un palazzo in una notte di maschere.",
+      "en": "In 1951 Carlos de Beistegui gave a ball there that remains in the annals of high society, the so-called 'ball of the century'. Even in the twentieth century, Venice still knew how to throw a palace into a night of masks.",
+      "de": "1951 gab Carlos de Beistegui hier einen Ball, der in die Annalen der High Society einging, den sogenannten „Ball des Jahrhunderts“. Selbst im 20. Jahrhundert verstand es Venedig noch, einen Palast in eine Nacht der Masken zu stürzen.",
+      "fr": "En 1951, Carlos de Beistegui y donna un bal resté dans les annales de la haute société, le fameux « bal du siècle ». Même au XXe siècle, Venise savait encore plonger un palais dans une nuit de masques.",
+      "es": "En 1951 Carlos de Beistegui ofreció allí un baile que sigue en los anales de la alta sociedad, el llamado «baile del siglo». Incluso en el siglo XX, Venecia sabía todavía sumir un palacio en una noche de máscaras.",
+      "ru": "В 1951 году Карлос де Бестеги дал здесь бал, оставшийся в анналах высшего света, — так называемый «бал века». Даже в XX веке Венеция умела погрузить дворец в ночь масок.",
+      "ja": "1951年、カルロス・デ・ベイステギがここで開いた舞踏会は、上流社会の歴史に残る「世紀の舞踏会」と呼ばれています。20世紀になっても、ヴェネツィアは宮殿を仮面の夜に変える術を心得ていました。",
+      "zh": "1951 年,卡洛斯·德·贝斯特吉(Carlos de Beistegui)在此举办的舞会载入上流社会史册,被称为“世纪舞会”。即使到了 20 世纪,威尼斯依然懂得让一座宫殿沉入假面之夜。",
+      "ko": "1951년 카를로스 데 베이스테기가 이곳에서 연 무도회는 '세기의 무도회'라 불리며 상류사회의 기록에 남았습니다. 20세기에도 베네치아는 궁전을 가면의 밤으로 물들일 줄 알았습니다."
+     }
+    }
+   ],
+   "fonti": [
+    {
+     "nome": {
+      "it": "affreschi di Tiepolo in palazzo (fatto); ballo Beistegui 1951 (cronaca mondana documentata)",
+      "en": "Tiepolo frescoes in the palace (fact); Beistegui ball 1951 (documented society chronicle)",
+      "de": "Tiepolo-Fresken im Palast (Tatsache); Beistegui-Ball 1951 (dokumentierte Gesellschaftschronik)",
+      "fr": "fresques de Tiepolo dans le palais (fait) ; bal Beistegui 1951 (chronique mondaine documentée)",
+      "es": "frescos de Tiepolo en el palacio (hecho); baile Beistegui 1951 (crónica social documentada)",
+      "ru": "фрески Тьеполо во дворце (факт); бал Бестеги 1951 года (документированная светская хроника)",
+      "ja": "宮殿内のティエポロのフレスコ画(事実)、1951年ベイステギ舞踏会(記録された社交界の記事)",
+      "zh": "宫内提埃波罗壁画(事实);1951 年贝斯特吉舞会(有据可查的社交记载)",
+      "ko": "궁전 안 티에폴로의 프레스코(사실), 1951년 베이스테기 무도회(기록된 사교계 연대기)"
+     },
+     "url": null
+    }
+   ]
+  }
+ ],
+ "curiosita": [
+  {
+   "id": "casanova",
+   "titolo": {
+    "it": "Casanova e i Piombi",
+    "en": "Casanova and the Leads",
+    "de": "Casanova und die Bleikammern",
+    "fr": "Casanova et les Plombs",
+    "es": "Casanova y los Plomos",
+    "ru": "Казанова и «Свинцовые камеры»",
+    "ja": "カサノヴァと「鉛の牢獄」",
+    "zh": "卡萨诺瓦与铅顶监狱",
+    "ko": "카사노바와 납 지붕 감옥"
+   },
+   "testo": {
+    "it": "Giacomo Casanova, veneziano, fu rinchiuso nel 1755 nei Piombi di Palazzo Ducale — le celle sotto il tetto di piombo — e evase nel 1756 con l'aiuto del padre Balbi. L'impresa è raccontata da lui stesso e fa parte dell'itinerario ufficiale «Itinerari Segreti» del palazzo: non è una diceria, è un capitolo di storia (e di teatro personale). Degli amori che gli diedero fama, basti dire che seppe trasformare la conversazione in un'arte: a Venezia, in fondo, era una specialità di casa.",
+    "en": "Giacomo Casanova, a Venetian, was imprisoned in 1755 in the Leads of the Doge's Palace — the cells under the lead roof — and escaped in 1756 with the help of Father Balbi. He told the story himself, and it forms part of the official 'Secret Itineraries' tour: not gossip, but a chapter of history (and of personal theatre). Of the attachments that made him famous, it is enough to say that he turned conversation into an art: in Venice, after all, that was a local speciality.",
+    "de": "Der Venezianer Giacomo Casanova wurde 1755 in den Bleikammern des Dogenpalasts – den Zellen unter dem Bleidach – eingesperrt und floh 1756 mit Hilfe von Pater Balbi. Er hat die Geschichte selbst erzählt, und sie gehört zur offiziellen Führung „Itinerari Segreti“ (Geheime Wege): kein Klatsch, sondern ein Kapitel Geschichte (und persönlichen Theaters). Zu den Liebschaften, die ihn berühmt machten, genügt es zu sagen, dass er die Konversation zur Kunst erhob: In Venedig war das schließlich eine lokale Spezialität.",
+    "fr": "Le Vénitien Giacomo Casanova fut emprisonné en 1755 aux Plombs du Palais des Doges – les cellules sous le toit de plomb – et s'évada en 1756 avec l'aide du père Balbi. Il a raconté lui-même l'épisode, qui fait partie de la visite officielle des « Itinéraires secrets » : non pas un potin, mais un chapitre d'histoire (et de théâtre personnel). Quant aux aventures qui l'ont rendu célèbre, qu'il suffise de dire qu'il fit de la conversation un art : à Venise, après tout, c'était une spécialité locale.",
+    "es": "El veneciano Giacomo Casanova fue encarcelado en 1755 en los Plomos del Palacio Ducal —las celdas bajo el techo de plomo— y se fugó en 1756 con la ayuda del padre Balbi. Él mismo contó la historia, que forma parte del recorrido oficial de los «Itinerarios Secretos»: no es cotilleo, sino un capítulo de historia (y de teatro personal). De los amoríos que lo hicieron famoso basta decir que convirtió la conversación en un arte: en Venecia, al fin y al cabo, era una especialidad local.",
+    "ru": "Венецианец Джакомо Казанова в 1755 году был заключён в «Свинцовые камеры» Дворца дожей — камеры под свинцовой крышей — и в 1756 году бежал с помощью отца Бальби. Он сам рассказал эту историю, и она входит в официальную экскурсию «Секретные маршруты» (Itinerari Segreti): не сплетня, а глава истории (и личного театра). О связях, прославивших его, достаточно сказать, что он превратил беседу в искусство: в Венеции это, в конце концов, местная специальность.",
+    "ja": "ヴェネツィア人ジャコモ・カサノヴァは1755年、ドゥカーレ宮殿の「鉛の牢獄」(鉛の屋根の下の独房)に投獄され、1756年にバルビ神父の助けを借りて脱獄しました。彼自身が語ったこの話は、公式の「秘密の道(Itinerari Segreti)」見学ツアーにも含まれています。うわさ話ではなく、歴史(と個人的な芝居)の一章です。名を高めた恋の遍歴については、会話を芸術にまで高めた人だった、とだけ言っておきましょう。ヴェネツィアでは、それも地元の名物でした。",
+    "zh": "威尼斯人贾科莫·卡萨诺瓦于 1755 年被囚禁在总督宫的铅顶监狱(铅皮屋顶下的牢房),并在 1756 年借助巴尔比神父逃脱。他亲自讲述了这段经历,它也是官方“秘密路线”(Itinerari Segreti)参观的内容之一:这不是八卦,而是历史(以及个人戏剧)的一章。至于使他声名远扬的风流韵事,只需说他把交谈变成了一门艺术:毕竟在威尼斯,这是一项地方特产。",
+    "ko": "베네치아 사람 자코모 카사노바는 1755년 두칼레 궁전의 '납 지붕 감옥'(납 지붕 아래의 독방)에 갇혔다가 1756년 발비 신부의 도움으로 탈출했습니다. 그는 이 이야기를 직접 남겼고, 공식 '비밀 루트(Itinerari Segreti)' 투어에도 포함됩니다. 소문이 아니라 역사(그리고 개인적인 연극)의 한 장입니다. 그를 유명하게 만든 연애사에 대해서는, 대화를 예술로 끌어올린 사람이었다는 말로 충분합니다. 베네치아에서는 그것이 지역 특산이었으니까요."
+   },
+   "tipo": "fatto",
+   "fonti": [
+    {
+     "nome": "MUVE, Itinerari Segreti di Palazzo Ducale",
+     "url": "https://www.visitmuve.it/visita/"
+    }
+   ]
+  },
+  {
+   "id": "franco",
+   "titolo": {
+    "it": "Veronica Franco, cortigiana e poetessa",
+    "en": "Veronica Franco, courtesan and poet",
+    "de": "Veronica Franco, Kurtisane und Dichterin",
+    "fr": "Veronica Franco, courtisane et poétesse",
+    "es": "Veronica Franco, cortesana y poeta",
+    "ru": "Вероника Франко, куртизанка и поэтесса",
+    "ja": "ヴェロニカ・フランコ、高級娼婦にして詩人",
+    "zh": "韦罗尼卡·佛朗哥,名妓与诗人",
+    "ko": "베로니카 프랑코, 고급 교양 여성이자 시인"
+   },
+   "testo": {
+    "it": "Nel Cinquecento Venezia ebbe le «cortigiane oneste»: donne di mondo, istruite, che ricevevano in casa e scrivevano versi. Veronica Franco, poetessa, rappresentò la città e dialogò con i potenti del suo tempo. Non è un aneddoto da alcova: è una pagina di letteratura e di storia sociale, da raccontare con rispetto e un po' di stupore.",
+    "en": "In the sixteenth century Venice had its 'honest courtesans': worldly, educated women who received at home and wrote verse. Veronica Franco, a poet, represented the city and spoke with the powerful of her day. This is not boudoir gossip: it is a page of literature and social history, to be told with respect and a little wonder.",
+    "de": "Im 16. Jahrhundert hatte Venedig seine „cortigiane oneste“ („ehrbaren Kurtisanen“): weltgewandte, gebildete Frauen, die zu Hause Gäste empfingen und Verse schrieben. Veronica Franco, eine Dichterin, repräsentierte die Stadt und sprach mit den Mächtigen ihrer Zeit. Das ist kein Boudoir-Klatsch: Es ist ein Kapitel Literatur- und Sozialgeschichte, das man mit Respekt und ein wenig Staunen erzählen sollte.",
+    "fr": "Au XVIe siècle, Venise avait ses « courtisanes honnêtes » (cortigiane oneste) : des femmes mondaines et cultivées qui recevaient chez elles et écrivaient des vers. Veronica Franco, poétesse, représenta la ville et s'entretint avec les puissants de son temps. Ce n'est pas un commérage de boudoir : c'est une page de littérature et d'histoire sociale, à raconter avec respect et un peu d'émerveillement.",
+    "es": "En el siglo XVI Venecia tenía sus «cortesanas honestas» (cortigiane oneste): mujeres mundanas y cultas que recibían en casa y escribían versos. Veronica Franco, poeta, representó a la ciudad y conversó con los poderosos de su tiempo. No es cotilleo de alcoba: es una página de literatura y de historia social, que conviene contar con respeto y un poco de asombro.",
+    "ru": "В XVI веке в Венеции были свои «честные куртизанки» (cortigiane oneste): светские образованные женщины, принимавшие гостей у себя дома и писавшие стихи. Вероника Франко, поэтесса, представляла город и беседовала с сильными мира сего. Это не альковные сплетни, а страница литературы и социальной истории, о которой следует рассказывать с уважением и с толикой удивления.",
+    "ja": "16世紀のヴェネツィアには「チョルティジャーネ・オネステ(教養ある高級娼婦)」がいました。社交界に通じた教養ある女性たちで、自宅で客を迎え、詩を書きました。詩人ヴェロニカ・フランコは街を代表し、当時の有力者たちと言葉を交わしました。これは寝室のうわさ話ではなく、文学と社会史の一頁です。敬意と少しの驚きをもって語りましょう。",
+    "zh": "16 世纪的威尼斯有所谓“高雅名妓”(cortigiane oneste):见多识广、受过教育的女子,在家中会客并写诗。诗人韦罗尼卡·佛朗哥代表这座城市,与当时的权贵交谈。这并非闺阁八卦,而是文学与社会史的一页,值得怀着敬意与一丝惊叹去讲述。",
+    "ko": "16세기 베네치아에는 '정숙한 고급 교양 여성'(cortigiane oneste)이 있었습니다. 세상사에 밝고 교육받은 이들로, 집에서 손님을 맞고 시를 썼습니다. 시인 베로니카 프랑코는 도시를 대표해 당대의 권력자들과 대화했습니다. 규방의 소문이 아니라 문학과 사회사의 한 페이지이므로, 존중과 약간의 경탄으로 이야기해야 합니다."
+   },
+   "tipo": "fatto",
+   "fonti": [
+    {
+     "nome": {
+      "it": "corpus poetico e biografia storica di Veronica Franco",
+      "en": "poetic works and historical biography of Veronica Franco",
+      "de": "dichterisches Werk und historische Biografie von Veronica Franco",
+      "fr": "œuvre poétique et biographie historique de Veronica Franco",
+      "es": "obra poética y biografía histórica de Veronica Franco",
+      "ru": "поэтическое наследие и историческая биография Вероники Франко",
+      "ja": "ヴェロニカ・フランコの詩作品と歴史的伝記",
+      "zh": "韦罗尼卡·佛朗哥的诗作与历史传记",
+      "ko": "베로니카 프랑코의 시 작품과 역사적 전기"
+     },
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sospiri",
+   "titolo": {
+    "it": "Il ponte dei Sospiri",
+    "en": "The Bridge of Sighs",
+    "de": "Die Seufzerbrücke",
+    "fr": "Le Pont des Soupirs",
+    "es": "El Puente de los Suspiros",
+    "ru": "Мост Вздохов",
+    "ja": "ため息の橋",
+    "zh": "叹息桥",
+    "ko": "탄식의 다리"
+   },
+   "testo": {
+    "it": "Il ponte che collega Palazzo Ducale alle prigioni esiste, e i condannati lo attraversavano. Il nome «dei Sospiri», però, è un vezzo romantico: si narra che lo abbia reso celebre, in questo senso, lo sguardo ottocentesco — e Byron, ancora lui, ci mise del suo. I sospiri, insomma, sono più della guida che del magistrato.",
+    "en": "The bridge linking the Doge's Palace to the prisons is real, and the condemned walked it. The name 'of Sighs', though, is a romantic flourish: the story goes that a nineteenth-century gaze made it famous in this sense — and Byron, once again, played his part. The sighs, in short, belong more to the guidebook than to the magistrate.",
+    "de": "Die Brücke, die den Dogenpalast mit den Gefängnissen verbindet, ist echt, und die Verurteilten gingen über sie. Der Name „der Seufzer“ ist jedoch eine romantische Zutat: Man erzählt, ein Blick des 19. Jahrhunderts habe ihn in diesem Sinne berühmt gemacht – und Byron spielte, einmal mehr, seine Rolle. Die Seufzer gehören also eher dem Reiseführer als dem Richter.",
+    "fr": "Le pont qui relie le Palais des Doges aux prisons est bien réel, et les condamnés l'ont emprunté. Le nom « des Soupirs » est en revanche un enjolivement romantique : on raconte qu'un regard du XIXe siècle l'a rendu célèbre en ce sens – et Byron, une fois de plus, y a sa part. Les soupirs, en somme, appartiennent plus au guide touristique qu'au magistrat.",
+    "es": "El puente que une el Palacio Ducal con las cárceles es real, y los condenados lo cruzaron. El nombre «de los Suspiros», en cambio, es un adorno romántico: se cuenta que una mirada del siglo XIX lo hizo famoso en ese sentido —y Byron, una vez más, tuvo su papel—. Los suspiros, en suma, pertenecen más a la guía turística que al magistrado.",
+    "ru": "Мост, соединяющий Дворец дожей с тюрьмами, существует на самом деле, и осуждённые шли по нему. Но название «Вздохов» — романтическая прибавка: говорят, что взгляд XIX века прославил его в этом смысле — и Байрон, в очередной раз, внёс свою лепту. Вздохи, словом, принадлежат скорее путеводителю, чем судье.",
+    "ja": "ドゥカーレ宮殿と牢獄をつなぐ橋は実在し、有罪判決を受けた人々が渡りました。しかし「ため息」という名は、ロマンチックな脚色です。19世紀のまなざしがこの意味で有名にしたと言われ、ここでもバイロンが一役買っています。つまり、ため息は判事のものというより、ガイドブックのものなのです。",
+    "zh": "连接总督宫与监狱的这座桥是真实存在的,囚犯确实走过它。但“叹息”这个名字是一种浪漫的修饰:据说是 19 世纪的目光让它以这层含义闻名——拜伦再次为此出了一份力。总之,叹息更属于旅游指南,而不是法官。",
+    "ko": "두칼레 궁전과 감옥을 잇는 다리는 실제로 있고, 죄수들이 이 다리를 건넜습니다. 하지만 '탄식'이라는 이름은 낭만적인 윤색입니다. 19세기의 시선이 이런 의미로 유명하게 만들었다고 전해지며, 이번에도 바이런이 한몫했습니다. 한숨은 결국 판사보다 여행 안내서의 것입니다."
+   },
+   "tipo": "leggenda",
+   "fonti": [
+    {
+     "nome": {
+      "it": "tradizione romantica ottocentesca sul nome; il ponte è un fatto",
+      "en": "nineteenth-century romantic tradition about the name; the bridge itself is fact",
+      "de": "romantische Überlieferung des 19. Jahrhunderts zum Namen; die Brücke selbst ist eine Tatsache",
+      "fr": "tradition romantique du XIXe siècle sur le nom ; le pont, lui, est un fait",
+      "es": "tradición romántica decimonónica sobre el nombre; el puente es un hecho",
+      "ru": "романтическое предание XIX века об этом названии; сам мост — факт",
+      "ja": "名前についての19世紀のロマンチックな言い伝え。橋そのものは事実です",
+      "zh": "关于桥名的 19 世纪浪漫传说;桥本身是史实",
+      "ko": "이름에 관한 19세기의 낭만적 전승. 다리 자체는 사실입니다"
+     },
+     "url": "https://palazzoducale.visitmuve.it/"
+    }
+   ]
+  },
+  {
+   "id": "goldoni-casa",
+   "titolo": {
+    "it": "Goldoni, figlio di Venezia",
+    "en": "Goldoni, a son of Venice",
+    "de": "Goldoni, ein Sohn Venedigs",
+    "fr": "Goldoni, un fils de Venise",
+    "es": "Goldoni, un hijo de Venecia",
+    "ru": "Гольдони, сын Венеции",
+    "ja": "ヴェネツィアの息子、ゴルドーニ",
+    "zh": "哥尔多尼,威尼斯之子",
+    "ko": "골도니, 베네치아의 아들"
+   },
+   "testo": {
+    "it": "Carlo Goldoni nacque nella casa di San Polo che oggi è museo. Rivoluzionò il teatro togliendo la maschera alla commedia e restituendo alla scena i veneziani così come si parlavano in calle. Se Casanova è l'avventura, Goldoni è il sorriso di chi ha ascoltato la città.",
+    "en": "Carlo Goldoni was born in the San Polo house that is now a museum. He remade the theatre by lifting the mask from comedy and giving the stage Venetians as they actually spoke in the street. If Casanova is adventure, Goldoni is the smile of someone who had listened to the city.",
+    "de": "Carlo Goldoni wurde in dem Haus in San Polo geboren, das heute ein Museum ist. Er erneuerte das Theater, indem er der Komödie die Maske abnahm und der Bühne Venezianer gab, wie sie auf der Straße wirklich sprachen. Wenn Casanova das Abenteuer ist, dann ist Goldoni das Lächeln dessen, der der Stadt zugehört hat.",
+    "fr": "Carlo Goldoni est né dans la maison de San Polo, aujourd'hui devenue musée. Il a renouvelé le théâtre en ôtant le masque à la comédie et en donnant à la scène des Vénitiens tels qu'ils parlaient réellement dans la rue. Si Casanova est l'aventure, Goldoni est le sourire de celui qui avait écouté la ville.",
+    "es": "Carlo Goldoni nació en la casa de San Polo que hoy es museo. Renovó el teatro quitándole la máscara a la comedia y dando a la escena venecianos tal como hablaban de verdad en la calle. Si Casanova es la aventura, Goldoni es la sonrisa de quien había escuchado a la ciudad.",
+    "ru": "Карло Гольдони родился в доме в Сан-Поло, где сегодня музей. Он обновил театр, сняв с комедии маску и выведя на сцену венецианцев такими, какими они на самом деле говорили на улице. Если Казанова — это приключение, то Гольдони — улыбка человека, умевшего слушать город.",
+    "ja": "カルロ・ゴルドーニは、現在博物館になっているサン・ポーロの家で生まれました。喜劇から仮面を外し、街で実際に話されている言葉を話すヴェネツィア人たちを舞台に上げて、演劇を作り変えました。カサノヴァが冒険なら、ゴルドーニは街の声に耳を傾けた人の微笑みです。",
+    "zh": "卡洛·哥尔多尼出生于圣波罗区的那栋房子,如今已是博物馆。他摘下喜剧的面具,让舞台上出现了街头真实说话的威尼斯人,由此革新了戏剧。如果说卡萨诺瓦代表冒险,那么哥尔多尼便是倾听过这座城市的人的微笑。",
+    "ko": "카를로 골도니는 지금은 박물관이 된 산 폴로의 집에서 태어났습니다. 그는 희극에서 가면을 벗기고, 거리에서 실제로 말하는 그대로의 베네치아 사람들을 무대에 세워 연극을 새롭게 했습니다. 카사노바가 모험이라면, 골도니는 도시에 귀를 기울였던 사람의 미소입니다."
+   },
+   "tipo": "fatto",
+   "fonti": [
+    {
+     "nome": "Casa di Carlo Goldoni, MUVE",
+     "url": "https://carlogoldoni.visitmuve.it/it/pianifica-la-tua-visita/biglietti/"
+    }
+   ]
+  }
+ ]
+}

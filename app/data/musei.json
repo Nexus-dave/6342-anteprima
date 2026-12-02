@@ -1,0 +1,318 @@
+{
+ "aggiornato": "2026-12-02",
+ "muve_visita": "https://www.visitmuve.it/visita/",
+ "muve_biglietti": "https://www.visitmuve.it/visita/biglietti/",
+ "shop": "https://muve.vivaticket.it/",
+ "shop_pass": "https://muve.vivaticket.it/ita/extsearch/museumpass",
+ "pass": {
+  "intero": 50,
+  "ridotto": 25,
+  "mesi": 6
+ },
+ "settecento": {
+  "intero": 20,
+  "ridotto": 10,
+  "mesi": 3,
+  "musei": [
+   "rezzonico",
+   "mocenigo",
+   "goldoni"
+  ],
+  "url": "https://carlogoldoni.visitmuve.it/it/pianifica-la-tua-visita/biglietti/"
+ },
+ "stagioni": {
+  "inverno": {
+   "it": "1° novembre–31 marzo (Storia Naturale: 1° ottobre–31 maggio).",
+   "en": "1 November–31 March (Natural History: 1 October–31 May).",
+   "de": "1. November–31. März (Naturhistorisches Museum: 1. Oktober–31. Mai).",
+   "fr": "1er novembre–31 mars (Histoire naturelle : 1er octobre–31 mai).",
+   "es": "1 de noviembre–31 de marzo (Historia Natural: 1 de octubre–31 de mayo).",
+   "ru": "1 ноября–31 марта (Музей естественной истории: 1 октября–31 мая).",
+   "ja": "11月1日〜3月31日(自然史博物館:10月1日〜5月31日)。",
+   "zh": "11 月 1 日至 3 月 31 日(自然史博物馆:10 月 1 日至 5 月 31 日)。",
+   "ko": "11월 1일–3월 31일(자연사 박물관: 10월 1일–5월 31일)."
+  },
+  "estate": {
+   "it": "1° aprile–31 ottobre (Storia Naturale: 1° giugno–30 settembre).",
+   "en": "1 April–31 October (Natural History: 1 June–30 September).",
+   "de": "1. April–31. Oktober (Naturhistorisches Museum: 1. Juni–30. September).",
+   "fr": "1er avril–31 octobre (Histoire naturelle : 1er juin–30 septembre).",
+   "es": "1 de abril–31 de octubre (Historia Natural: 1 de junio–30 de septiembre).",
+   "ru": "1 апреля–31 октября (Музей естественной истории: 1 июня–30 сентября).",
+   "ja": "4月1日〜10月31日(自然史博物館:6月1日〜9月30日)。",
+   "zh": "4 月 1 日至 10 月 31 日(自然史博物馆:6 月 1 日至 9 月 30 日)。",
+   "ko": "4월 1일–10월 31일(자연사 박물관: 6월 1일–9월 30일)."
+  }
+ },
+ "voci": [
+  {
+   "id": "ducale",
+   "nome": "Palazzo Ducale",
+   "gruppo": "sanmarco",
+   "inverno": "9:00–18:00",
+   "ultimo_inverno": "17:00",
+   "estate": "9:00–19:00",
+   "ultimo_estate": "18:00",
+   "chiuso": null,
+   "intero": 35,
+   "ridotto": 15,
+   "online_intero": 30,
+   "online_ridotto": 15,
+   "nota_prezzo": {
+    "it": "Biglietto unico Musei di Piazza San Marco (Ducale, Correr, Archeologico, Sale Marciane).",
+    "en": "Combined ticket for the St Mark's Square museums (Doge's Palace, Correr, Archaeological Museum, Marciana rooms).",
+    "de": "Kombiticket für die Museen am Markusplatz (Dogenpalast, Museo Correr, Archäologisches Museum, Säle der Biblioteca Marciana).",
+    "fr": "Billet combiné pour les musées de la place Saint-Marc (Palais des Doges, Correr, Musée archéologique, salles de la Marciana).",
+    "es": "Entrada combinada para los museos de la plaza de San Marcos (Palacio Ducal, Correr, Museo Arqueológico, salas de la Marciana).",
+    "ru": "Единый билет в музеи площади Сан-Марко (Дворец дожей, музей Коррер, Археологический музей, залы библиотеки Марчиана).",
+    "ja": "サン・マルコ広場の美術館・博物館共通券(ドゥカーレ宮殿、コッレール博物館、考古学博物館、マルチャーナ図書館の展示室)。",
+    "zh": "圣马可广场各博物馆通票(总督宫、科雷尔博物馆、考古博物馆、马尔恰纳图书馆展厅)。",
+    "ko": "산 마르코 광장 박물관 통합권(두칼레 궁전, 코레르 박물관, 고고학 박물관, 마르차나 도서관 전시실)."
+   },
+   "url": "https://palazzoducale.visitmuve.it/",
+   "buy": "https://muve.vivaticket.it/"
+  },
+  {
+   "id": "correr",
+   "nome": "Museo Correr",
+   "gruppo": "sanmarco",
+   "inverno": "10:00–17:00",
+   "ultimo_inverno": "16:00",
+   "estate": "10:00–18:00",
+   "ultimo_estate": "17:00",
+   "chiuso": null,
+   "intero": 35,
+   "ridotto": 15,
+   "nota_prezzo": {
+    "it": "Stesso biglietto dei Musei di Piazza San Marco.",
+    "en": "Same ticket as the St Mark's Square museums.",
+    "de": "Gleiches Ticket wie für die Museen am Markusplatz.",
+    "fr": "Même billet que pour les musées de la place Saint-Marc.",
+    "es": "La misma entrada que para los museos de la plaza de San Marcos.",
+    "ru": "Тот же билет, что и для музеев площади Сан-Марко.",
+    "ja": "サン・マルコ広場の博物館群と同じチケットです。",
+    "zh": "与圣马可广场各博物馆使用同一张票。",
+    "ko": "산 마르코 광장 박물관과 같은 티켓입니다."
+   },
+   "url": "https://correr.visitmuve.it/",
+   "buy": "https://muve.vivaticket.it/"
+  },
+  {
+   "id": "rezzonico",
+   "nome": "Ca' Rezzonico — Museo del Settecento veneziano",
+   "inverno": "10:00–17:00",
+   "estate": "10:00–18:00",
+   "chiuso": {
+    "it": "martedì",
+    "en": "Tuesday",
+    "de": "Dienstag",
+    "fr": "mardi",
+    "es": "martes",
+    "ru": "вторник",
+    "ja": "火曜日",
+    "zh": "周二",
+    "ko": "화요일"
+   },
+   "intero": 15,
+   "ridotto": 7.5,
+   "url": "https://carezzonico.visitmuve.it/",
+   "buy": "https://muve.vivaticket.it/"
+  },
+  {
+   "id": "pesaro",
+   "nome": "Ca' Pesaro — Galleria Internazionale d'Arte Moderna",
+   "inverno": "10:00–17:00",
+   "estate": "10:00–18:00",
+   "chiuso": {
+    "it": "lunedì",
+    "en": "Monday",
+    "de": "Montag",
+    "fr": "lundi",
+    "es": "lunes",
+    "ru": "понедельник",
+    "ja": "月曜日",
+    "zh": "周一",
+    "ko": "월요일"
+   },
+   "intero": 15,
+   "ridotto": 7.5,
+   "url": "https://capesaro.visitmuve.it/",
+   "buy": "https://muve.vivaticket.it/"
+  },
+  {
+   "id": "mocenigo",
+   "nome": "Palazzo Mocenigo a San Stae",
+   "inverno": "10:00–17:00",
+   "estate": "10:00–18:00",
+   "chiuso": {
+    "it": "lunedì",
+    "en": "Monday",
+    "de": "Montag",
+    "fr": "lundi",
+    "es": "lunes",
+    "ru": "понедельник",
+    "ja": "月曜日",
+    "zh": "周一",
+    "ko": "월요일"
+   },
+   "intero": 15,
+   "ridotto": 7.5,
+   "nota": {
+    "it": "Museo del tessuto, del costume e del profumo. Non è il palazzo Mocenigo di San Samuele dove soggiornò Byron.",
+    "en": "Museum of textiles, costume and perfume. This is not the Mocenigo palace at San Samuele where Byron stayed.",
+    "de": "Museum für Textilien, Kostüm und Parfüm. Nicht zu verwechseln mit dem Palazzo Mocenigo in San Samuele, in dem Byron wohnte.",
+    "fr": "Musée du textile, du costume et du parfum. Ce n'est pas le palais Mocenigo de San Samuele où Byron a séjourné.",
+    "es": "Museo del tejido, el traje y el perfume. No es el palacio Mocenigo de San Samuele donde se alojó Byron.",
+    "ru": "Музей тканей, костюма и парфюмерии. Это не дворец Мочениго в Сан-Самуэле, где жил Байрон.",
+    "ja": "織物・衣装・香水の博物館です。バイロンが滞在したサン・サムエーレのモチェニーゴ宮とは別の建物です。",
+    "zh": "纺织、服饰与香水博物馆。它不是拜伦曾下榻的圣萨穆埃莱区的莫琴尼戈宫。",
+    "ko": "직물·의상·향수 박물관입니다. 바이런이 머물렀던 산 사무엘레의 모체니고 궁전과는 다른 건물입니다."
+   },
+   "url": "https://mocenigo.visitmuve.it/",
+   "buy": "https://muve.vivaticket.it/"
+  },
+  {
+   "id": "goldoni",
+   "nome": "Casa di Carlo Goldoni",
+   "inverno": "10:00–16:00",
+   "estate": "10:00–16:00",
+   "ultimo": "15:30",
+   "chiuso": {
+    "it": "mercoledì",
+    "en": "Wednesday",
+    "de": "Mittwoch",
+    "fr": "mercredi",
+    "es": "miércoles",
+    "ru": "среда",
+    "ja": "水曜日",
+    "zh": "周三",
+    "ko": "수요일"
+   },
+   "intero": 7,
+   "ridotto": 3.5,
+   "url": "https://carlogoldoni.visitmuve.it/it/pianifica-la-tua-visita/orari/",
+   "buy": "https://carlogoldoni.visitmuve.it/it/pianifica-la-tua-visita/biglietti/"
+  },
+  {
+   "id": "vetro",
+   "nome": "Museo del Vetro, Murano",
+   "inverno": "10:00–17:00",
+   "estate": "10:00–18:00",
+   "chiuso": null,
+   "intero": 15,
+   "ridotto": 7.5,
+   "url": "https://museovetro.visitmuve.it/",
+   "buy": "https://muve.vivaticket.it/"
+  },
+  {
+   "id": "merletto",
+   "nome": "Museo del Merletto, Burano",
+   "inverno": "10:00–16:00",
+   "estate": "10:00–16:00",
+   "chiuso": {
+    "it": "lunedì",
+    "en": "Monday",
+    "de": "Montag",
+    "fr": "lundi",
+    "es": "lunes",
+    "ru": "понедельник",
+    "ja": "月曜日",
+    "zh": "周一",
+    "ko": "월요일"
+   },
+   "intero": 7,
+   "ridotto": 3.5,
+   "url": "https://museomerletto.visitmuve.it/",
+   "buy": "https://muve.vivaticket.it/"
+  },
+  {
+   "id": "naturale",
+   "nome": "Museo di Storia Naturale Giancarlo Ligabue",
+   "inverno": "09:00–17:00",
+   "ultimo_inverno": "16:00",
+   "estate": "10:00–18:00",
+   "ultimo_estate": "17:00",
+   "chiuso": {
+    "it": "lunedì",
+    "en": "Monday",
+    "de": "Montag",
+    "fr": "lundi",
+    "es": "lunes",
+    "ru": "понедельник",
+    "ja": "月曜日",
+    "zh": "周一",
+    "ko": "월요일"
+   },
+   "intero": 15,
+   "ridotto": 7.5,
+   "nota": {
+    "it": "Orario invernale dal 1° ottobre al 31 maggio; estivo dal 1° giugno al 30 settembre.",
+    "en": "Winter hours from 1 October to 31 May; summer from 1 June to 30 September.",
+    "de": "Winteröffnungszeiten vom 1. Oktober bis 31. Mai; Sommer vom 1. Juni bis 30. September.",
+    "fr": "Horaires d'hiver du 1er octobre au 31 mai ; d'été du 1er juin au 30 septembre.",
+    "es": "Horario de invierno del 1 de octubre al 31 de mayo; de verano del 1 de junio al 30 de septiembre.",
+    "ru": "Зимнее расписание — с 1 октября по 31 мая; летнее — с 1 июня по 30 сентября.",
+    "ja": "冬季の開館時間は10月1日〜5月31日、夏季は6月1日〜9月30日です。",
+    "zh": "冬季开放时间为 10 月 1 日至 5 月 31 日;夏季为 6 月 1 日至 9 月 30 日。",
+    "ko": "겨울 운영 시간은 10월 1일–5월 31일, 여름은 6월 1일–9월 30일입니다."
+   },
+   "url": "https://msnvenezia.visitmuve.it/",
+   "buy": "https://muve.vivaticket.it/"
+  },
+  {
+   "id": "fortuny",
+   "nome": "Museo Fortuny",
+   "inverno": "10:00–17:00",
+   "estate": "10:00–18:00",
+   "chiuso": {
+    "it": "martedì",
+    "en": "Tuesday",
+    "de": "Dienstag",
+    "fr": "mardi",
+    "es": "martes",
+    "ru": "вторник",
+    "ja": "火曜日",
+    "zh": "周二",
+    "ko": "화요일"
+   },
+   "intero": 15,
+   "ridotto": 7.5,
+   "url": "https://fortuny.visitmuve.it/",
+   "buy": "https://muve.vivaticket.it/"
+  },
+  {
+   "id": "guggenheim",
+   "nome": "Collezione Peggy Guggenheim",
+   "non_muve": true,
+   "inverno": "10:00–18:00",
+   "estate": "10:00–18:00",
+   "chiuso": {
+    "it": "martedì e il 25 dicembre; il 24 dicembre chiude alle 16. Biglietteria fino alle 17, ultimo ingresso 17:30 (pagina visita).",
+    "en": "Tuesday and 25 December; on 24 December it closes at 16:00. Ticket desk until 17:00, last entry 17:30 (visit page).",
+    "de": "Dienstag und 25. Dezember; am 24. Dezember schließt es um 16:00 Uhr. Kasse bis 17:00 Uhr, letzter Einlass 17:30 Uhr (siehe Besucherseite).",
+    "fr": "Mardi et 25 décembre ; le 24 décembre, fermeture à 16h00. Billetterie jusqu'à 17h00, dernière entrée à 17h30 (page de visite).",
+    "es": "Martes y 25 de diciembre; el 24 de diciembre cierra a las 16:00. Taquilla hasta las 17:00, última entrada a las 17:30 (página de visita).",
+    "ru": "Вторник и 25 декабря; 24 декабря закрывается в 16:00. Касса до 17:00, последний вход в 17:30 (страница для посетителей).",
+    "ja": "休館日:火曜と12月25日。12月24日は16:00閉館。チケット売り場は17:00まで、最終入場は17:30(見学案内ページより)。",
+    "zh": "休息日:周二和 12 月 25 日;12 月 24 日 16:00 闭馆。售票至 17:00,最晚入场 17:30(参观页面)。",
+    "ko": "휴관: 화요일과 12월 25일. 12월 24일은 16:00에 폐관합니다. 매표는 17:00까지, 마지막 입장은 17:30(관람 안내 페이지)."
+   },
+   "intero": 17,
+   "senior": 14,
+   "studenti": 9,
+   "nota_prezzo": {
+    "it": "Senior over 70: 14 €. Studenti fino a 26 anni con tessera: 9 €. Bambini fino a 10 anni e membership: gratuito.",
+    "en": "Seniors over 70: €14. Students up to 26 with a valid card: €9. Children up to 10 and members: free.",
+    "de": "Senioren über 70 Jahre: 14 €. Studierende bis 26 Jahre mit gültigem Ausweis: 9 €. Kinder bis 10 Jahre und Mitglieder: frei.",
+    "fr": "Seniors de plus de 70 ans : 14 €. Étudiants jusqu'à 26 ans avec carte valide : 9 €. Enfants jusqu'à 10 ans et membres : gratuit.",
+    "es": "Mayores de 70 años: 14 €. Estudiantes hasta 26 años con carné válido: 9 €. Niños hasta 10 años y socios: gratis.",
+    "ru": "Пенсионеры старше 70 лет: 14 €. Студенты до 26 лет с действующим удостоверением: 9 €. Дети до 10 лет и члены клуба: бесплатно.",
+    "ja": "70歳以上:€14。26歳までの学生(有効な学生証が必要):€9。10歳までの子どもと会員:無料。",
+    "zh": "70 岁以上老人:14 欧元。26 岁以下持有效证件的学生:9 欧元。10 岁以下儿童及会员:免费。",
+    "ko": "70세 이상: €14. 유효한 학생증을 가진 26세 이하 학생: €9. 10세 이하 어린이와 회원: 무료."
+   },
+   "url": "https://www.guggenheim-venice.it/it/visita/",
+   "buy": "https://ticket.guggenheim-venice.it/"
+  }
+ ]
+}

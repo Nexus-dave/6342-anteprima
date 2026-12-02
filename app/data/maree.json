@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-01T17:11",
+ "aggiornato": "2026-12-02T05:16",
  "fonte": "https://dati.venezia.it/sites/default/files/dataset/opendata/previsione.json",
  "pagina_ufficiale": "https://www.comune.venezia.it/it/content/centro-previsioni-e-segnalazioni-maree",
  "emessa": "2026-12-01T17:00",
@@ -87,7 +87,19 @@
  ],
  "livello": {
   "stazione": "Punta Salute Canal Grande",
-  "t": "2026-12-01T17:05",
-  "cm": 33
+  "t": "2026-12-02T05:10",
+  "cm": 64
+ },
+ "mose": {
+  "stato": "no",
+  "soglia_cm": 110,
+  "max_previsto_cm": 65,
+  "fonte_soglia": "https://www.comune.venezia.it/it/content/servizi-informazione-e-comunicazione",
+  "pagina_ufficiale": "https://www.comune.venezia.it/it/content/centro-previsioni-e-segnalazioni-maree",
+  "telegram": "https://t.me/CentroMareeAvvisa",
+  "telegram_bot": "https://t.me/Centromareevenezia_bot",
+  "x": "https://x.com/ICPSMVenezia",
+  "annuncio": null,
+  "nota": "La soglia 110 cm è quella ufficiale dell'allerta SMS del Centro Maree. Gli stati «annunciato» e «attivo» si registrano solo da un comunicato ufficiale (nessun feed automatico di attivazione trovato il 2/12/2026)."
  }
 }

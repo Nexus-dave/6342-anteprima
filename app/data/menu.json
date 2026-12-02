@@ -325,7 +325,12 @@
         "it": "",
         "en": "",
         "de": "",
-        "fr": ""
+        "fr": "",
+        "es": "",
+        "ru": "",
+        "ja": "",
+        "zh": "",
+        "ko": ""
        }
       },
       {
@@ -865,7 +870,12 @@
         "it": "",
         "en": "",
         "de": "",
-        "fr": ""
+        "fr": "",
+        "es": "",
+        "ru": "",
+        "ja": "",
+        "zh": "",
+        "ko": ""
        }
       },
       {
@@ -1632,7 +1642,12 @@
         "it": "",
         "en": "",
         "de": "",
-        "fr": ""
+        "fr": "",
+        "es": "",
+        "ru": "",
+        "ja": "",
+        "zh": "",
+        "ko": ""
        }
       },
       {
@@ -1645,7 +1660,12 @@
         "it": "",
         "en": "",
         "de": "",
-        "fr": ""
+        "fr": "",
+        "es": "",
+        "ru": "",
+        "ja": "",
+        "zh": "",
+        "ko": ""
        }
       },
       {
@@ -1658,7 +1678,12 @@
         "it": "",
         "en": "",
         "de": "",
-        "fr": ""
+        "fr": "",
+        "es": "",
+        "ru": "",
+        "ja": "",
+        "zh": "",
+        "ko": ""
        }
       },
       {
@@ -1671,7 +1696,12 @@
         "it": "",
         "en": "",
         "de": "",
-        "fr": ""
+        "fr": "",
+        "es": "",
+        "ru": "",
+        "ja": "",
+        "zh": "",
+        "ko": ""
        }
       },
       {
@@ -1683,12 +1713,12 @@
        "desc": {
         "it": "bitter al carciofo",
         "en": "artichoke bitter",
-        "de": "artichoke bitter",
-        "fr": "artichoke bitter",
-        "es": "bitter de alcachofa",
-        "ru": "артишоковый биттер",
+        "de": "Artischocken-Bitter",
+        "fr": "amer à l'artichaut",
+        "es": "amargo de alcachofa",
+        "ru": "горький ликёр из артишока",
         "ja": "アーティチョークのビター",
-        "zh": "洋蓟苦酒",
+        "zh": "朝鲜蓟苦味酒",
         "ko": "아티초크 비터"
        }
       },
@@ -1718,15 +1748,15 @@
         12
        ],
        "desc": {
-        "it": "",
-        "en": "Campari, antica formula",
-        "de": "Campari, alte Rezeptur",
-        "fr": "Campari, formule ancienne",
-        "es": "Campari, antica formula",
-        "ru": "Campari, antica formula",
-        "ja": "Campari、アンティカ・フォルムラ",
-        "zh": "Campari、古方",
-        "ko": "Campari, 안티카 포르물라"
+        "it": "Campari, Antica Formula",
+        "en": "Campari, Antica Formula",
+        "de": "Campari, Antica Formula",
+        "fr": "Campari, Antica Formula",
+        "es": "Campari, Antica Formula",
+        "ru": "Campari, Antica Formula",
+        "ja": "カンパリ、アンティカ・フォルムラ",
+        "zh": "Campari、Antica Formula",
+        "ko": "캄파리, 안티카 포르물라"
        },
        "tr_source": "base-menu.json"
       },
@@ -1791,8 +1821,8 @@
        "desc": {
         "it": "",
         "en": "still / sparkling",
-        "de": "still / sparkling",
-        "fr": "still / sparkling",
+        "de": "still / sprudelnd",
+        "fr": "plate / gazeuse",
         "es": "sin gas / con gas",
         "ru": "без газа / с газом",
         "ja": "スティル／スパークリング",
@@ -1808,7 +1838,12 @@
         "it": "",
         "en": "",
         "de": "",
-        "fr": ""
+        "fr": "",
+        "es": "",
+        "ru": "",
+        "ja": "",
+        "zh": "",
+        "ko": ""
        }
       },
       {
@@ -1819,7 +1854,12 @@
         "it": "",
         "en": "",
         "de": "",
-        "fr": ""
+        "fr": "",
+        "es": "",
+        "ru": "",
+        "ja": "",
+        "zh": "",
+        "ko": ""
        }
       },
       {
@@ -1830,7 +1870,12 @@
         "it": "",
         "en": "",
         "de": "",
-        "fr": ""
+        "fr": "",
+        "es": "",
+        "ru": "",
+        "ja": "",
+        "zh": "",
+        "ko": ""
        }
       },
       {
@@ -1841,7 +1886,12 @@
         "it": "",
         "en": "",
         "de": "",
-        "fr": ""
+        "fr": "",
+        "es": "",
+        "ru": "",
+        "ja": "",
+        "zh": "",
+        "ko": ""
        }
       },
       {
@@ -1936,8 +1986,8 @@
        "desc": {
         "it": "arancia, carota e limone",
         "en": "orange, carrot and lemon",
-        "de": "orange, carrot and lemon",
-        "fr": "orange, carrot and lemon",
+        "de": "Orange, Karotte und Zitrone",
+        "fr": "orange, carotte et citron",
         "es": "naranja, zanahoria y limón",
         "ru": "апельсин, морковь и лимон",
         "ja": "オレンジ、にんじん、レモン",
@@ -2041,7 +2091,12 @@
         "it": "",
         "en": "",
         "de": "",
-        "fr": ""
+        "fr": "",
+        "es": "",
+        "ru": "",
+        "ja": "",
+        "zh": "",
+        "ko": ""
        }
       },
       {
@@ -2051,8 +2106,8 @@
        "desc": {
         "it": "espresso con liquore",
         "en": "espresso with a dash of liqueur",
-        "de": "espresso with a dash of liqueur",
-        "fr": "espresso with a dash of liqueur",
+        "de": "Espresso mit einem Schuss Likör",
+        "fr": "espresso avec un trait de liqueur",
         "es": "espresso con un chorrito de licor",
         "ru": "эспрессо с каплей ликёра",
         "ja": "リキュール入りエスプレッソ",
@@ -2151,15 +2206,15 @@
        "price": "€ 15,00",
        "allergens": [],
        "desc": {
-        "it": "",
-        "en": "gin Mare, tonica mediterranea",
-        "de": "gin Mare, tonica mediterranea",
-        "fr": "gin Mare, tonica mediterranea",
-        "es": "gin Mare, tónica mediterránea",
-        "ru": "gin Mare, средиземноморский тоник",
-        "ja": "gin Mare、地中海トニック",
-        "zh": "gin Mare、地中海汤力水",
-        "ko": "gin Mare, 지중해 토닉"
+        "it": "gin Mare, tonica mediterranea",
+        "en": "Mare gin, Mediterranean tonic",
+        "de": "Gin Mare, Mediterranean Tonic",
+        "fr": "gin Mare, tonic méditerranéen",
+        "es": "ginebra Mare, tónica mediterránea",
+        "ru": "джин Mare, средиземноморский тоник",
+        "ja": "ジン「マーレ」、地中海トニック",
+        "zh": "Mare 金酒、地中海汤力水",
+        "ko": "마레 진, 지중해 토닉"
        }
       },
       {
@@ -2167,15 +2222,15 @@
        "price": "€ 15,00",
        "allergens": [],
        "desc": {
-        "it": "",
-        "en": "gin Hendrick’s, tonica Indian",
-        "de": "gin Hendrick’s, tonica Indian",
-        "fr": "gin Hendrick’s, tonica Indian",
-        "es": "gin Hendrick’s, tónica Indian",
-        "ru": "gin Hendrick’s, тоник Indian",
-        "ja": "gin Hendrick’s、インディアントニック",
-        "zh": "gin Hendrick’s、印度汤力水",
-        "ko": "gin Hendrick’s, 인디언 토닉"
+        "it": "gin Hendrick’s, tonica Indian",
+        "en": "Hendrick’s gin, Indian tonic",
+        "de": "Hendrick’s Gin, Indian Tonic",
+        "fr": "gin Hendrick’s, tonic indien",
+        "es": "ginebra Hendrick’s, tónica Indian",
+        "ru": "джин Hendrick’s, индиан-тоник",
+        "ja": "ジン「ヘンドリックス」、インディアン・トニック",
+        "zh": "Hendrick’s 金酒、印度汤力水",
+        "ko": "헨드릭스 진, 인디언 토닉"
        }
       },
       {
@@ -2183,15 +2238,15 @@
        "price": "€ 15,00",
        "allergens": [],
        "desc": {
-        "it": "",
-        "en": "vodka Grey Goose, tonica mediterranea",
-        "de": "vodka Grey Goose, tonica mediterranea",
-        "fr": "vodka Grey Goose, tonica mediterranea",
+        "it": "vodka Grey Goose, tonica mediterranea",
+        "en": "Grey Goose vodka, Mediterranean tonic",
+        "de": "Grey Goose Wodka, Mediterranean Tonic",
+        "fr": "vodka Grey Goose, tonic méditerranéen",
         "es": "vodka Grey Goose, tónica mediterránea",
-        "ru": "vodka Grey Goose, средиземноморский тоник",
-        "ja": "vodka Grey Goose、地中海トニック",
-        "zh": "vodka Grey Goose、地中海汤力水",
-        "ko": "vodka Grey Goose, 지중해 토닉"
+        "ru": "водка Grey Goose, средиземноморский тоник",
+        "ja": "ウォッカ「グレイグース」、地中海トニック",
+        "zh": "Grey Goose 伏特加、地中海汤力水",
+        "ko": "그레이 구스 보드카, 지중해 토닉"
        }
       },
       {
@@ -2199,15 +2254,15 @@
        "price": "€ 15,00",
        "allergens": [],
        "desc": {
-        "it": "",
-        "en": "gin Poli, tonica mediterranea",
-        "de": "gin Poli, tonica mediterranea",
-        "fr": "gin Poli, tonica mediterranea",
-        "es": "gin Poli, tónica mediterránea",
-        "ru": "gin Poli, средиземноморский тоник",
-        "ja": "gin Poli、地中海トニック",
-        "zh": "gin Poli、地中海汤力水",
-        "ko": "gin Poli, 지중해 토닉"
+        "it": "gin Poli, tonica mediterranea",
+        "en": "Poli gin, Mediterranean tonic",
+        "de": "Poli Gin, Mediterranean Tonic",
+        "fr": "gin Poli, tonic méditerranéen",
+        "es": "ginebra Poli, tónica mediterránea",
+        "ru": "джин Poli, средиземноморский тоник",
+        "ja": "ジン「ポリ」、地中海トニック",
+        "zh": "Poli 金酒、地中海汤力水",
+        "ko": "폴리 진, 지중해 토닉"
        }
       },
       {
@@ -2215,15 +2270,15 @@
        "price": "€ 15,00",
        "allergens": [],
        "desc": {
-        "it": "",
-        "en": "gin Broker’s, tonica mediterranea",
-        "de": "gin Broker’s, tonica mediterranea",
-        "fr": "gin Broker’s, tonica mediterranea",
-        "es": "gin Broker’s, tónica mediterránea",
-        "ru": "gin Broker’s, средиземноморский тоник",
-        "ja": "gin Broker’s、地中海トニック",
-        "zh": "gin Broker’s、地中海汤力水",
-        "ko": "gin Broker’s, 지중해 토닉"
+        "it": "gin Broker’s, tonica mediterranea",
+        "en": "Broker’s gin, Mediterranean tonic",
+        "de": "Broker’s Gin, Mediterranean Tonic",
+        "fr": "gin Broker’s, tonic méditerranéen",
+        "es": "ginebra Broker’s, tónica mediterránea",
+        "ru": "джин Broker’s, средиземноморский тоник",
+        "ja": "ジン「ブローカーズ」、地中海トニック",
+        "zh": "Broker’s 金酒、地中海汤力水",
+        "ko": "브로커스 진, 지중해 토닉"
        }
       },
       {
@@ -2231,15 +2286,15 @@
        "price": "€ 15,00",
        "allergens": [],
        "desc": {
-        "it": "",
+        "it": "bourbon, soda, Angostura",
         "en": "bourbon, soda, Angostura",
-        "de": "bourbon, soda, Angostura",
+        "de": "Bourbon, Soda, Angostura",
         "fr": "bourbon, soda, Angostura",
         "es": "bourbon, soda, Angostura",
-        "ru": "bourbon, содовая, Angostura",
-        "ja": "bourbon、ソーダ、Angostura",
-        "zh": "bourbon、苏打水、Angostura",
-        "ko": "bourbon, 소다, Angostura"
+        "ru": "бурбон, содовая, ангостура",
+        "ja": "バーボン、ソーダ、アンゴスチュラ",
+        "zh": "波本威士忌、苏打水、安高天娜苦精",
+        "ko": "버번, 소다, 앙고스투라"
        }
       },
       {
@@ -2247,15 +2302,15 @@
        "price": "€ 15,00",
        "allergens": [],
        "desc": {
-        "it": "",
-        "en": "caffè, vodka, Kahlúa",
-        "de": "caffè, vodka, Kahlúa",
-        "fr": "caffè, vodka, Kahlúa",
+        "it": "caffè, vodka, Kahlúa",
+        "en": "coffee, vodka, Kahlúa",
+        "de": "Kaffee, Wodka, Kahlúa",
+        "fr": "café, vodka, Kahlúa",
         "es": "café, vodka, Kahlúa",
-        "ru": "кофе, vodka, Kahlúa",
-        "ja": "コーヒー、vodka、Kahlúa",
-        "zh": "咖啡、vodka、Kahlúa",
-        "ko": "커피, vodka, Kahlúa"
+        "ru": "кофе, водка, Kahlúa",
+        "ja": "コーヒー、ウォッカ、カルーア",
+        "zh": "咖啡、伏特加、Kahlúa 咖啡利口酒",
+        "ko": "커피, 보드카, 깔루아"
        }
       },
       {
@@ -2263,12 +2318,12 @@
        "price": "€ 15,00",
        "allergens": [],
        "desc": {
-        "it": "",
-        "en": "grappa barricata, zucchero, lime",
-        "de": "grappa barricata, zucchero, lime",
-        "fr": "grappa barricata, zucchero, lime",
+        "it": "grappa barricata, zucchero, lime",
+        "en": "barrel-aged grappa, sugar, lime",
+        "de": "Barrique-Grappa, Zucker, Limette",
+        "fr": "grappa vieillie en fût, sucre, citron vert",
         "es": "grappa envejecida en barrica, azúcar, lima",
-        "ru": "граппа из бочки, сахар, лайм",
+        "ru": "граппа, выдержанная в бочке, сахар, лайм",
         "ja": "樽熟成グラッパ、砂糖、ライム",
         "zh": "橡木桶陈酿格拉帕、糖、青柠",
         "ko": "오크통 숙성 그라파, 설탕, 라임"
@@ -2279,15 +2334,15 @@
        "price": "€ 15,00",
        "allergens": [],
        "desc": {
-        "it": "",
-        "en": "vodka, lime, zucchero",
-        "de": "vodka, lime, zucchero",
-        "fr": "vodka, lime, zucchero",
+        "it": "vodka, lime, zucchero",
+        "en": "vodka, lime, sugar",
+        "de": "Wodka, Limette, Zucker",
+        "fr": "vodka, citron vert, sucre",
         "es": "vodka, lima, azúcar",
-        "ru": "vodka, лайм, сахар",
-        "ja": "vodka、ライム、砂糖",
-        "zh": "vodka、青柠、糖",
-        "ko": "vodka, 라임, 설탕"
+        "ru": "водка, лайм, сахар",
+        "ja": "ウォッカ、ライム、砂糖",
+        "zh": "伏特加、青柠、糖",
+        "ko": "보드카, 라임, 설탕"
        }
       }
      ]
@@ -2329,7 +2384,12 @@
         "it": "",
         "en": "",
         "de": "",
-        "fr": ""
+        "fr": "",
+        "es": "",
+        "ru": "",
+        "ja": "",
+        "zh": "",
+        "ko": ""
        },
        "vol": "0,33 l"
       },
@@ -2343,7 +2403,12 @@
         "it": "",
         "en": "",
         "de": "",
-        "fr": ""
+        "fr": "",
+        "es": "",
+        "ru": "",
+        "ja": "",
+        "zh": "",
+        "ko": ""
        },
        "vol": "0,33 l"
       },
@@ -2663,7 +2728,9 @@
    "ru": "Цифры рядом с блюдами обозначают аллергены (Регламент ЕС 1169/2011). За информацией о веществах и продуктах, вызывающих аллергию или непереносимость, обращайтесь к персоналу — вам предоставят полную документацию.",
    "ja": "料理の横の数字は含まれるアレルゲンを示します（EU規則1169/2011）。アレルギーや不耐症の原因となる物質・食品については、スタッフにお尋ねください。詳しい資料をご用意しています。",
    "zh": "菜品旁的数字表示所含过敏原（欧盟法规1169/2011）。如需了解引起过敏或不耐受的物质或产品，请咨询服务人员，我们将提供完整资料。",
-   "ko": "요리 옆 숫자는 포함된 알레르기 유발 물질을 나타냅니다(EU 규정 1169/2011). 알레르기나 불내증을 일으키는 물질이나 제품에 대해서는 직원에게 문의하시면 전체 자료를 드립니다."
+   "ko": "요리 옆 숫자는 포함된 알레르기 유발 물질을 나타냅니다(EU 규정 1169/2011). 알레르기나 불내증을 일으키는 물질이나 제품에 대해서는 직원에게 문의하시면 전체 자료를 드립니다.",
+   "de": "Die Zahlen neben jedem Gericht kennzeichnen die enthaltenen Allergene (EU-Verordnung 1169/2011). Für Informationen zu Stoffen oder Erzeugnissen, die Allergien oder Unverträglichkeiten auslösen, fragen Sie bitte unser Personal, das Ihnen die vollständige Dokumentation zur Verfügung stellt.",
+   "fr": "Les numéros à côté de chaque plat indiquent les allergènes qu'il contient (Règlement UE 1169/2011). Pour toute information sur les substances ou produits provoquant des allergies ou intolérances, demandez à notre personnel, qui vous fournira la documentation complète."
   },
   {
    "it": "Nella nostra cucina si utilizzano tutti gli allergeni elencati: tutti i piatti possono contenerne tracce.",
@@ -2672,7 +2739,9 @@
    "ru": "Все перечисленные аллергены используются на нашей кухне: любое блюдо может содержать их следы.",
    "ja": "記載のアレルゲンはすべて当店の厨房で扱っています。どの料理にも微量が含まれる可能性があります。",
    "zh": "所列过敏原均在我们的厨房中使用：每道菜都可能含有微量。",
-   "ko": "표시된 알레르기 유발 물질은 모두 주방에서 사용합니다. 모든 요리에 미량이 포함될 수 있습니다."
+   "ko": "표시된 알레르기 유발 물질은 모두 주방에서 사용합니다. 모든 요리에 미량이 포함될 수 있습니다.",
+   "de": "Alle aufgeführten Allergene werden in unserer Küche verarbeitet: Jedes Gericht kann Spuren davon enthalten.",
+   "fr": "Tous les allergènes listés sont manipulés dans notre cuisine : chaque plat peut en contenir des traces."
   },
   {
    "it": "* In base alla disponibilità di mercato alcuni prodotti possono essere surgelati all’origine o abbattuti in loco per garantirne qualità e sicurezza. Chiedete al personale.",
@@ -2681,7 +2750,9 @@
    "ru": "* В зависимости от наличия на рынке некоторые продукты могут быть заморожены у производителя или шоковой заморозкой на месте для качества и безопасности. Уточняйте у персонала.",
    "ja": "* 市場の入荷状況により、品質と安全のため一部の食材は産地で冷凍、または店内で急速冷却している場合があります。スタッフにお尋ねください。",
    "zh": "* 视市场供应情况，部分食材可能在产地冷冻或在店内急冻，以确保品质与安全。请咨询服务人员。",
-   "ko": "* 시장 사정에 따라 품질과 안전을 위해 일부 식재료는 산지에서 냉동되었거나 매장에서 급속 냉각될 수 있습니다. 직원에게 문의하세요."
+   "ko": "* 시장 사정에 따라 품질과 안전을 위해 일부 식재료는 산지에서 냉동되었거나 매장에서 급속 냉각될 수 있습니다. 직원에게 문의하세요.",
+   "de": "* Je nach Marktverfügbarkeit können einige Produkte an der Quelle tiefgekühlt oder vor Ort schockgekühlt werden, um Qualität und Sicherheit zu gewährleisten. Bitte fragen Sie unser Personal.",
+   "fr": "* Selon la disponibilité du marché, certains produits peuvent être surgelés à la source ou refroidis rapidement sur place pour garantir qualité et sécurité. Demandez à notre personnel."
   }
  ]
 }
