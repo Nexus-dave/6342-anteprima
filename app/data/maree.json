@@ -1,24 +1,9 @@
 {
- "aggiornato": "2026-12-02T17:11",
+ "aggiornato": "2026-12-03T11:11",
  "fonte": "https://dati.venezia.it/sites/default/files/dataset/opendata/previsione.json",
  "pagina_ufficiale": "https://www.comune.venezia.it/it/content/centro-previsioni-e-segnalazioni-maree",
- "emessa": "2026-12-02T17:00",
+ "emessa": "2026-12-03T10:30",
  "estremali": [
-  {
-   "t": "2026-12-02T18:20",
-   "tipo": "max",
-   "cm": 30
-  },
-  {
-   "t": "2026-12-02T23:20",
-   "tipo": "min",
-   "cm": 0
-  },
-  {
-   "t": "2026-12-03T06:35",
-   "tipo": "max",
-   "cm": 65
-  },
   {
    "t": "2026-12-03T13:45",
    "tipo": "min",
@@ -32,12 +17,12 @@
   {
    "t": "2026-12-04T00:25",
    "tipo": "min",
-   "cm": -5
+   "cm": 5
   },
   {
    "t": "2026-12-04T07:15",
    "tipo": "max",
-   "cm": 55
+   "cm": 60
   },
   {
    "t": "2026-12-04T14:25",
@@ -47,12 +32,12 @@
   {
    "t": "2026-12-04T20:30",
    "tipo": "max",
-   "cm": 30
+   "cm": 35
   },
   {
    "t": "2026-12-05T01:25",
    "tipo": "min",
-   "cm": 0
+   "cm": 10
   },
   {
    "t": "2026-12-05T07:50",
@@ -67,12 +52,12 @@
   {
    "t": "2026-12-05T21:25",
    "tipo": "max",
-   "cm": 35
+   "cm": 40
   },
   {
    "t": "2026-12-06T02:10",
    "tipo": "min",
-   "cm": 5
+   "cm": 10
   },
   {
    "t": "2026-12-06T08:25",
@@ -82,23 +67,43 @@
   {
    "t": "2026-12-06T15:35",
    "tipo": "min",
-   "cm": -35
+   "cm": -30
   },
   {
    "t": "2026-12-06T22:10",
+   "tipo": "max",
+   "cm": 40
+  },
+  {
+   "t": "2026-12-07T02:55",
+   "tipo": "min",
+   "cm": 5
+  },
+  {
+   "t": "2026-12-07T08:55",
+   "tipo": "max",
+   "cm": 60
+  },
+  {
+   "t": "2026-12-07T16:05",
+   "tipo": "min",
+   "cm": -40
+  },
+  {
+   "t": "2026-12-07T22:50",
    "tipo": "max",
    "cm": 35
   }
  ],
  "livello": {
   "stazione": "Punta Salute Canal Grande",
-  "t": "2026-12-02T17:00",
-  "cm": 26
+  "t": "2026-12-03T11:05",
+  "cm": 18
  },
  "mose": {
   "stato": "no",
   "soglia_cm": 110,
-  "max_previsto_cm": 65,
+  "max_previsto_cm": 60,
   "fonte_soglia": "https://www.comune.venezia.it/it/content/servizi-informazione-e-comunicazione",
   "pagina_ufficiale": "https://www.comune.venezia.it/it/content/centro-previsioni-e-segnalazioni-maree",
   "telegram": "https://t.me/CentroMareeAvvisa",
