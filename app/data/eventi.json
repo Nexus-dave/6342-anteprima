@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-07",
  "fuso": "Europe/Rome",
  "nota": "Dati verificati sulle pagine ufficiali indicate in 'source'. Aggiornare con tools/aggiorna_eventi.md.",
  "eventi": [
@@ -508,161 +508,6 @@
    }
   },
   {
-   "id": "ail",
-   "cat": "musica",
-   "title": "Concerto in favore di AIL",
-   "venue": "Teatro La Fenice",
-   "area": "San Marco · Campo San Fantin",
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "note": {
-    "it": "Sale Apollinee.",
-    "en": "Sale Apollinee.",
-    "de": "Sale Apollinee.",
-    "fr": "Sale Apollinee.",
-    "es": "Sale Apollinee.",
-    "ru": "Sale Apollinee (Аполлиновы залы).",
-    "ja": "サーレ・アポッリネ(アポロの間)。",
-    "zh": "阿波罗厅(Sale Apollinee)。",
-    "ko": "살레 아폴리네(아폴로 홀)."
-   },
-   "url": "https://feniceonline.tm.vivaticket.com/biglietteria/listaEventiPub.do",
-   "source": "https://feniceonline.tm.vivaticket.com/biglietteria/listaEventiPub.do",
-   "free": false,
-   "times": [
-    "2026-12-01T20:00"
-   ],
-   "ll": [
-    45.43371,
-    12.33386
-   ],
-   "titolo": {
-    "it": "Concerto in favore di AIL",
-    "en": "Benefit concert for AIL",
-    "de": "Benefizkonzert zugunsten von AIL",
-    "fr": "Concert au profit de l'AIL",
-    "es": "Concierto a beneficio de AIL",
-    "ru": "Благотворительный концерт в пользу AIL",
-    "ja": "AIL支援のチャリティ・コンサート",
-    "zh": "AIL 慈善音乐会",
-    "ko": "AIL을 위한 자선 콘서트"
-   }
-  },
-  {
-   "id": "tasca",
-   "cat": "musica",
-   "title": "Saverio Tasca Vibes Trio",
-   "venue": "Teatro La Fenice",
-   "area": "San Marco · Campo San Fantin",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "note": {
-    "it": "Jazz nelle Sale Apollinee.",
-    "en": "Jazz in the Sale Apollinee.",
-    "de": "Jazz in den Sale Apollinee.",
-    "fr": "Du jazz dans les Sale Apollinee.",
-    "es": "Jazz en las Sale Apollinee.",
-    "ru": "Джаз в Sale Apollinee (Аполлиновы залы).",
-    "ja": "サーレ・アポッリネ(アポロの間)でのジャズ。",
-    "zh": "阿波罗厅里的爵士乐。",
-    "ko": "살레 아폴리네(아폴로 홀)에서 열리는 재즈."
-   },
-   "url": "https://feniceonline.tm.vivaticket.com/biglietteria/listaEventiPub.do",
-   "source": "https://feniceonline.tm.vivaticket.com/biglietteria/listaEventiPub.do",
-   "free": false,
-   "times": [
-    "2026-12-02T19:00"
-   ],
-   "ll": [
-    45.43371,
-    12.33386
-   ]
-  },
-  {
-   "id": "kurtag",
-   "cat": "musica",
-   "title": "György Kurtág compie 100 anni!",
-   "venue": "Teatro La Fenice",
-   "area": "San Marco · Campo San Fantin",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "note": {
-    "it": "Sale Apollinee.",
-    "en": "Sale Apollinee.",
-    "de": "Sale Apollinee.",
-    "fr": "Sale Apollinee.",
-    "es": "Sale Apollinee.",
-    "ru": "Sale Apollinee (Аполлиновы залы).",
-    "ja": "サーレ・アポッリネ(アポロの間)。",
-    "zh": "阿波罗厅(Sale Apollinee)。",
-    "ko": "살레 아폴리네(아폴로 홀)."
-   },
-   "url": "https://feniceonline.tm.vivaticket.com/biglietteria/listaEventiPub.do",
-   "source": "https://feniceonline.tm.vivaticket.com/biglietteria/listaEventiPub.do",
-   "free": false,
-   "times": [
-    "2026-12-03T20:00"
-   ],
-   "ll": [
-    45.43371,
-    12.33386
-   ],
-   "titolo": {
-    "it": "György Kurtág compie 100 anni!",
-    "en": "György Kurtág turns 100!",
-    "de": "György Kurtág wird 100!",
-    "fr": "György Kurtág fête ses 100 ans !",
-    "es": "¡György Kurtág cumple 100 años!",
-    "ru": "Дьёрдю Куртагу — 100 лет!",
-    "ja": "ジェルジ・クルターグ、100歳に!",
-    "zh": "捷尔吉·库尔塔格迎来百岁!",
-    "ko": "죄르지 쿠르타그, 100세를 맞다!"
-   }
-  },
-  {
-   "id": "ioffe",
-   "cat": "musica",
-   "title": "Concerto · dir. Alevtina Ioffe",
-   "venue": "Teatro La Fenice",
-   "area": "San Marco · Campo San Fantin",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "note": {
-    "it": "Čajkovskij (Capriccio italiano, Mozartiana) e Rachmaninov, Sinfonia n. 3.",
-    "en": "Tchaikovsky (Capriccio italien, Mozartiana) and Rachmaninoff's Symphony No. 3.",
-    "de": "Tschaikowsky (Capriccio italien, Mozartiana) und Rachmaninows Sinfonie Nr. 3.",
-    "fr": "Tchaïkovski (Capriccio italien, Mozartiana) et la Symphonie no 3 de Rachmaninov.",
-    "es": "Chaikovski (Capriccio italien, Mozartiana) y la Sinfonía n.º 3 de Rajmáninov.",
-    "ru": "Чайковский («Итальянское каприччио», «Моцартиана») и Третья симфония Рахманинова.",
-    "ja": "チャイコフスキー(『イタリア奇想曲』『モーツァルティアーナ』)とラフマニノフの交響曲第3番。",
-    "zh": "柴可夫斯基(《意大利随想曲》《莫扎特组曲》)与拉赫玛尼诺夫第三交响曲。",
-    "ko": "차이콥스키(〈이탈리아 기상곡〉, 〈모차르티아나〉)와 라흐마니노프 교향곡 3번."
-   },
-   "url": "https://www.teatrolafenice.it/event/alevtinaiofferachmaninovtchaikovsky/",
-   "source": "https://www.teatrolafenice.it/event/alevtinaiofferachmaninovtchaikovsky/",
-   "free": false,
-   "times": [
-    "2026-12-04T20:00",
-    "2026-12-05T17:00",
-    "2026-12-06T17:00"
-   ],
-   "ll": [
-    45.43371,
-    12.33386
-   ],
-   "titolo": {
-    "it": "Concerto · dir. Alevtina Ioffe",
-    "en": "Concert · cond. Alevtina Ioffe",
-    "de": "Konzert · Leitung: Alevtina Ioffe",
-    "fr": "Concert · dir. Alevtina Ioffe",
-    "es": "Concierto · dir. Alevtina Ioffe",
-    "ru": "Концерт · дирижёр Алевтина Иоффе",
-    "ja": "コンサート · 指揮:アレフチーナ・イオッフェ",
-    "zh": "音乐会 · 指挥:阿列芙蒂娜·约菲",
-    "ko": "콘서트 · 지휘 알레프티나 이오페"
-   }
-  },
-  {
    "id": "etoiles",
    "cat": "danza",
    "title": "Les Étoiles – gala internazionale di danza",
@@ -1002,126 +847,6 @@
    }
   },
   {
-   "id": "santamarta",
-   "cat": "festa",
-   "title": "Albero di Santa Marta con i Joy Singers",
-   "venue": "Santa Marta",
-   "area": "Dorsoduro · San Basilio",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "note": {
-    "it": "Accensione dell'albero dalle 17.",
-    "en": "Tree lighting from 5 pm.",
-    "de": "Weihnachtsbaum-Beleuchtung ab 17 Uhr.",
-    "fr": "Illumination du sapin à partir de 17h.",
-    "es": "Encendido del árbol desde las 17:00.",
-    "ru": "Зажжение ёлки с 17:00.",
-    "ja": "ツリーの点灯は17時から。",
-    "zh": "圣诞树 17:00 起点亮。",
-    "ko": "트리 점등은 오후 5시부터."
-   },
-   "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
-   "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
-   "free": true,
-   "times": [
-    "2026-12-03T17:00"
-   ],
-   "ll": [
-    45.43353,
-    12.31125
-   ],
-   "titolo": {
-    "it": "Albero di Santa Marta con i Joy Singers",
-    "en": "Santa Marta Tree with the Joy Singers",
-    "de": "Weihnachtsbaum von Santa Marta mit den Joy Singers",
-    "fr": "Sapin de Santa Marta avec les Joy Singers",
-    "es": "Árbol de Santa Marta con los Joy Singers",
-    "ru": "Ёлка Санта-Марты с хором Joy Singers",
-    "ja": "サンタ・マルタのツリーとジョイ・シンガーズ",
-    "zh": "圣玛尔塔圣诞树与 Joy Singers 合唱团",
-    "ko": "산타 마르타의 트리와 조이 싱어즈"
-   }
-  },
-  {
-   "id": "antiquariato",
-   "cat": "festa",
-   "title": "Mercatino dell'antiquariato di Campo San Maurizio",
-   "venue": "Campo San Maurizio",
-   "area": "San Marco",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "note": {
-    "it": "Lo storico mercatino, dal 1970.",
-    "en": "The historic antiques market, since 1970.",
-    "de": "Der historische Antiquitätenmarkt, seit 1970.",
-    "fr": "Le marché historique d'antiquités, depuis 1970.",
-    "es": "El histórico mercado de antigüedades, desde 1970.",
-    "ru": "Исторический рынок антиквариата — с 1970 года.",
-    "ja": "1970年から続く、歴史あるアンティーク市。",
-    "zh": "自 1970 年延续至今的古董市集。",
-    "ko": "1970년부터 이어져 온 유서 깊은 골동품 시장."
-   },
-   "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
-   "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
-   "free": true,
-   "ll": [
-    45.43281,
-    12.33168
-   ],
-   "titolo": {
-    "it": "Mercatino dell'antiquariato di Campo San Maurizio",
-    "en": "Antiques market of Campo San Maurizio",
-    "de": "Antiquitätenmarkt am Campo San Maurizio",
-    "fr": "Marché d'antiquités du Campo San Maurizio",
-    "es": "Mercadillo de antigüedades del Campo San Maurizio",
-    "ru": "Рынок антиквариата на Кампо-Сан-Маурицио",
-    "ja": "サン・マウリツィオ広場のアンティーク市",
-    "zh": "圣毛里齐奥广场古董市集",
-    "ko": "캄포 산 마우리치오 골동품 시장"
-   }
-  },
-  {
-   "id": "burano-natale",
-   "cat": "festa",
-   "title": "Accendiamo il Natale a Burano",
-   "venue": "Burano",
-   "area": "Burano",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "note": {
-    "it": "Coro di bambini e associazioni dell'isola, dalle 17.",
-    "en": "Children's choir and island associations, from 5 pm.",
-    "de": "Kinderchor und Vereine der Insel, ab 17 Uhr.",
-    "fr": "Chorale d'enfants et associations de l'île, à partir de 17h.",
-    "es": "Coro infantil y asociaciones de la isla, desde las 17:00.",
-    "ru": "Детский хор и объединения острова, с 17:00.",
-    "ja": "子どもの合唱団と島の団体が登場。17時から。",
-    "zh": "儿童合唱团与岛上社团表演,17:00 起。",
-    "ko": "어린이 합창단과 섬 단체들이 참여합니다. 오후 5시부터."
-   },
-   "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
-   "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
-   "free": true,
-   "times": [
-    "2026-12-05T17:00"
-   ],
-   "ll": [
-    45.48453,
-    12.4187
-   ],
-   "titolo": {
-    "it": "Accendiamo il Natale a Burano",
-    "en": "Let's Light Up Christmas in Burano",
-    "de": "Weihnachten in Burano wird entzündet",
-    "fr": "Allumons Noël à Burano",
-    "es": "Encendamos la Navidad en Burano",
-    "ru": "Зажжём Рождество на Бурано",
-    "ja": "ブラーノのクリスマス点灯式",
-    "zh": "点亮布拉诺的圣诞",
-    "ko": "부라노의 크리스마스 점등"
-   }
-  },
-  {
    "id": "lido-cinema",
    "cat": "festa",
    "title": "Isola del Natale al Palazzo del Cinema",
@@ -1346,6 +1071,131 @@
     45.43897,
     12.33812
    ]
+  },
+  {
+   "id": "infinito",
+   "cat": "mostra",
+   "title": "Infinito veneziano. Da Canaletto e Guardi a Vedova e…",
+   "venue": "Galleria di Piazza San Marco (Bevilacqua La Masa)",
+   "area": "San Marco · Piazza San Marco",
+   "start": "2026-12-05",
+   "end": "2027-02-07",
+   "note": {
+    "it": "Quasi cento opere su tre secoli di pittura veneziana, dal vedutismo allo Spazialismo. Ingresso gratuito, giovedì–domenica 12–17.30.",
+    "en": "Nearly a hundred works spanning three centuries of Venetian painting, from view painting to Spatialism. Free entry, Thursday–Sunday 12–5:30 pm.",
+    "de": "Fast hundert Werke aus drei Jahrhunderten venezianischer Malerei, von der Vedutenmalerei bis zum Spazialismus. Eintritt frei, Donnerstag–Sonntag 12–17.30 Uhr.",
+    "fr": "Près de cent œuvres sur trois siècles de peinture vénitienne, du védutisme au spatialisme. Entrée gratuite, du jeudi au dimanche de 12h à 17h30.",
+    "es": "Casi cien obras que recorren tres siglos de pintura veneciana, del vedutismo al espacialismo. Entrada gratuita, de jueves a domingo de 12:00 a 17:30.",
+    "ru": "Почти сто работ, охватывающих три века венецианской живописи — от ведуты до спациализма. Вход свободный, четверг–воскресенье, 12:00–17:30.",
+    "ja": "ヴェドゥータから空間主義まで、ヴェネツィア絵画3世紀にわたる約100点を展示。入場無料、木〜日曜12:00〜17:30。",
+    "zh": "近百件作品，展现威尼斯绘画三个世纪的历程，从风景画到空间主义。免费入场，周四至周日 12:00–17:30。",
+    "ko": "베두타에서 공간주의까지 베네치아 회화 3세기를 아우르는 약 100점. 무료 입장, 목~일요일 12:00–17:30."
+   },
+   "url": "https://www.culturaveneto.it/it/cultura-tradizione/mostre/86a44fdc-ada2-4fe1-b3a3-82d7ed886066",
+   "source": "https://www.culturaveneto.it/it/cultura-tradizione/mostre/86a44fdc-ada2-4fe1-b3a3-82d7ed886066",
+   "free": true,
+   "ll": [
+    45.43398,
+    12.33721
+   ],
+   "titolo": {
+    "it": "Infinito veneziano. Da Canaletto e Guardi a Vedova e…",
+    "en": "Infinite Venice. From Canaletto and Guardi to Vedova and…",
+    "de": "Unendliches Venedig. Von Canaletto und Guardi bis Vedova und …",
+    "fr": "Venise infinie. De Canaletto et Guardi à Vedova et…",
+    "es": "Venecia infinita. De Canaletto y Guardi a Vedova y…",
+    "ru": "Бесконечная Венеция. От Каналетто и Гварди до Ведовы и…",
+    "ja": "無限のヴェネツィア ― カナレットとグァルディからヴェドヴァまで",
+    "zh": "无尽威尼斯——从卡纳莱托和瓜尔迪到韦多瓦及更多",
+    "ko": "무한한 베네치아 – 카날레토와 과르디에서 베도바까지"
+   }
+  },
+  {
+   "id": "micheluzzi",
+   "cat": "mostra",
+   "title": "Massimo Micheluzzi. A filo d'acqua",
+   "venue": "Fondazione Querini Stampalia",
+   "area": "Castello · Campo Santa Maria Formosa",
+   "start": "2026-12-13",
+   "end": "2027-01-17",
+   "note": {
+    "it": "Una ventina di opere in vetro di Murano (opus sectile) nell'Area Scarpa. Martedì–domenica 10–18; inaugurazione pubblica sabato 12 dicembre alle 19.",
+    "en": "About twenty Murano glass works (opus sectile) in the Scarpa Area. Tuesday–Sunday 10 am–6 pm; public opening Saturday 12 December at 7 pm.",
+    "de": "Rund zwanzig Werke aus Murano-Glas (Opus sectile) im Bereich Scarpa. Dienstag–Sonntag 10–18 Uhr; öffentliche Eröffnung am Samstag, 12. Dezember, um 19 Uhr.",
+    "fr": "Une vingtaine d'œuvres en verre de Murano (opus sectile) dans l'espace Scarpa. Du mardi au dimanche de 10h à 18h ; vernissage public le samedi 12 décembre à 19h.",
+    "es": "Una veintena de obras en vidrio de Murano (opus sectile) en el Área Scarpa. De martes a domingo de 10:00 a 18:00; inauguración pública el sábado 12 de diciembre a las 19:00.",
+    "ru": "Около двадцати работ из муранского стекла (opus sectile) в зоне Скарпа. Вторник–воскресенье, 10:00–18:00; открытие для публики в субботу, 12 декабря, в 19:00.",
+    "ja": "ムラーノガラスのオプス・セクティレ作品約20点をスカルパ設計の空間で展示。火〜日曜10時〜18時。12月12日(土)19時に一般公開のオープニング。",
+    "zh": "在斯卡帕设计的空间展出约二十件穆拉诺玻璃镶嵌（opus sectile）作品。周二至周日 10:00–18:00；12 月 12 日（周六）19:00 对公众开放的开幕式。",
+    "ko": "스카르파 공간에서 무라노 유리 오푸스 섹틸레 작품 약 20점 전시. 화~일요일 10–18시, 12월 12일(토) 19시 일반 공개 오프닝."
+   },
+   "url": "https://www.querinistampalia.org/it/mostre-eventi/massimo-micheluzzi-a-filo-dacqua/",
+   "source": "https://www.querinistampalia.org/it/mostre-eventi/massimo-micheluzzi-a-filo-dacqua/",
+   "free": false,
+   "ll": [
+    45.43646,
+    12.34103
+   ],
+   "titolo": {
+    "it": "Massimo Micheluzzi. A filo d'acqua",
+    "en": "Massimo Micheluzzi. At the water's edge",
+    "de": "Massimo Micheluzzi. Auf Wasserhöhe",
+    "fr": "Massimo Micheluzzi. À fleur d'eau",
+    "es": "Massimo Micheluzzi. A ras del agua",
+    "ru": "Массимо Микелуцци. У самой воды",
+    "ja": "マッシモ・ミケルッツィ「水面すれすれに」",
+    "zh": "马西莫·米凯卢齐《贴近水面》",
+    "ko": "마시모 미켈루치 「물의 가장자리에서」"
+   }
+  },
+  {
+   "id": "butterfly",
+   "cat": "musica",
+   "title": "Madama Butterfly · dir. Daniele Callegari",
+   "venue": "Teatro La Fenice",
+   "area": "San Marco · Campo San Fantin",
+   "start": "2027-01-30",
+   "end": "2027-02-09",
+   "note": {
+    "it": "Puccini, regia di Àlex Rigola, scene e costumi di Mariko Mori; nove recite nel periodo di Carnevale.",
+    "en": "Puccini, directed by Àlex Rigola, sets and costumes by Mariko Mori; nine performances during Carnival.",
+    "de": "Puccini, Regie: Àlex Rigola, Bühne und Kostüme: Mariko Mori; neun Vorstellungen während des Karnevals.",
+    "fr": "Puccini, mise en scène d'Àlex Rigola, décors et costumes de Mariko Mori ; neuf représentations pendant le Carnaval.",
+    "es": "Puccini, dirección de Àlex Rigola, escenografía y vestuario de Mariko Mori; nueve funciones durante el Carnaval.",
+    "ru": "Пуччини, режиссёр Алекс Ригола, сценография и костюмы Марико Мори; девять спектаклей в дни карнавала.",
+    "ja": "プッチーニ作品。演出はアレックス・リゴラ、美術・衣裳はマリコ・モリ。カーニバル期間中に全9公演。",
+    "zh": "普契尼作品，导演阿莱克斯·里戈拉，布景与服装森万里子；狂欢节期间共九场演出。",
+    "ko": "푸치니 작품. 연출 알렉스 리골라, 무대·의상 마리코 모리. 카니발 기간 중 총 9회 공연."
+   },
+   "url": "https://www.teatrolafenice.it/event/madamabutterflycallegari/",
+   "source": "https://www.teatrolafenice.it/event/madamabutterflycallegari/",
+   "free": false,
+   "times": [
+    "2027-01-30T19:00",
+    "2027-01-31T15:30",
+    "2027-02-02T19:00",
+    "2027-02-03T19:00",
+    "2027-02-04T19:00",
+    "2027-02-05T19:00",
+    "2027-02-06T15:30",
+    "2027-02-07T17:00",
+    "2027-02-09T19:00"
+   ],
+   "ll": [
+    45.43371,
+    12.33386
+   ],
+   "titolo": {
+    "it": "Madama Butterfly · dir. Daniele Callegari",
+    "en": "Madama Butterfly · cond. Daniele Callegari",
+    "de": "Madama Butterfly · Leitung: Daniele Callegari",
+    "fr": "Madama Butterfly · dir. Daniele Callegari",
+    "es": "Madama Butterfly · dir. Daniele Callegari",
+    "ru": "«Мадам Баттерфляй» · дирижёр Даниэле Каллегари",
+    "ja": "『蝶々夫人』 · 指揮:ダニエーレ・カッレガーリ",
+    "zh": "《蝴蝶夫人》 · 指挥:达尼埃莱·卡莱加里",
+    "ko": "《나비 부인》 · 지휘 다니엘레 칼레가리"
+   }
   }
  ]
 }
