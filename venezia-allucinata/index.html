@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Venezia, ora d'oro · NexusAI</title>
+<meta name="description" content="Un angolo di Venezia al tramonto: canali, un ponte, un campanile, e un Allucinato al remo. Trascina per guardarti intorno.">
+<meta name="theme-color" content="#1a120c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>html,body{color:#f6efe4;background:#1a120c;height:100%;margin:0}body{touch-action:none;font-family:Palatino,Iowan Old Style,Georgia,serif;overflow:hidden}#c{touch-action:none;width:100%;height:100%;display:block;position:fixed;inset:0}#gate{z-index:5;padding:max(18px, env(safe-area-inset-bottom));background:linear-gradient(#120a060d 45%,#120a06c7);place-items:end center;transition:opacity .6s,visibility 0s linear .6s;display:grid;position:fixed;inset:0}#gate.off{opacity:0;visibility:hidden;pointer-events:none}.card{text-align:center;width:min(440px,100%);padding:8px 18px 18px}h1{letter-spacing:.01em;margin:0 0 6px;font-size:34px;font-weight:500}.card p{color:#f0e2cf;margin:0 0 16px;font-size:16px;line-height:1.4}.card p span{opacity:.8;margin-top:4px;font-family:system-ui,sans-serif;font-size:13px;display:block}button{font:inherit;color:inherit}#enter{letter-spacing:.04em;color:#1a120c;cursor:pointer;background:#f4efe6;border:0;border-radius:999px;min-height:48px;padding:14px 28px;font-family:system-ui,sans-serif;font-size:16px}#quiet{cursor:pointer;color:#f6efe4;text-underline-offset:4px;background:0 0;border:0;min-height:44px;margin:12px auto 0;font-family:system-ui,sans-serif;font-size:14px;text-decoration:underline;display:block}#hud{z-index:4;top:max(10px, env(safe-area-inset-top));gap:8px;display:flex;position:fixed;right:10px}#hud button{color:#f6efe4;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);cursor:pointer;opacity:0;pointer-events:none;background:#140e0a8c;border:0;border-radius:999px;min-width:48px;min-height:48px;padding:0 14px;font-family:system-ui,sans-serif;font-size:13px;transition:opacity .4s}#hud button.on{opacity:1;pointer-events:auto}#hint,#cap,#credit{z-index:4;text-align:center;pointer-events:none;font-family:system-ui,sans-serif;position:fixed;left:0;right:0}#hint{bottom:calc(52px + env(safe-area-inset-bottom));letter-spacing:.02em;opacity:0;text-shadow:0 1px 8px #000;font-size:13px;transition:opacity .6s}#hint.on{opacity:.9}#cap{top:max(16px, env(safe-area-inset-top));text-shadow:0 2px 12px #000;font-family:Palatino,Georgia,serif;font-size:22px}#cap small{letter-spacing:.08em;text-transform:uppercase;opacity:.8;font-family:system-ui,sans-serif;font-size:12px;display:block}#credit{bottom:max(8px, env(safe-area-inset-bottom));letter-spacing:.02em;color:#f6efe4c7;text-shadow:0 1px 6px #000;font-size:11px}#err{z-index:9;color:#ffb4a8;white-space:pre-wrap;font-family:ui-monospace,monospace;font-size:12px;position:fixed;bottom:40px;left:12px;right:12px}</style>
+  <script type="module" crossorigin src="./assets/index-vR2mM04M.js"></script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud">
+  <button id="tour" aria-pressed="true"><span>Tour</span></button>
+  <button id="snd" aria-pressed="false" title="Suono">Suono</button>
+</div>
+<div id="cap" hidden></div>
+<p id="hint"></p>
+<p id="credit">NexusAI · acqua da Techartist · personaggio ispirato a Gli Allucinati di Mister Clay</p>
+<div id="gate">
+  <div class="card">
+    <h1>Venezia, ora d'oro</h1>
+    <p>Un Allucinato rema nel canale, all'ora in cui la pietra diventa miele.
+      <span>An Allucinato rows the canal at golden hour. Tap to begin.</span></p>
+    <button id="enter" type="button">Tocca per entrare</button>
+    <button id="quiet" type="button">Senza suono · Without sound</button>
+  </div>
+</div>
+<pre id="err" hidden></pre>
+</body>
+</html>
