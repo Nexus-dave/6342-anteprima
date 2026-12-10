@@ -1,29 +1,9 @@
 {
- "aggiornato": "2026-12-09T17:10",
+ "aggiornato": "2026-12-10T11:19",
  "fonte": "https://dati.venezia.it/sites/default/files/dataset/opendata/previsione.json",
  "pagina_ufficiale": "https://www.comune.venezia.it/it/content/centro-previsioni-e-segnalazioni-maree",
- "emessa": "2026-12-09T17:00",
+ "emessa": "2026-12-10T10:30",
  "estremali": [
-  {
-   "t": "2026-12-09T17:10",
-   "tipo": "min",
-   "cm": -30
-  },
-  {
-   "t": "2026-12-10T00:05",
-   "tipo": "max",
-   "cm": 55
-  },
-  {
-   "t": "2026-12-10T04:40",
-   "tipo": "min",
-   "cm": 20
-  },
-  {
-   "t": "2026-12-10T10:20",
-   "tipo": "max",
-   "cm": 70
-  },
   {
    "t": "2026-12-10T17:35",
    "tipo": "min",
@@ -92,8 +72,8 @@
  ],
  "livello": {
   "stazione": "Punta Salute Canal Grande",
-  "t": "2026-12-09T17:05",
-  "cm": -28
+  "t": "2026-12-10T11:10",
+  "cm": 69
  },
  "mose": {
   "stato": "no",
