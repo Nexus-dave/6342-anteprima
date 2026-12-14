@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "fuso": "Europe/Rome",
  "nota": "Dati verificati sulle pagine ufficiali indicate in 'source'. Aggiornare con tools/aggiorna_eventi.md.",
  "eventi": [
@@ -508,48 +508,6 @@
    }
   },
   {
-   "id": "etoiles",
-   "cat": "danza",
-   "title": "Les Étoiles – gala internazionale di danza",
-   "venue": "Teatro La Fenice",
-   "area": "San Marco · Campo San Fantin",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "note": {
-    "it": "Étoiles del Royal Ballet e non solo, con l'Orchestra della Fenice.",
-    "en": "Stars of the Royal Ballet and more, with La Fenice Orchestra.",
-    "de": "Stars des Royal Ballet und weitere Gäste, mit dem Orchester des La Fenice.",
-    "fr": "Des étoiles du Royal Ballet et d'autres artistes, avec l'Orchestre de La Fenice.",
-    "es": "Estrellas del Royal Ballet y más, con la Orquesta del Teatro La Fenice.",
-    "ru": "Звёзды Королевского балета и не только, с оркестром театра «Ла Фениче».",
-    "ja": "ロイヤル・バレエのスターたちほか、フェニーチェ劇場管弦楽団と共演。",
-    "zh": "皇家芭蕾舞团的明星等演出者,携凤凰歌剧院管弦乐团同台。",
-    "ko": "로열 발레단의 스타들과 그 밖의 출연진, 라 페니체 오케스트라와 함께."
-   },
-   "url": "https://www.teatrolafenice.it/nuova-stagione-2026-2027/",
-   "source": "https://www.teatrolafenice.it/wp-content/uploads/2026/11/pds-generale-fenice-26-27_web.pdf",
-   "free": false,
-   "times": [
-    "2026-12-12T19:00",
-    "2026-12-13T15:30"
-   ],
-   "ll": [
-    45.43371,
-    12.33386
-   ],
-   "titolo": {
-    "it": "Les Étoiles – gala internazionale di danza",
-    "en": "Les Étoiles – international dance gala",
-    "de": "Les Étoiles – internationale Tanzgala",
-    "fr": "Les Étoiles – gala international de danse",
-    "es": "Les Étoiles – gala internacional de danza",
-    "ru": "Les Étoiles — международный гала-концерт балета",
-    "ja": "レ・エトワール ― 国際ダンス・ガラ",
-    "zh": "Les Étoiles——国际舞蹈盛典",
-    "ko": "레 에투알 – 국제 무용 갈라"
-   }
-  },
-  {
    "id": "natale-marciana",
    "cat": "musica",
    "title": "Concerto di Natale · Cappella Marciana",
@@ -847,119 +805,6 @@
    }
   },
   {
-   "id": "lido-cinema",
-   "cat": "festa",
-   "title": "Isola del Natale al Palazzo del Cinema",
-   "venue": "Palazzo del Cinema",
-   "area": "Lido",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "note": {
-    "it": "Concerti, laboratori, Casa di Babbo Natale.",
-    "en": "Concerts, workshops, Santa's House.",
-    "de": "Konzerte, Workshops, Haus des Weihnachtsmanns.",
-    "fr": "Concerts, ateliers, Maison du Père Noël.",
-    "es": "Conciertos, talleres, Casa de Papá Noel.",
-    "ru": "Концерты, мастер-классы, Дом Деда Мороза.",
-    "ja": "コンサート、ワークショップ、サンタクロースの家。",
-    "zh": "音乐会、工作坊和圣诞老人小屋。",
-    "ko": "콘서트, 워크숍, 산타의 집."
-   },
-   "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
-   "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
-   "free": false,
-   "ll": [
-    45.40588,
-    12.36708
-   ],
-   "titolo": {
-    "it": "Isola del Natale al Palazzo del Cinema",
-    "en": "Christmas Island at the Palazzo del Cinema",
-    "de": "Weihnachtsinsel am Palazzo del Cinema",
-    "fr": "L'île de Noël au Palazzo del Cinema",
-    "es": "Isla de Navidad en el Palazzo del Cinema",
-    "ru": "Рождественский остров у Дворца кино (Palazzo del Cinema)",
-    "ja": "パラッツォ・デル・チネマのクリスマス・アイランド",
-    "zh": "电影宫(Palazzo del Cinema)圣诞岛",
-    "ko": "팔라초 델 치네마의 크리스마스 아일랜드"
-   }
-  },
-  {
-   "id": "sansimeon",
-   "cat": "festa",
-   "title": "Festa di Natale in Campo San Simeon Grande",
-   "venue": "Campo San Simeon Grande",
-   "area": "Santa Croce",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "note": {
-    "it": "Laboratori per bambini, artigianato e due concerti serali.",
-    "en": "Kids' workshops, crafts and two evening concerts.",
-    "de": "Workshops für Kinder, Kunsthandwerk und zwei Abendkonzerte.",
-    "fr": "Ateliers pour enfants, artisanat et deux concerts en soirée.",
-    "es": "Talleres infantiles, artesanía y dos conciertos nocturnos.",
-    "ru": "Детские мастер-классы, ремёсла и два вечерних концерта.",
-    "ja": "子ども向けワークショップ、クラフト、夜のコンサート2回。",
-    "zh": "儿童工作坊、手工艺以及两场夜间音乐会。",
-    "ko": "어린이 워크숍, 수공예, 저녁 콘서트 두 차례."
-   },
-   "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
-   "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
-   "free": true,
-   "ll": [
-    45.44109,
-    12.32411
-   ],
-   "titolo": {
-    "it": "Festa di Natale in Campo San Simeon Grande",
-    "en": "Christmas Party in Campo San Simeon Grande",
-    "de": "Weihnachtsfest auf dem Campo San Simeon Grande",
-    "fr": "Fête de Noël au Campo San Simeon Grande",
-    "es": "Fiesta de Navidad en el Campo San Simeon Grande",
-    "ru": "Рождественский праздник на Кампо-Сан-Симеон-Гранде",
-    "ja": "サン・シメオン・グランデ広場のクリスマス・パーティー",
-    "zh": "圣西梅翁大广场圣诞庆典",
-    "ko": "캄포 산 시메온 그란데의 크리스마스 파티"
-   }
-  },
-  {
-   "id": "corsa-babbi",
-   "cat": "festa",
-   "title": "Corsa dei Babbi Natale (5 km)",
-   "venue": "Campo San Giacomo dell'Orio",
-   "area": "Santa Croce",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "note": {
-    "it": "Partenza alle 9 da Campo San Giacomo dell'Orio.",
-    "en": "Starts 9 am from Campo San Giacomo dell'Orio.",
-    "de": "Start um 9 Uhr am Campo San Giacomo dell'Orio.",
-    "fr": "Départ à 9h du Campo San Giacomo dell'Orio.",
-    "es": "Salida a las 9:00 desde el Campo San Giacomo dell'Orio.",
-    "ru": "Старт в 9:00 от Кампо-Сан-Джакомо-дель-Орио.",
-    "ja": "朝9時、サン・ジャコモ・デッロリオ広場から出発します。",
-    "zh": "上午 9 点从 San Giacomo dell'Orio 广场出发。",
-    "ko": "오전 9시 캄포 산 자코모 델로리오에서 출발합니다."
-   },
-   "url": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
-   "source": "https://live.comune.venezia.it/it/2026/11/natale-2026-venezia-e-mestre-si-accendono-di-festa-luminarie-alberi-mercatini-pattinaggio-e",
-   "free": false,
-   "times": [
-    "2026-12-13T09:00"
-   ],
-   "titolo": {
-    "it": "Corsa dei Babbi Natale (5 km)",
-    "en": "Santa Claus Run (5 km)",
-    "de": "Weihnachtsmann-Lauf (5 km)",
-    "fr": "Course des Pères Noël (5 km)",
-    "es": "Carrera de los Papás Noel (5 km)",
-    "ru": "Забег Дедов Морозов (5 км)",
-    "ja": "サンタクロース・ラン(5km)",
-    "zh": "圣诞老人跑(5 公里)",
-    "ko": "산타클로스 달리기(5km)"
-   }
-  },
-  {
    "id": "corteo-babbi",
    "cat": "festa",
    "title": "Corteo acqueo dei Babbi Natale",
@@ -1196,6 +1041,35 @@
     "zh": "《蝴蝶夫人》 · 指挥:达尼埃莱·卡莱加里",
     "ko": "《나비 부인》 · 지휘 다니엘레 칼레가리"
    }
+  },
+  {
+   "id": "befane",
+   "cat": "festa",
+   "title": "46ª Regata delle Befane",
+   "venue": "Canal Grande · Ponte di Rialto",
+   "area": "San Polo · Rialto",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "end_approx": false,
+   "note": {
+    "it": "Vogatori travestiti da Befana in gara lungo il Canal Grande fino a Rialto, dove pende la calza gigante.",
+    "en": "Rowers dressed as Befana witches race along the Grand Canal to Rialto, where the giant stocking hangs.",
+    "de": "Als Befana verkleidete Ruderer rudern auf dem Canal Grande bis Rialto, wo der riesige Strumpf hängt.",
+    "fr": "Des rameurs déguisés en Befana font la course sur le Grand Canal jusqu'au Rialto, où pend le bas géant.",
+    "es": "Remeros disfrazados de Befana compiten por el Gran Canal hasta Rialto, donde cuelga la media gigante.",
+    "ru": "Гребцы в костюмах Бефаны состязаются на Гранд-канале до Риальто, где подвешен гигантский чулок.",
+    "ja": "ベファーナに扮した漕ぎ手が大運河をリアルト橋まで競い、橋の下に巨大な靴下が吊るされます。",
+    "zh": "扮成贝法娜女巫的桨手在大运河上竞速直至里亚尔托桥，桥下悬挂着巨型长袜。",
+    "ko": "베파나로 분장한 조정 선수들이 대운하를 따라 리알토까지 경주하며, 거대한 양말이 걸립니다."
+   },
+   "url": "https://live.comune.venezia.it/it/2026/12/venezia-accende-il-capodanno-fuochi-sul-bacino-san-marco-e-festa-anni-90-piazza-ferretto",
+   "source": "https://live.comune.venezia.it/it/2026/12/venezia-accende-il-capodanno-fuochi-sul-bacino-san-marco-e-festa-anni-90-piazza-ferretto",
+   "free": true,
+   "highlight": false,
+   "ll": [
+    45.438,
+    12.3359
+   ]
   }
  ]
 }
