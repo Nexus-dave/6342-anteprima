@@ -5,8 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Spaghetteria 6342 a le Tole · Pasta fresca e pizza a Venezia, musica dal vivo ogni sera</title>
 <meta name="description" content="Spaghetteria e pizzeria in Barbaria de le Tole, Castello 6342, Venezia. Pasta fresca fatta in casa, pizza e musica dal vivo ogni sera. Aperti tutti i giorni. Prenota su TheFork.">
-<!-- BOZZA: togliere noindex alla pubblicazione -->
-<meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://www.6342aletole.it/">
 <link rel="alternate" hreflang="it" href="https://www.6342aletole.it/">
 <link rel="alternate" hreflang="en" href="https://www.6342aletole.it/en/">
@@ -116,8 +114,9 @@ d.setAttribute('data-intro',(q.get('intro')==='0'||q.get('statico')==='1')?'stat
  ]
 }
 </script>
+<link rel="stylesheet" href="assets/css/unificato.css">
 </head>
-<body class="home">
+<body class="home" data-page="home">
 <div class="apertura" id="apertura">
 <video class="apertura-video" id="apertura-video" muted autoplay playsinline preload="auto" disablepictureinpicture src="assets/video/spiga-apertura.mp4" aria-hidden="true"></video>
 <svg class="spiga6" data-manual aria-hidden="true" focusable="false" viewBox="0 0 1460 910">
@@ -176,16 +175,13 @@ d.setAttribute('data-intro',(q.get('intro')==='0'||q.get('statico')==='1')?'stat
 </div>
 <a class="skip-link" href="#storia">Vai al contenuto</a>
 
-<header class="topbar">
- <a class="tb-mark" href="#hero" aria-label="6342 a le Tole, inizio pagina">6342</a>
- <nav class="tb-nav" aria-label="Capitoli">
-  <a href="#storia">Storia</a><a href="#pasta">Pasta</a><a href="#cucina">Cucina</a><a href="#musica">Musica</a><a href="#sala">Sala</a>
- </nav>
- <div class="tb-right">
+<header class="topbar site-head" id="site-head">
+ <a class="site-logo" href="index.html"><img src="assets/img/brand/logo-6342-oro-480.webp" width="58" height="37" alt="6342 a le Tole"></a>
+ <nav class="site-nav" id="site-nav" aria-label="Sezioni del sito"><a href="index.html" aria-current="page">Ristorante</a><a href="menu.html">Menù</a><a href="venezia-oggi.html">Venezia oggi</a><a href="eventi.html">Eventi</a><a href="mappa.html">Mappa</a><a href="numeri.html">Numeri utili</a><a href="gioco.html">Pizza-Man</a></nav>
+ <div class="site-tools">
   <nav class="lang-sel" aria-label="Lingua"><a href="index.html" hreflang="it" lang="it" title="Italiano" aria-current="page">IT</a><a href="en/index.html" hreflang="en" lang="en" title="English">EN</a><a href="de/index.html" hreflang="de" lang="de" title="Deutsch">DE</a><a href="fr/index.html" hreflang="fr" lang="fr" title="Français">FR</a></nav>
-  <a class="tb-gioco" href="gioco.html">Gioco</a>
-  <a class="tb-menu" href="menu.html">Menù</a>
-  <a class="tb-ig" href="https://www.instagram.com/spaghetteria6342aletole/" target="_blank" rel="noopener" aria-label="Instagram spaghetteria6342aletole"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg></a>
+  <a class="site-ig" href="https://www.instagram.com/spaghetteria6342aletole/" target="_blank" rel="noopener" aria-label="Instagram spaghetteria6342aletole"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg></a>
+  <button class="site-burger" id="site-burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Apri il menu"><span></span></button>
  </div>
 </header>
 
@@ -320,6 +316,25 @@ d.setAttribute('data-intro',(q.get('intro')==='0'||q.get('statico')==='1')?'stat
    </div>
   </section>
 
+  
+  <section class="home-oggi" id="venezia-oggi" aria-labelledby="t-home-oggi">
+   <div class="home-oggi-inner">
+    <p class="kicker">Guida di Venezia</p>
+    <h2 id="t-home-oggi">Venezia, <em>oggi.</em></h2>
+    <p class="guida-lead">Marea, contributo di accesso e l'agenda della città, nello stesso sito del ristorante.</p>
+    <div class="home-oggi-grid">
+     <section class="panel" aria-labelledby="t-home-tide"><h2 id="t-home-tide">Marea</h2><div id="home-tide"></div></section>
+     <section class="panel" aria-labelledby="t-home-cda"><h2 id="t-home-cda">Contributo di accesso</h2><div id="home-cda"></div></section>
+    </div>
+    <div class="more-row">
+     <a class="btn btn-oro" href="venezia-oggi.html">Venezia oggi</a>
+     <a class="btn btn-linea" href="eventi.html">Eventi</a>
+     <a class="btn btn-linea" href="mappa.html">Mappa</a>
+     <a class="btn btn-linea" href="numeri.html">Numeri utili</a>
+    </div>
+   </div>
+  </section>
+
   <section class="finale" aria-labelledby="t-finale">
    <p class="kicker">Barbaria de le Tole · Castello 6342</p>
    <h2 id="t-finale">Il tavolo <em>è pronto.</em></h2>
@@ -338,6 +353,7 @@ d.setAttribute('data-intro',(q.get('intro')==='0'||q.get('statico')==='1')?'stat
     <div class="carta-cta">
      <a class="btn btn-inchiostro" href="menu.html#pasta">Menù Pasta</a>
      <a class="btn btn-linea-scura" href="menu.html#pizza">Menù Pizza</a>
+     <a class="btn btn-linea-scura" href="venezia-oggi.html">Venezia oggi</a>
      <a class="btn btn-linea-scura" href="gioco.html">Gioco</a>
     </div>
    </div>
@@ -396,5 +412,7 @@ d.setAttribute('data-intro',(q.get('intro')==='0'||q.get('statico')==='1')?'stat
 </div>
 
 <dialog id="lightbox" aria-label="Foto ingrandita"><figure><img alt=""><figcaption></figcaption></figure></dialog>
+<script defer src="assets/js/nav.js"></script>
+<script defer src="assets/js/guida.js"></script>
 </body>
 </html>
