@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-21",
+  "aggiornato": "2026-12-28",
   "fuso": "Europe/Rome",
   "nota": "Dati verificati sulle pagine ufficiali indicate in 'source'. Aggiornare con tools/aggiorna_eventi.md.",
   "eventi": [
@@ -337,8 +337,8 @@
       "title": "BABEL – Marco Toso Borella",
       "venue": "Museo del Vetro",
       "area": "Murano",
-      "start": null,
-      "end": "2027-03-31",
+      "start": "2026-06-12",
+      "end": "2027-03-30",
       "note": {
         "it": "Opere incise su foglia d'oro applicata al vetro. Fino a marzo 2027.",
         "en": "Works engraved on gold leaf applied to glass. Until March 2027.",
@@ -351,9 +351,9 @@
         "ko": "유리에 입힌 금박에 새긴 작품들. 2027년 3월까지."
       },
       "url": "https://www.visitmuve.it/it/mostre/",
-      "source": "https://www.visitmuve.it/wp-content/uploads/2026/08/Autunno-2026.html",
+      "source": "https://museovetro.visitmuve.it/mostra/babel/",
       "free": false,
-      "end_approx": true,
+      "end_approx": false,
       "ll": [
         45.45662,
         12.35689
