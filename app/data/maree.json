@@ -1,24 +1,9 @@
 {
- "aggiornato": "2026-12-28T17:21",
+ "aggiornato": "2026-12-29T11:16",
  "fonte": "https://dati.venezia.it/sites/default/files/dataset/opendata/previsione.json",
  "pagina_ufficiale": "https://www.comune.venezia.it/it/content/centro-previsioni-e-segnalazioni-maree",
- "emessa": "2026-12-28T17:00",
+ "emessa": "2026-12-29T10:30",
  "estremali": [
-  {
-   "t": "2026-12-28T19:40",
-   "tipo": "min",
-   "cm": -15
-  },
-  {
-   "t": "2026-12-29T02:45",
-   "tipo": "max",
-   "cm": 75
-  },
-  {
-   "t": "2026-12-29T08:45",
-   "tipo": "min",
-   "cm": 25
-  },
   {
    "t": "2026-12-29T13:40",
    "tipo": "max",
@@ -27,7 +12,7 @@
   {
    "t": "2026-12-29T20:15",
    "tipo": "min",
-   "cm": -5
+   "cm": 0
   },
   {
    "t": "2026-12-30T03:30",
@@ -37,12 +22,12 @@
   {
    "t": "2026-12-30T10:05",
    "tipo": "min",
-   "cm": 25
+   "cm": 20
   },
   {
    "t": "2026-12-30T14:45",
    "tipo": "max",
-   "cm": 40
+   "cm": 45
   },
   {
    "t": "2026-12-30T20:50",
@@ -55,19 +40,19 @@
    "cm": 80
   },
   {
-   "t": "2026-12-31T11:45",
+   "t": "2026-12-31T10:50",
    "tipo": "min",
-   "cm": 35
+   "cm": 40
   },
   {
    "t": "2026-12-31T16:30",
    "tipo": "max",
-   "cm": 55
+   "cm": 60
   },
   {
    "t": "2026-12-31T21:35",
    "tipo": "min",
-   "cm": 40
+   "cm": 45
   },
   {
    "t": "2027-01-01T05:10",
@@ -85,20 +70,30 @@
    "cm": 50
   },
   {
-   "t": "2027-01-01T22:35",
+   "t": "2027-01-01T21:40",
    "tipo": "min",
    "cm": 45
+  },
+  {
+   "t": "2027-01-02T06:10",
+   "tipo": "max",
+   "cm": 95
+  },
+  {
+   "t": "2027-01-02T14:10",
+   "tipo": "min",
+   "cm": 25
   }
  ],
  "livello": {
   "stazione": "Punta Salute Canal Grande",
-  "t": "2026-12-28T17:10",
-  "cm": 10
+  "t": "2026-12-29T11:10",
+  "cm": 34
  },
  "mose": {
   "stato": "no",
   "soglia_cm": 110,
-  "max_previsto_cm": 80,
+  "max_previsto_cm": 95,
   "fonte_soglia": "https://www.comune.venezia.it/it/content/servizi-informazione-e-comunicazione",
   "pagina_ufficiale": "https://www.comune.venezia.it/it/content/centro-previsioni-e-segnalazioni-maree",
   "telegram": "https://t.me/CentroMareeAvvisa",
