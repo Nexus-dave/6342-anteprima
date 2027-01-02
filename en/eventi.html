@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-base="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Events in Venice · 6342 a le Tole</title>
+<meta name="description" content="Exhibitions, concerts, dance and festivals in Venice, with date and category filters, details, calendar and sharing.">
+<link rel="canonical" href="https://www.6342aletole.it/en/eventi.html">
+<link rel="alternate" hreflang="it" href="https://www.6342aletole.it/eventi.html">
+<link rel="alternate" hreflang="en" href="https://www.6342aletole.it/en/eventi.html">
+<link rel="alternate" hreflang="de" href="https://www.6342aletole.it/de/eventi.html">
+<link rel="alternate" hreflang="fr" href="https://www.6342aletole.it/fr/eventi.html">
+<link rel="alternate" hreflang="x-default" href="https://www.6342aletole.it/eventi.html">
+<meta name="theme-color" content="#161310">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spaghetteria 6342 a le Tole">
+<meta property="og:title" content="Events in Venice · 6342 a le Tole">
+<meta property="og:description" content="Exhibitions, concerts, dance and festivals in Venice, with date and category filters, details, calendar and sharing.">
+<meta property="og:url" content="https://www.6342aletole.it/en/eventi.html">
+<meta property="og:image" content="https://www.6342aletole.it/assets/img/brand/og-6342.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/unificato.css">
+
+<script defer src="../assets/js/nav.js"></script>
+<script defer src="../assets/js/guida.js"></script>
+</head>
+<body class="guida-page" data-page="eventi">
+<a class="skip-link" href="#contenuto">Skip to content</a>
+<header class="topbar site-head" id="site-head">
+ <a class="site-logo" href="index.html"><img src="../assets/img/brand/logo-6342-oro-480.webp" width="58" height="37" alt="6342 a le Tole"></a>
+ <nav class="site-nav" id="site-nav" aria-label="Site sections"><a href="index.html">Restaurant</a><a href="menu.html">Menu</a><a href="venezia-oggi.html">Venice today</a><a href="eventi.html" aria-current="page">Events</a><a href="mappa.html">Map</a><a href="numeri.html">Useful numbers</a><a href="gioco.html">Pizza-Man</a></nav>
+ <div class="site-tools">
+  <nav class="lang-sel" aria-label="Language"><a href="../eventi.html" hreflang="it" lang="it" title="Italiano">IT</a><a href="eventi.html" hreflang="en" lang="en" title="English" aria-current="page">EN</a><a href="../de/eventi.html" hreflang="de" lang="de" title="Deutsch">DE</a><a href="../fr/eventi.html" hreflang="fr" lang="fr" title="Français">FR</a></nav>
+  <a class="site-ig" href="https://www.instagram.com/spaghetteria6342aletole/" target="_blank" rel="noopener" aria-label="Instagram spaghetteria6342aletole"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg></a>
+  <button class="site-burger" id="site-burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
+ </div>
+</header>
+<main class="guida-main" id="contenuto">
+ <div class="guida-wrap">
+  <header class="guida-hero">
+   <p class="kicker">Events</p>
+   <h1>Events <em>in Venice.</em></h1>
+   <p class="guida-lead">The week's cultural agenda, from official museum, theatre and City pages.</p>
+   <p class="guida-updated" id="ev-updated"></p>
+  </header>
+  <div class="chips" id="ev-when" role="tablist">
+   <button class="chip" type="button" data-when="oggi">Today</button>
+   <button class="chip" type="button" data-when="settimana" aria-pressed="true">This week</button>
+   <button class="chip" type="button" data-when="mese">Next 30 days</button>
+   <button class="chip" type="button" data-when="tutti">All</button>
+  </div>
+  <div class="chips" id="ev-cat">
+   <button class="chip" type="button" data-cat="all" aria-pressed="true">All</button>
+   <button class="chip" type="button" data-cat="mostra">Exhibitions</button>
+   <button class="chip" type="button" data-cat="musica">Music</button>
+   <button class="chip" type="button" data-cat="danza">Dance</button>
+   <button class="chip" type="button" data-cat="festa">Festivals</button>
+  </div>
+  <div class="ev-grid" id="ev-list" aria-live="polite"></div>
+  <p class="fine">Dates and times from official pages. Always check the link before you go.</p>
+ </div>
+</main>
+<footer class="guida-foot">
+ <img src="../assets/img/brand/logo-6342-oro-480.webp" width="110" height="71" alt="">
+ <p>© 2026 Spaghetteria 6342 a le Tole · Barbaria de le Tole 6342, Venice</p>
+ <p><a href="tel:+390414768410">+39 041 476 8410</a> · <a href="https://www.6342aletole.it">www.6342aletole.it</a></p>
+ <p><a class="ig-handle" href="https://www.instagram.com/spaghetteria6342aletole/" target="_blank" rel="noopener" aria-label="Instagram spaghetteria6342aletole"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg><span>spaghetteria6342aletole</span></a></p>
+ <p class="legal">HR SRL • VAT IT04380810277</p>
+ <nav class="lang-sel" aria-label="Language"><a href="../eventi.html" hreflang="it" lang="it" title="Italiano">IT</a><a href="eventi.html" hreflang="en" lang="en" title="English" aria-current="page">EN</a><a href="../de/eventi.html" hreflang="de" lang="de" title="Deutsch">DE</a><a href="../fr/eventi.html" hreflang="fr" lang="fr" title="Français">FR</a></nav>
+</footer>
+<div class="prenota-bar">
+ <a class="pb-tel" href="tel:+390414768410" aria-label="Call 041 476 8410"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.6l1.4 4.1-1.9 1.3a12 12 0 0 0 6.4 6.4l1.3-1.9 4.1 1.4v2.6c0 1-.8 1.8-1.8 1.8A16.7 16.7 0 0 1 4.8 5.3c0-1 .8-1.8 1.8-1.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></a>
+ <a class="pb-prenota" href="https://www.thefork.it/ristorante/6342-a-le-tole-spaghetteria-pizzeria-r869550" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3.5v6.5M10.7 3.5v6.5M13.3 3.5v6.5M16 3.5v6.5"/><path d="M8 10c0 2.2 1.8 4 4 4h0c2.2 0 4-1.8 4-4"/><path d="M12 14v6.5"/></g></svg>Book a table<small>TheFork</small></a>
+</div>
+<div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+ <button type="button" class="sheet-close" id="sheet-close" aria-label="Close">×</button>
+ <div id="sheet-body"></div>
+</div>
+<p class="toast" id="toast" hidden></p>
+</body>
+</html>
