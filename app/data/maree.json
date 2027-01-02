@@ -1,14 +1,9 @@
 {
- "aggiornato": "2027-01-02T05:12",
+ "aggiornato": "2027-01-02T11:10",
  "fonte": "https://dati.venezia.it/sites/default/files/dataset/opendata/previsione.json",
  "pagina_ufficiale": "https://www.comune.venezia.it/it/content/centro-previsioni-e-segnalazioni-maree",
- "emessa": "2027-01-02T04:30",
+ "emessa": "2027-01-02T06:30",
  "estremali": [
-  {
-   "t": "2027-01-02T05:20",
-   "tipo": "max",
-   "cm": 100
-  },
   {
    "t": "2027-01-02T14:10",
    "tipo": "min",
@@ -17,7 +12,7 @@
   {
    "t": "2027-01-02T22:30",
    "tipo": "max",
-   "cm": 75
+   "cm": 80
   },
   {
    "t": "2027-01-03T02:35",
@@ -102,13 +97,13 @@
  ],
  "livello": {
   "stazione": "Punta Salute Canal Grande",
-  "t": "2027-01-02T05:05",
-  "cm": 92
+  "t": "2027-01-02T11:00",
+  "cm": 44
  },
  "mose": {
   "stato": "no",
   "soglia_cm": 110,
-  "max_previsto_cm": 100,
+  "max_previsto_cm": 90,
   "fonte_soglia": "https://www.comune.venezia.it/it/content/servizi-informazione-e-comunicazione",
   "pagina_ufficiale": "https://www.comune.venezia.it/it/content/centro-previsioni-e-segnalazioni-maree",
   "telegram": "https://t.me/CentroMareeAvvisa",
